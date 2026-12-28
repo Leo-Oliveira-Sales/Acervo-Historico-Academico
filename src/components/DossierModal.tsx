@@ -75,6 +75,8 @@ import { Topic209ChroniclesView } from './Topic209ChroniclesView';
 import { Topic209CitationsView } from './Topic209CitationsView';
 import { Topic210ChroniclesView } from './Topic210ChroniclesView';
 import { Topic210CitationsView } from './Topic210CitationsView';
+import { Topic114ChroniclesView } from './Topic114ChroniclesView';
+import { Topic114CitationsView } from './Topic114CitationsView';
 import { Topic113TabsView } from './Topic113TabsView';
 import { ADAM_SMITH_TABS, AdamSmithTabId } from '../data/collections/chapter_12_adam_smith_tabs';
 import { RAW_ADAM_SMITH_ABA1, RAW_ADAM_SMITH_ABA2, RAW_ADAM_SMITH_ABA3, RAW_ADAM_SMITH_ABA4, RAW_ADAM_SMITH_ABA5, RAW_ADAM_SMITH_ABA6, RAW_ADAM_SMITH_ABA7, RAW_ADAM_SMITH_ABA8, RAW_ADAM_SMITH_ABA9, RAW_ADAM_SMITH_ABA10 } from '../data/collections/chapter_12_adam_smith_content';
@@ -3211,6 +3213,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               <Topic109ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : (topic.id === 111 || (topic.categoryNumber === '10' && topic.title.toLowerCase().includes('comunismo'))) ? (
               <Topic111ChroniclesView getFontSizeClass={getFontSizeClass} />
+            ) : topic.id === 114 ? (
+              <Topic114ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : topic.id === 112 ? (
               <Topic112ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : (
@@ -3394,6 +3398,13 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               return (
                 <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
                   <Topic210CitationsView getFontSizeClass={getFontSizeClass} />
+                </div>
+              );
+            }
+            if (topic.id === 114) {
+              return (
+                <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
+                  <Topic114CitationsView getFontSizeClass={getFontSizeClass} />
                 </div>
               );
             }

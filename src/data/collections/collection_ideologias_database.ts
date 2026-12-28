@@ -1054,6 +1054,139 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
     ],
     primarySources: [],
     historicalImpact: 'Fundou a economia política clássica e permanece marco central nos debates teóricos sobre mercado, divisão do trabalho, papel do Estado e crítica marxista ao capitalismo.'
+  },
+  // =========================================================================
+  // TÓPICO 114 (CAPÍTULO 12)
+  // =========================================================================
+  {
+    id: 114,
+    categoryNumber: '12',
+    title: 'História do Assistencialismo: Caridade, Estado Social e o Debate da Dependência',
+    category: 'História Social e Pensamento Político',
+    period: 'todos',
+    periodLabel: 'Antiguidade – Contemporaneidade',
+    tagline: 'Da annona romana ao Bolsa Família: quem merece proteção, quem paga e quem decide.',
+    summary: 'Capítulo extenso sobre a história da assistência aos pobres e da proteção social, examinando a tese de que a ideia de assistencialismo não nasceu na esquerda nem com o keynesianismo: é muito mais antiga, anterior ao socialismo moderno e a Keynes, e nos séculos XIX e XX a assistência social se transformou e foi incorporada por correntes políticas distintas. O capítulo separa rigorosamente três conceitos — caridade e assistência aos pobres, Estado de bem-estar social e assistencialismo como termo crítico ligado à dependência e ao clientelismo — e percorre a Antiguidade, a caridade medieval cristã e islâmica, as leis dos pobres inglesas de 1601 e 1834, o Iluminismo e a Revolução Francesa, a Revolução Industrial, Adam Smith e a filantropia liberal, Marx e a crítica socialista à caridade, Bismarck e o seguro social conservador, o novo liberalismo britânico de Lloyd George e Hobhouse, a Rússia czarista e a proteção soviética, Gramsci e a Escola de Frankfurt, o fascismo e o nazismo com assistência seletiva e excludente, Keynes e Beveridge, o Welfare State do pós-1945 e os modelos de Esping-Andersen, a Suécia do Folkhemmet, o neoliberalismo e a focalização, o Brasil das Santas Casas ao Bolsa Família, e o debate entre crítica da dependência e evidência empírica, encerrando com a grande discussão: o Estado de bem-estar é transformação do capitalismo ou mecanismo de preservação e aperfeiçoamento dele?',
+    mainSubjects: [
+      'Três conceitos: caridade, Estado de bem-estar social e assistencialismo',
+      'Leis dos pobres inglesas de 1601 e 1834, Speenhamland e workhouses',
+      'Bismarck e o seguro social conservador de 1883–1889',
+      'Novo liberalismo britânico, National Insurance Act de 1911 e liberdade efetiva',
+      'Fascismo, nazismo e assistência seletiva e excludente',
+      'Keynes, Beveridge, Marshall, Esping-Andersen e a Suécia do Folkhemmet',
+      'Brasil: Constituição de 1988, LOAS, Bolsa Família e avaliação científica',
+      'Dependência, clientelismo e desenho institucional das transferências'
+    ],
+    historicalContext: 'Assistir aos pobres é prática milenar de religiões, cidades, monarquias e impérios. A modernidade transformou caridade em lei, seguro e direito social, disputado por conservadores, liberais, social-democratas, socialistas, fascistas e democratas. Compreender essa disputa exige separar conceitos que o debate público confunde e julgar programas pelo desenho institucional, pelos resultados avaliados e pela administração, e não pelo rótulo.',
+    academicConsensus: 'O consenso entre especialistas é que as raízes intelectuais e institucionais do Estado de bem-estar são plurais: a assistência aos pobres é muito anterior à esquerda moderna, a seguridade social moderna ganhou estrutura institucional importante sob um governo conservador, com Bismarck, o liberalismo britânico teve participação fundamental na construção intelectual e institucional da proteção social, e o keynesianismo desenvolveu uma teoria de intervenção macroeconômica distinta, embora historicamente aliada, do Welfare State (STOLLEIS, 2013; BACKHOUSE; BATEMAN; NISHIZAWA, 2017; PIERSON; LEIMGRUBER, 2021). O debate permanece sobre efeitos de transferências sobre trabalho e dependência, sobre clientelismo versus direitos e sobre se o bem-estar transformou o capitalismo ou o preservou aperfeiçoando-o (ESPING-ANDERSEN, 1990; PRZEWORSKI, 1985; OFFE, 1984).',
+    keyActors: [
+      'Otto von Bismarck (1815–1898)',
+      'David Lloyd George (1863–1945)',
+      'John Maynard Keynes (1883–1946)',
+      'William Beveridge (1879–1963)',
+      'Per Albin Hansson (1885–1946)',
+      'Karl Marx (1818–1883)'
+    ],
+    historiansInvolved: [
+      'Michael Stolleis',
+      'Christopher Pierson',
+      'Matthieu Leimgruber',
+      'Roger Backhouse',
+      'Bradley Bateman',
+      'Tamotsu Nishizawa',
+      'Gøsta Esping-Andersen',
+      'T. H. Marshall',
+      'Robert Castel',
+      'Karl Polanyi',
+      'Marta Arretche',
+      'Sônia Draibe'
+    ],
+    primarySources: [
+      {
+        title: 'Lei dos Pobres de 1601 (Poor Relief Act)',
+        institution: 'Parlamento inglês',
+        documentType: 'Lei — fonte primária',
+        year: '1601',
+        archiveReference: '43 Eliz. c. 2',
+        url: 'https://www.workhouses.org.uk/poorlaws/1601act.shtml',
+        transcriptionPt: 'Síntese atribuída: a lei obrigava cada paróquia a tributar os moradores para sustentar os pobres incapazes de trabalhar, arranjar aprendizagem para crianças pobres e fornecer trabalho aos capazes, sob administração de inspetores paroquiais.',
+        historicalRelevance: 'Marco da assistência como obrigação legal financiada por imposto, mais de dois séculos antes do socialismo moderno.',
+        abntCitation: 'INGLATERRA. An Act for the Relief of the Poor. 43 Eliz. c. 2, 1601.',
+        chicagoCitation: 'England. An Act for the Relief of the Poor. 43 Eliz. c. 2, 1601.',
+        relatedHistorians: ['Steve Hindle', 'Hugh Cunningham']
+      },
+      {
+        title: 'Discurso de Bismarck sobre o seguro contra acidentes de trabalho (1884)',
+        institution: 'German History in Documents and Images (GHDI)',
+        documentType: 'Discurso parlamentar — fonte primária',
+        year: '1884',
+        archiveReference: 'GHDI documento 1809',
+        url: 'https://ghdi.ghi-dc.org/sub_document.cfm?document_id=1809',
+        transcriptionPt: 'Síntese atribuída: Bismarck defende o seguro obrigatório contra acidentes como dever do Estado e instrumento de integração dos trabalhadores à ordem, no quadro da legislação social de 1883–1889.',
+        historicalRelevance: 'Fonte primária do seguro social conservador: proteção como preservação da ordem e contenção socialista.',
+        abntCitation: 'BISMARCK, Otto von. Reichstag speech on the law for workers compensation. Berlim, 15 mar. 1884. German History in Documents and Images.',
+        chicagoCitation: 'Bismarck, Otto von. Reichstag Speech on the Law for Workers Compensation. Berlin, 1884. GHDI.',
+        relatedHistorians: ['Michael Stolleis', 'Gerhard Ritter']
+      },
+      {
+        title: 'A Teoria Geral do Emprego, do Juro e da Moeda (1936)',
+        institution: 'Macmillan; texto integral hospedado em duke.edu',
+        documentType: 'Obra primária de teoria econômica',
+        year: '1936',
+        archiveReference: 'Edição original Macmillan, 1936',
+        url: 'https://people.duke.edu/~garci/cibertextos/ingles/KEYNES-JM/GENERAL-THEORY/GENERAL-THEORY.HTM',
+        transcriptionPt: 'Síntese atribuída: Keynes argumenta que economias capitalistas podem permanecer com desemprego elevado e insuficiência de demanda agregada, defendendo instrumentos fiscais e investimento público para sustentar atividade e emprego.',
+        historicalRelevance: 'Fonte primária do keynesianismo macroeconômico, distinto do Welfare State e do assistencialismo.',
+        abntCitation: 'KEYNES, John Maynard. The general theory of employment, interest and money. London: Macmillan, 1936.',
+        chicagoCitation: 'Keynes, John Maynard. The General Theory of Employment, Interest and Money. London: Macmillan, 1936.',
+        relatedHistorians: ['Roger Backhouse', 'Bradley Bateman']
+      },
+      {
+        title: 'Relatório Beveridge — Social Insurance and Allied Services (1942)',
+        institution: 'The National Archives (Reino Unido)',
+        documentType: 'Relatório oficial — fonte primária',
+        year: '1942',
+        archiveReference: 'PREM 4/89/2; Cmd 6404',
+        url: 'https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-foundation-of-the-nhs/',
+        transcriptionPt: 'Síntese atribuída: Beveridge propõe seguridade social unificada, abonos familiares, pleno emprego e serviço nacional de saúde contra cinco gigantes: necessidade, doença, ignorância, miséria habitacional e ociosidade.',
+        historicalRelevance: 'Documento fundador do Welfare State britânico do pós-guerra, de autoria de um liberal reformista.',
+        abntCitation: 'BEVERIDGE, William. Social insurance and allied services. London: HMSO, 1942.',
+        chicagoCitation: 'Beveridge, William. Social Insurance and Allied Services. London: HMSO, 1942.',
+        relatedHistorians: ['Christopher Pierson', 'Matthieu Leimgruber']
+      },
+      {
+        title: 'Constituição da República Federativa do Brasil de 1988',
+        institution: 'Presidência da República — Planalto',
+        documentType: 'Constituição — fonte primária oficial',
+        year: '1988',
+        archiveReference: 'Artigos 6º e 194 a 204',
+        url: 'http://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm',
+        transcriptionPt: 'Síntese atribuída: a Constituição institui a seguridade social como conjunto integrado de saúde, previdência e assistência social, declara a saúde direito de todos e dever do Estado e prevê assistência a quem dela necessitar, independentemente de contribuição.',
+        historicalRelevance: 'Base constitucional dos direitos sociais brasileiros, do SUS, da LOAS e das transferências de renda.',
+        abntCitation: 'BRASIL. Constituição da República Federativa do Brasil de 1988. Brasília: Presidência da República, 1988.',
+        chicagoCitation: 'Brasil. Constituição da República Federativa do Brasil de 1988. Brasília, 1988.',
+        relatedHistorians: ['Marta Arretche', 'Sônia Draibe']
+      },
+      {
+        title: 'Lei nº 10.836, de 9 de janeiro de 2004 — Bolsa Família',
+        institution: 'Presidência da República — Planalto',
+        documentType: 'Lei federal — fonte primária oficial',
+        year: '2004',
+        archiveReference: 'Lei 10.836/2004',
+        url: 'https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.836.htm',
+        transcriptionPt: 'Síntese atribuída: a lei cria o Programa Bolsa Família, transferência de renda a famílias em pobreza e extrema pobreza, com condicionalidades de educação e saúde.',
+        historicalRelevance: 'Documento central do debate brasileiro sobre transferência, dependência, clientelismo e direitos.',
+        abntCitation: 'BRASIL. Lei nº 10.836, de 9 de janeiro de 2004. Brasília: Presidência da República, 2004.',
+        chicagoCitation: 'Brasil. Lei nº 10.836, de 9 de janeiro de 2004. Brasília, 2004.',
+        relatedHistorians: ['Sergei Soares', 'Lena Lavinas']
+      }
+    ],
+    historicalImpact: 'A proteção social tornou-se uma das maiores funções dos Estados contemporâneos e campo permanente de disputa entre conservadores, liberais, social-democratas e outras correntes, com efeitos medidos sobre pobreza, desigualdade, saúde, educação e estabilidade política.',
+    quote: {
+      text: 'Síntese do capítulo: assistir é antigo; moderno e frágil é converter assistência em direito de cidadania.',
+      author: 'Dossiê Soviético — Capítulo Nº 12',
+      context: 'Conclusão do capítulo, síntese atribuída, não citação literal de autor histórico'
+    }
   }
 ];
 

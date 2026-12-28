@@ -1,7 +1,7 @@
 import type { ChronologyEntry } from './chronologyUrss';
 
 /**
- * Cronologias da Coleção II — Ideologias (11 capítulos exibidos).
+ * Cronologias da Coleção II — Ideologias (12 capítulos exibidos).
  * Marcos datados em pt-BR, frases curtas e factuais.
  * Números disputados aparecem como faixa ou estimativa aproximada.
  */
@@ -211,5 +211,33 @@ export const CHRONOLOGY_IDEOLOGIAS: Record<number, ChronologyEntry[]> = {
     { date: '1787', event: 'Smith é eleito reitor (Lord Rector) da Universidade de Glasgow.' },
     { date: '1790', event: 'Sai a sexta edição, revista, de A Teoria dos Sentimentos Morais; Smith morre em Edimburgo (17 de julho).' },
     { date: '1795', event: 'Publicação póstuma dos Ensaios sobre Temas Filosóficos, com a biografia de Smith escrita por Dugald Stewart.' },
+  ],
+
+  // 114 — História do Assistencialismo: Caridade, Estado Social e o Debate da Dependência
+  114: [
+    { date: "123 a.C.", event: "Caio Graco faz aprovar em Roma a venda subsidiada de trigo do Estado aos cidadãos; nasce a política pública do abastecimento (annona)." },
+    { date: "58 a.C.", event: "Clódio torna gratuita a distribuição de cereais aos cidadãos romanos da capital; a annona vira instituição permanente." },
+    { date: "Séculos VII–XIV", event: "Zakat e fundações waqf no mundo islâmico e caridade monástica, hospitalar e de confrarias na Europa cristã organizam a assistência aos pobres." },
+    { date: "1349–1351", event: "Após a Peste Negra, estatutos de trabalhadores e normas urbanas reprimem a mendicância e tentam fixar salários e pobres." },
+    { date: "1601", event: "A lei elisabetana dos pobres obriga paróquias inglesas a tributar moradores para sustentar pobres incapazes, aprendizes e trabalho aos capazes." },
+    { date: "1790–1791", event: "O Comitê de Mendicidade da Revolução Francesa formula a assistência como dívida da sociedade e dever do Estado." },
+    { date: "1795", event: "Magistrados de Speenhamland decidem complementar salários conforme preço do pão e tamanho da família." },
+    { date: "1834", event: "A Poor Law Amendment Act inglesa cria uniões de paróquias e workhouses sob o princípio da menor elegibilidade." },
+    { date: "1848", event: "Marx e Engels publicam o Manifesto do Partido Comunista, criticando o socialismo burguês e a filantropia como solução da questão social." },
+    { date: "1883–1889", event: "Bismarck aprova na Alemanha seguro-doença (1883), acidentes de trabalho (1884) e invalidez/velhice (1889): nasce o seguro social moderno." },
+    { date: "1908–1911", event: "Reino Unido cria pensões de velhice não contributivas (1908) e seguro nacional de saúde e desemprego (1911)." },
+    { date: "1917–1922", event: "Revolução Russa e NEP: o Estado soviético assume saúde, educação e proteção social em meio a guerra civil, fome e escassez." },
+    { date: "1933–1934", event: "O regime nazista organiza Winterhilfswerk e NSV: assistência ampla aos incluídos na Volksgemeinschaft e exclusão racial dos demais." },
+    { date: "1935", event: "Estados Unidos aprovam o Social Security Act, base da previdência e do seguro-desemprego federais." },
+    { date: "1936", event: "Keynes publica a Teoria Geral, fundamentando a intervenção estatal sobre demanda e emprego, sem inventar a assistência social." },
+    { date: "1942", event: "Relatório Beveridge propõe seguridade unificada contra cinco gigantes: necessidade, doença, ignorância, miséria e ociosidade." },
+    { date: "1945–1948", event: "França cria a Segurança Social (1945); Reino Unido implanta seguro nacional (1946) e o NHS (1948): consolida-se o Welfare State." },
+    { date: "1948", event: "A Declaração Universal dos Direitos Humanos reconhece direitos à seguridade social e a padrão de vida adequado (arts. 22 e 25)." },
+    { date: "1979–1990", event: "Governos de Thatcher e Reagan e reformas em vários países promovem focalização, workfare e contenção do gasto social." },
+    { date: "1988", event: "A Constituição brasileira institui a seguridade social (saúde, previdência e assistência) e a saúde como direito de todos." },
+    { date: "1990", event: "Esping-Andersen publica The Three Worlds of Welfare Capitalism, classificando regimes liberal, conservador e social-democrata." },
+    { date: "1993", event: "A LOAS regulamenta a assistência social brasileira e cria o Benefício de Prestação Continuada." },
+    { date: "2003–2004", event: "Programas federais de transferência são unificados no Bolsa Família (MP 132/2003; Lei 10.836/2004), com condicionalidades." },
+    { date: "2021–2023", event: "O Auxílio Brasil substitui o Bolsa Família em 2021; em 2023 o Bolsa Família é retomado com novo desenho por composição familiar." },
   ],
 };
