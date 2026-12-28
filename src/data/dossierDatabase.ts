@@ -853,12 +853,12 @@ export const DOSSIER_TOPICS: DossierTopic[] = [
     period: '1964-1982',
     periodLabel: '1970–1985 · A Estagnação (Zastoy)',
     tagline: 'A era Brejnev, gerontocracia, corrupção endêmica, a armadilha do petróleo e o colapso tecnológico.',
-    summary: 'O declínio estrutural cumulativo que inviabilizou a URSS como modelo socioeconômico sustentável. A Era da Estagnação (Zastoy) sob Leonid Brejnev, a obsolescência das indústrias frente à revolução da microeletrônica ocidental, a dependência crônica das receitas de exportação de petróleo bruto e as importações de grãos dos Estados Unidos para evitar a fome alimentar nas cidades.',
+    summary: 'O declínio estrutural cumulativo que inviabilizou a URSS como modelo socioeconômico sustentável. A Era da Estagnação (Zastoy) sob Leonid Brejnev, a obsolescência das indústrias frente à revolução da microeletrônica ocidental, a dependência crônica das receitas de exportação de petróleo bruto e as importações de grãos dos Estados Unidos para evitar a fome alimentar nas cidades. Escopo do capítulo: 1970–1985, da desaceleração sob Brejnev à chegada de Gorbachev, com antecedentes desde 1964 (queda de Khrushchev e reformas de Kosygin); o período interno 1964-1982 é o filtro cronológico da coleção, não o recorte do texto. Em linguagem sóbria: desaceleração prolongada do crescimento, perda de eficiência do capital, escassez persistente de bens de consumo, dependência de receitas de energia e rigidez institucional, sem paralisação completa da produção.',
     mainSubjects: ['A Estagnação Brejneviana (Zastoy)', 'A Gerontocracia do Politburo', 'O Mercado Negro e a Economia Informal (Blat)', 'A Queda do Preço do Petróleo nos Anos 1980', 'A Corrida Armamentista e a Guerra nas Estrelas (SDI)'],
-    historicalContext: 'A URSS gastava cerca de 20% a 25% de todo o seu Produto Interno Bruto no complexo militar-industrial, privando a população de investimentos essenciais em saúde, infraestrutura e bens de consumo civil.',
+    historicalContext: 'A URSS gastava cerca de 20% a 25% de todo o seu Produto Interno Bruto no complexo militar-industrial, privando a população de investimentos essenciais em saúde, infraestrutura e bens de consumo civil. Precisão do capítulo: as estimativas de gasto militar soviético variam por método, preços e cobertura — de cerca de 12% a mais de 20% do produto, conforme a reconstrução —, e devem ser lidas como faixa debatida entre especialistas, não como cifra única; o intervalo de 20% a 25% corresponde às estimativas mais altas.',
     academicConsensus: 'Yegor Gaidar (A Queda de um Império), R. W. Davies e Stephen G. Wheatcroft demonstraram documentalmente que a URSS tornou-se financeiramente insolvente após o choque de queda nos preços internacionais do petróleo em 1985-1986, sobrevivendo no final à base de empréstimos bancários ocidentais. A nuance do próprio capítulo deve acompanhar esse juízo: houve desaceleração prolongada, perda de eficiência do capital e rigidez institucional, sem paralisação completa da produção, e a dissolução de 1991 não estava predeterminada em 1970 nem em 1985, permanecendo em debate entre os especialistas o peso relativo de planejamento, burocracia, petróleo, gastos militares e demografia.',
     keyActors: ['Leonid Brejnev', 'Alexei Kosygin', 'Yuri Andropov', 'Konstantin Chernenko', 'Ronald Reagan'],
-    historiansInvolved: ['Sheila Fitzpatrick', 'R. W. Davies', 'Stephen G. Wheatcroft'],
+    historiansInvolved: ['Sheila Fitzpatrick', 'R. W. Davies', 'Stephen G. Wheatcroft', 'Alec Nove', 'Peter Rutland', 'Robert C. Allen', 'Thane Gustafson', 'Mark Harrison', 'Gregory Grossman', 'Tatiana Zaslavskaya', 'Yegor Gaidar', 'Michael Voslensky', 'Leonard Kukić', 'William Easterly e Stanley Fischer'],
     historicalImpact: 'Evidenciou o esgotamento inescapável do planejamento burocrático soviético e acelerou as condições materiais para a dissolução geopolítica do império em 1991.',
     quote: {
       text: 'Nós fingimos que trabalhamos, e eles fingem que nos pagam.',
@@ -872,7 +872,7 @@ export const DOSSIER_TOPICS: DossierTopic[] = [
         documentType: 'Relatório de Inteligência',
         year: '1972',
         archiveReference: 'RGANI f. 4, op. 20, d. 112, ll. 45-49',
-        transcriptionPt: 'Alerta urgente: A safra nacional é incapaz de abastecer a população das grandes cidades com pão e forragem para o gado. É imperativo despender com urgência as reservas de ouro do Estado para comprar 19 milhões de toneladas de trigo dos EUA e Canadá.',
+        transcriptionPt: 'Alerta urgente: A safra nacional é incapaz de abastecer a população das grandes cidades com pão e forragem para o gado. É imperativo despender com urgência as reservas de ouro do Estado para comprar 19 milhões de toneladas de trigo dos EUA e Canadá. [Síntese atribuída, sem fac-símile público localizado; literalidade da transcrição a confirmar. Os 19 milhões referem-se a trigo dos EUA e Canadá cogitados no alerta de 1972; os cerca de 28 milhões da Crônica 1 são o total de grãos contratado para 1972–1973 de todos os fornecedores, segundo memorando da CIA de fevereiro de 1973 — critérios diferentes, sem contradição.]',
         abntCitation: 'KOSYGIN, Alexei. Relatório sobre a Situação do Abastecimento de Cereais e Balança de Pagamentos. Moscou: Conselho de Ministros da URSS, 1972. RGANI.',
         chicagoCitation: 'Kosygin, Alexei. 1972. "Memorandum on Soviet Grain Crisis and Foreign Exchange Deficits." Moscow: RGANI.'
       },
@@ -882,7 +882,7 @@ export const DOSSIER_TOPICS: DossierTopic[] = [
         documentType: 'Relatório Administrativo Militar',
         year: '1982',
         archiveReference: 'RGAE f. 4372, op. 67, d. 1891, ll. 12-28; CWIHP Digital Archive',
-        transcriptionPt: 'O desequilíbrio entre a massa monetária em poder da população e a disponibilidade física de mercadorias atingiu proporções críticas. A escassez crônica de alimentos básicos e manufaturados essenciais estimula o mercado negro e a perda de confiança no rublo.',
+        transcriptionPt: 'O desequilíbrio entre a massa monetária em poder da população e a disponibilidade física de mercadorias atingiu proporções críticas. A escassez crônica de alimentos básicos e manufaturados essenciais estimula o mercado negro e a perda de confiança no rublo. [Síntese atribuída, sem fac-símile público localizado; literalidade da transcrição a confirmar.]',
         abntCitation: 'GOSPLAN DA URSS. Relatório Confidencial sobre o Desequilíbrio entre Demanda Monetária e Oferta de Bens de Consumo. Moscou: RGAE, 1982. Wilson Center.',
         chicagoCitation: 'Gosplan. 1982. "Confidential Report on the Imbalance between Monetary Income and Consumer Goods Supply." Moscow: RGAE.'
       }

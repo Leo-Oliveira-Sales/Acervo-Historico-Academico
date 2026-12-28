@@ -99,12 +99,26 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   ],
   // URSS 19 — Crise do Sistema Soviético 1970–1985
   19: [
-    { title: "Registro bibliográfico, Univ. of Wisconsin Library", url: "https://search.library.wisc.edu/catalog/999698010902121", note: "Biblioteca universitária." },
+    { title: "Rutland — The Politics of Economic Stagnation in the Soviet Union (registro, Univ. of Wisconsin Library)", url: "https://search.library.wisc.edu/catalog/999698010902121", note: "Biblioteca universitária." },
     { title: "Grossman — The Second Economy of the USSR, 1977 (Duke University)", url: "https://public.econ.duke.edu/webfiles/treml/grossman.294", note: "Artigo clássico integral em biblioteca digital universitária." },
     { title: "Easterly e Fischer — The Soviet Economic Decline, 1995 (registro RePEc)", url: "https://EconPapers.repec.org/RePEc:oup:wbecrv:v:9:y:1995:i:3:p:341-71", note: "Registro bibliográfico oficial do artigo do Banco Mundial." },
     { title: "Harrison — How Much Did the Soviets Really Spend on Defence?, 2003 (Warwick, PDF)", url: "https://wrap-test.warwick.ac.uk/1527/1/WRAP_Harrison_twerp662.pdf", note: "PDF acadêmico sobre estimativas de gastos militares." },
     { title: "Ata Final de Helsinque, 1975 (OSCE, PDF oficial)", url: "https://news.osce.org/sites/default/files/f/documents/5/c/39501_1.pdf", note: "Documento primário integral, Princípio VII." },
     { title: "CIA — The Costs of Soviet Involvement in Afghanistan, 1987 (desclassificado)", url: "https://archive.org/details/cia-readingroom-document-cia-rdp08s01350r000300950001-0", note: "Estimativa desclassificada com método declarado." },
+    { title: "Allen — Farm to Factory, 2003 (Princeton University Press)", url: "https://press.princeton.edu/books/ebook/9781400832552/farm-to-factory", note: "Página oficial da editora." },
+    { title: "Davis e Feshbach — Rising Infant Mortality in the USSR, 1980 (HathiTrust)", url: "https://catalog.hathitrust.org/Record/007402201", note: "Registro bibliotecário com texto integral (full view)." },
+    { title: "Eberstadt — The Health Crisis in the USSR, 1981 (New York Review of Books)", url: "https://www.nybooks.com/articles/1981/02/19/the-health-crisis-in-the-ussr/", note: "Artigo-resenha de Davis e Feshbach, 19 fev. 1981." },
+    { title: "Gaidar — Collapse of an Empire, 2007 (Brookings)", url: "https://www.brookings.edu/books/collapse-of-an-empire/1160", note: "Página oficial da editora; capítulo 1 em PDF público no mesmo domínio." },
+    { title: "Kim — Informal Economy Activities of Soviet Households, 2003 (Warwick, PDF)", url: "https://warwick.ac.uk/fac/soc/economics/staff/mharrison/archive/persa/026fulltext.pdf", note: "PDF público universitário; artigo em Journal of Comparative Economics, 2003." },
+    { title: "Treml — Gorbachev's Anti-Drinking Campaign, 1987 (Duke University)", url: "https://public.econ.duke.edu/webfiles/treml/noble-ex.294", note: "Texto público na instituição do autor." },
+    { title: "Voslensky — Nomenklatura, 1984 (registro NYPL)", url: "https://www.nypl.org/research/research-catalog/bib/b10884095", note: "Registro bibliotecário da edição Doubleday, 1984." },
+    { title: "Zaslavskaya — The Novosibirsk Report, 1984 (verbete de referência)", url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/novosibirsk-report", note: "Sem link oficial do artigo em Survey localizado; verbete acadêmico com a referência. Paginação citada como p. 83-109 ou 88-108 conforme a fonte." },
+    { title: "CIA — Financing Soviet Imports from the Developed West, fev. 1973 (desclassificado)", url: "https://archive.org/download/cia-readingroom-document-cia-rdp85t00875r001700050011-3/cia-rdp85t00875r001700050011-3_text.pdf", note: "Memorando ER IM 73-13; fonte da Crônica 1, 28 milhões de toneladas." },
+    { title: "Gorbachev — discurso de renúncia, 25 dez. 1991 (Michigan State University)", url: "https://soviethistory.msu.edu/1991/end-of-the-soviet-union/end-of-the-soviet-union-texts/gorbachev-resigns-as-president/", note: "Texto integral com fonte indicada; Crônicas 5 e 6." },
+    { title: "Politburo e crise polonesa, 1980–1981 (Wilson Center, PDF)", url: "http://afghanistan.wilsoncenter.org/sites/default/files/media/documents/publication/ACF56F.PDF", note: "22 documentos, 15 atas do Politburo; Crônica 6, Solidariedade." },
+    { title: "Sakharov — declaração de 27 jan. 1980 (fonte primária)", url: "https://www.sakharov.space/lib/statement-of-27-january-1980", note: "Relato do exílio para Gorki; Crônica 7." },
+    { title: "Boicote às Olimpíadas de Moscou, 1980 (FRUS, documento oficial)", url: "https://history.state.gov//historicaldocuments/frus1977-80v06/d259", note: "Telegrama e carta de Carter, 20 jan. 1980; Crônica 8." },
+    { title: "CIA — The Brezhnev Food Program, 1982 (desclassificado)", url: "https://archive.org/download/cia-readingroom-document-0000496809/0000496809_text.pdf", note: "Análise contemporânea do Programa Alimentar de maio de 1982; Crônica 9." },
   ],
   // Ideologias
   // Ideologias 01 — Iluminismo e Pensamento Moderno

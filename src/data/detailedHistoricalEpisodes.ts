@@ -608,7 +608,9 @@ Nas ruas de Praga, operários e estudantes ergueram barricadas pacíficas diante
 
 O episódio ficou conhecido no Ocidente como o "grande roubo de grãos", porque os compradores soviéticos atuaram discretamente antes que os preços reagissem. Para o historiador, porém, o fato central é outro: a segunda maior potência do planeta, dona de algumas das maiores extensões agrícolas do mundo, precisava importar comida em massa para sustentar o abastecimento interno e a pecuária.
 
-A colheita fraca de 1972 foi o gatilho, não a causa única. Por trás dela estavam a baixa produtividade dos kolkozes e sovkozes, perdas no transporte e no armazenamento e uma demanda crescente por carne, que exigia ração. A partir de então, importar grãos deixou de ser emergência e virou estrutura: o petróleo pagaria a conta nos anos seguintes, adiando o enfrentamento do problema agrícola.`,
+A colheita fraca de 1972 foi o gatilho, não a causa única. Por trás dela estavam a baixa produtividade dos kolkozes e sovkozes, perdas no transporte e no armazenamento e uma demanda crescente por carne, que exigia ração. A partir de então, importar grãos deixou de ser emergência e virou estrutura: o petróleo pagaria a conta nos anos seguintes, adiando o enfrentamento do problema agrícola.
+
+Precisão sobre os números: os cerca de 28 milhões de toneladas desta crônica são o total de grãos contratado para entrega em 1972–1973, de todos os fornecedores, em síntese do memorando da CIA de fevereiro de 1973. Os cerca de 19 milhões de toneladas mencionados na fonte primária da caixa do capítulo referem-se apenas ao trigo dos Estados Unidos e do Canadá cogitado no alerta interno de 1972. Produto, fornecedor e momento da contagem diferentes explicam a diferença, sem contradição entre as fontes.`,
       eyewitnessOrDocQuote: 'A URSS importará cerca de 28 milhões de toneladas de grãos, no valor de 1,8 bilhão de dólares, contratados para entrega em 1972–1973.',
       quoteAuthor: 'Síntese de memorando desclassificado da CIA, Financing Soviet Imports from the Developed West, fevereiro de 1973'
     },
@@ -657,11 +659,55 @@ Em 11 de março de 1985, o Politburo escolheu Mikhail Gorbachev, de 54 anos, o m
       quoteAuthor: 'Mikhail Gorbachev, discurso de renúncia, 25 de dezembro de 1991 (balanço retrospectivo)'
     },
     {
+      title: 'Crônica 6 — Gdansk: O Sindicato que o Bloco Não Soube Absorver (1980–1981)',
+      location: 'Estaleiro Lenin, Gdansk, Polônia, agosto de 1980 a dezembro de 1981',
+      narrative: `Em agosto de 1980, greves nos estaleiros de Gdansk, na Polônia, deram origem ao sindicato independente Solidariedade, liderado por Lech Walesa. Para Moscou, o problema não era apenas polonês: um sindicato fora do controle do Partido, num país do Pacto de Varsóvia, questionava o princípio de que a classe operária já estava representada pelo Estado que dizia governar em seu nome.
+
+As atas e discussões da liderança soviética sobre a crise polonesa, hoje acessíveis em arquivos desclassificados e coleções documentais da Guerra Fria, mostram um Politburo dividido entre pressionar Varsóvia e evitar uma intervenção militar direta como as de 1956 e 1968, cujo custo político e econômico era considerado alto demais numa URSS já em desaceleração e em guerra no Afeganistão. A saída foi a pressão para que o próprio regime polonês resolvesse a crise: em 13 de dezembro de 1981, o general Wojciech Jaruzelski decretou a lei marcial e prendeu os dirigentes do Solidariedade.
+
+A crônica fecha um tema do capítulo: os limites do modelo não apareciam só nas filas de Moscou, mas também na periferia do bloco, onde a escassez e a falta de representação geravam organização independente. A URSS ainda conseguia impor ordem pela força delegada; já não conseguia produzir consentimento.`,
+      eyewitnessOrDocQuote: 'Síntese atribuída: a liderança soviética pressionou Varsóvia a resolver a crise com meios próprios, evitando intervenção militar direta, até a lei marcial de 13 de dezembro de 1981.',
+      quoteAuthor: 'Síntese de documentos desclassificados do Politburo sobre a crise polonesa, 1980–1981 (coleções Wilson Center / National Security Archive)'
+    },
+    {
+      title: 'Crônica 7 — O Exílio Interno de Andrei Sakharov (1980)',
+      location: 'Moscou e Gorki, 22 de janeiro de 1980',
+      narrative: `Em 22 de janeiro de 1980, semanas depois da invasão do Afeganistão, o físico Andrei Sakharov — pai da bomba de hidrogênio soviética e prêmio Nobel da Paz de 1975 — foi detido em Moscou e exilado internamente para Gorki, cidade fechada a estrangeiros, sem julgamento público. Sua mulher, Elena Bonner, o acompanhou; o casal viveria sob vigilância até 1986.
+
+Sakharov havia criticado publicamente a invasão do Afeganistão e defendia os dissidentes presos, cobrando do regime o cumprimento dos compromissos de Helsinque, como na Crônica 2. O exílio interno, punição sem processo, expunha a contradição documental da seção 12: o Estado que assinara o Princípio VII em 1975 respondia ao seu cidadão mais conhecido no mundo com desterro administrativo.
+
+Documentos desclassificados reunidos pelo National Security Archive permitem acompanhar a repercussão internacional e as deliberações internas sobre o caso. A crônica é o par humano da crônica de Helsinque: a assinatura de 1975, o monitoramento de 1976 e, em 1980, o preço cobrado de quem levou o texto a sério.`,
+      eyewitnessOrDocQuote: 'Síntese atribuída: Sakharov foi exilado para Gorki em 22 de janeiro de 1980, após criticar a invasão do Afeganistão, e permaneceu sob vigilância até 1986.',
+      quoteAuthor: 'Síntese de documentos desclassificados sobre o exílio de Sakharov (National Security Archive)'
+    },
+    {
+      title: 'Crônica 8 — Os Jogos sem o Adversário: O Boicote a Moscou (1980)',
+      location: 'Moscou, verão de 1980; Washington, janeiro de 1980',
+      narrative: `Os Jogos Olímpicos de Moscou, em julho e agosto de 1980, deveriam ser a vitrine mundial da superpotência: estádios novos, organização impecável e a imagem de um país moderno e pacífico. A invasão do Afeganistão, em dezembro de 1979, mudou o roteiro. Em janeiro de 1980, o presidente norte-americano Jimmy Carter anunciou o boicote dos Estados Unidos, seguido por dezenas de países; outras delegações competiram sem bandeira ou hino nacionais.
+
+Para o capítulo, o boicote importa menos como fato esportivo e mais como custo de legitimidade mensurável: a URSS gastou recursos escassos numa celebração de prestígio que se converteu em protesto internacional, enquanto atletas soviéticos venciam competições esvaziadas dos principais adversários. Era a versão festiva da crise descrita na seção 11: a guerra do Afeganistão cobrava preço também em reputação.
+
+Os documentos oficiais norte-americanos do período, reunidos na série Foreign Relations of the United States e nos arquivos presidenciais, registram a decisão do boicote como instrumento de pressão após o Afeganistão, ao lado do embargo de grãos e das restrições tecnológicas.`,
+      eyewitnessOrDocQuote: 'Síntese atribuída: o boicote liderado pelos Estados Unidos aos Jogos de Moscou respondeu à invasão do Afeganistão e esvaziou a vitrine de prestígio soviética de 1980.',
+      quoteAuthor: 'Síntese de documentos oficiais norte-americanos, 1980 (Foreign Relations of the United States; Carter Library)'
+    },
+    {
+      title: 'Crônica 9 — O Programa Alimentar: Prometer Comida por Decreto (1982)',
+      location: 'Moscou, plenário do Comitê Central, maio de 1982',
+      narrative: `Em maio de 1982, o plenário do Comitê Central do Partido Comunista aprovou o Programa Alimentar, conjunto de metas para elevar a produção de carne, leite, grãos e hortaliças e melhorar o abastecimento das cidades até 1990. Era o reconhecimento oficial, no mais alto nível, de que a escassez de alimentos — filas, racionamento informal, dependência de importações desde 1972 — se tornara problema político central, como examinado na seção 3.
+
+O programa combinava investimentos, incentivos a lotes privados e reorganização da gestão agroindustrial. Mas esbarrava nos mecanismos que este capítulo descreve: metas quantitativas negociadas, perdas de transporte e armazenamento, preços que não sinalizavam escassez e ministérios que defendiam seus indicadores. Anunciar comida por decreto não alterava os incentivos de quem produzia, transportava e distribuía.
+
+A crônica liga a agricultura à segunda economia da seção 10: enquanto o programa prometia abastecimento pelo plano, era o lote privado, o mercado kolkhoziano e as redes informais que completavam a mesa das famílias. O Estado reconhecia o problema; a solução continuava fora do seu alcance institucional.`,
+      eyewitnessOrDocQuote: 'Síntese atribuída: o Programa Alimentar, aprovado em maio de 1982, fixou metas de produção e abastecimento até 1990 sem alterar os incentivos centrais do sistema.',
+      quoteAuthor: 'Síntese atribuída das decisões do plenário do Comitê Central do PCUS, maio de 1982'
+    },
+    {
       title: 'O Colapso do Kremlin: O Discurso de Renúncia de Gorbachev e a Bandeira Arriada',
       location: 'Gabinete Presidencial do Kremlin e Praça Vermelha, Moscou',
       narrative: `Às 19h00 da noite de Natal de 25 de dezembro de 1991, sob a iluminação fria dos refletores da televisão estatal soviética e transmitido ao vivo para centenas de milhões de espectadores nos quatro cantos do mundo, Mikhail Sergeyevich Gorbachev sentou-se à sua mesa no Kremlin para ler seu discurso final de renúncia como o primeiro e último presidente da União das Repúblicas Socialistas Soviéticas.
       
-Três semanas antes, em uma datcha na floresta de Belovezha, na Bielorrússia, Boris Yeltsin (Rússia), Leonid Kravchuk (Ucrânia) e Stanislav Shushkevich (Bielorrússia) haviam assinado o tratado declarando que "a URSS, como sujeito de direito internacional e realidade geopolítica, deixou de existir". Gorbachev encontrava-se totalmente desprovido de exército, governo ou território sob seu comando.
+Dezessete dias antes, em 8 de dezembro de 1991, em uma datcha na floresta de Belovezha, na Bielorrússia, Boris Yeltsin (Rússia), Leonid Kravchuk (Ucrânia) e Stanislav Shushkevich (Bielorrússia) haviam assinado o tratado declarando que "a URSS, como sujeito de direito internacional e realidade geopolítica, deixou de existir". Gorbachev encontrava-se totalmente desprovido de exército, governo ou território sob seu comando.
       
 Em seu discurso lúcido e melancólico de dez minutos, Gorbachev declarou:
 "O destino quis que, no momento em que me tornei chefe de Estado, já estivesse claro que o país estava gravemente doente... A sociedade estava estrangulada pelo sistema de comando burocrático e condenada a servir à ideologia... Renuncio agora às minhas funções como Presidente da URSS".
