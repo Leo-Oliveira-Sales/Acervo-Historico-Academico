@@ -98,6 +98,11 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   // URSS 19 — Crise do Sistema Soviético 1970–1985
   19: [
     { title: "Registro bibliográfico, Univ. of Wisconsin Library", url: "https://search.library.wisc.edu/catalog/999698010902121", note: "Biblioteca universitária." },
+    { title: "Grossman — The Second Economy of the USSR, 1977 (Duke University)", url: "https://public.econ.duke.edu/webfiles/treml/grossman.294", note: "Artigo clássico integral em biblioteca digital universitária." },
+    { title: "Easterly e Fischer — The Soviet Economic Decline, 1995 (registro RePEc)", url: "https://EconPapers.repec.org/RePEc:oup:wbecrv:v:9:y:1995:i:3:p:341-71", note: "Registro bibliográfico oficial do artigo do Banco Mundial." },
+    { title: "Harrison — How Much Did the Soviets Really Spend on Defence?, 2003 (Warwick, PDF)", url: "https://wrap-test.warwick.ac.uk/1527/1/WRAP_Harrison_twerp662.pdf", note: "PDF acadêmico sobre estimativas de gastos militares." },
+    { title: "Ata Final de Helsinque, 1975 (OSCE, PDF oficial)", url: "https://news.osce.org/sites/default/files/f/documents/5/c/39501_1.pdf", note: "Documento primário integral, Princípio VII." },
+    { title: "CIA — The Costs of Soviet Involvement in Afghanistan, 1987 (desclassificado)", url: "https://archive.org/details/cia-readingroom-document-cia-rdp08s01350r000300950001-0", note: "Estimativa desclassificada com método declarado." },
   ],
   // Ideologias
   // Ideologias 01 — Iluminismo e Pensamento Moderno

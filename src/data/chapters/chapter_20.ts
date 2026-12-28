@@ -3,7 +3,7 @@ import { AcademicChapter } from '../academicChaptersDatabase';
 export const CHAPTER_20_RAW_MARKDOWN = `# CRISE DO SISTEMA SOVIÉTICO: ESTAGNAÇÃO ECONÔMICA, BUROCRACIA E LIMITES DO PLANEJAMENTO CENTRAL (1970–1985)
 
 **Crise e Falência Estrutural do Sistema Soviético · 1970–1985 · A Estagnação (*Zastoy*)**
-**Cátedra de História Econômica e das Instituições · Capítulo Acadêmico nº 20**
+**Cátedra de História Econômica e das Instituições · Capítulo Acadêmico nº 19**
 
 ---
 
@@ -20,6 +20,9 @@ A economia soviética, portanto, não deixou simplesmente de produzir. Ela passo
 A pergunta central deste capítulo é: **por que um sistema capaz de mobilizar recursos em grande escala para a industrialização, a defesa e a exploração espacial encontrou dificuldades crescentes para sustentar o crescimento econômico e melhorar a vida cotidiana?**
 
 A resposta exige examinar não apenas o funcionamento do planejamento central, mas também a relação entre economia e poder político, as prioridades de investimento, a circulação de informações e os mecanismos institucionais que dificultavam a correção dos problemas.
+
+**Tese examinada neste capítulo.** O mito a examinar é o de que a União Soviética dos anos 1970 era uma superpotência em ascensão irreversível, cuja economia apenas aguardava ajustes administrativos para retomar o crescimento acelerado. O consenso entre historiadores e economistas da URSS tardia é mais preciso: houve desaceleração prolongada, perda de eficiência do capital e rigidez institucional, sem paralisação completa da produção (NOVE, 1991; EASTERLY; FISCHER, 1995; KUKIĆ, 2024). O debate permanece sobre o peso relativo de cada causa — planejamento e incentivos, burocracia partidária, petróleo, gastos militares, demografia e segunda economia — e é esse debate, com os dois lados citados, que o capítulo percorre até 1985, sem tratar a dissolução de 1991 como destino inevitável já inscrito em 1970.
+
 
 ---
 
@@ -454,6 +457,112 @@ Em 1970, a URSS ainda possuía recursos, capacidade institucional e alternativas
 
 ---
 
+## 10. SOCIEDADE, DEMOGRAFIA E SAÚDE: A CRISE FORA DAS FÁBRICAS
+
+A estagnação não se mediu apenas em toneladas de aço ou taxas de crescimento. Ela apareceu também no corpo da população: mortalidade adulta crescente, expectativa de vida masculina em queda, alcoolismo, absenteísmo e uma segunda economia que compensava, fora do plano, aquilo que o plano não entregava. Um capítulo que fechasse a coleção apenas com ministérios e metas deixaria de fora a sociedade que sustentava — e ao mesmo tempo contornava — o sistema.
+
+### 10.1. Mortalidade, expectativa de vida e o silêncio estatístico
+
+Desde meados dos anos 1960, a URSS registrou um fenômeno raro entre países industrializados em tempo de paz: a mortalidade adulta voltou a subir e a expectativa de vida, sobretudo a masculina, recuou. Demógrafos ocidentais que reconstruíram as séries a partir de dados fragmentários concluíram que a deterioração era real e não um artefato estatístico; a partir de 1974, o governo soviético restringiu a publicação dos dados de mortalidade e, por volta de 1976, sua divulgação pública praticamente cessou, o que transformou a própria ausência de números em documento histórico (DAVIS; FESHBACH, 1980; EBERSTADT, 1981).
+
+Os valores exatos variam conforme a reconstrução, o território e o ano de referência, e devem ser lidos como faixa, não como cifra única. Vladimir Treml, economista da Duke University especializado em estatísticas soviéticas, sintetizou a trajetória assim: a expectativa de vida masculina ao nascer caiu cerca de cinco anos, de aproximadamente 67 anos em 1964 para cerca de 62 no fim dos anos 1970, recuperando cerca de um ano no início dos anos 1980 (TREML, 1987). Outras reconstruções demográficas chegam a valores próximos, com diferenças de um a dois anos conforme o método; o consenso está na direção e na magnitude da queda, não no decimal.
+
+### 10.2. Álcool: consumo, produtividade e mortes evitáveis
+
+O álcool foi o principal mediador entre a crise social e a crise econômica. Treml estimou que, entre 1955 e 1984, o consumo de álcool cresceu cerca de duas vezes e meia, ultrapassando 16 litros de álcool absoluto por ano por pessoa de 15 anos ou mais no início dos anos 1980, com bebidas destiladas respondendo por cerca de 62–63% do total — padrão associado a mais violência, acidentes e intoxicações fatais do que o consumo predominante de vinho ou cerveja (TREML, 1987). Estimativas soviéticas contemporâneas de consumo per capita eram menores, porque excluíam parte da produção caseira ilegal, o *samogon*; por isso a literatura trabalha com faixas e declara o método, em vez de um número seco.
+
+As consequências apareciam em três registros. Primeiro, a mortalidade: Treml calculou que, no início dos anos 1980, mortes prematuras direta ou indiretamente ligadas ao álcool respondiam por cerca de um quinto de todas as mortes, concentradas entre homens em idade de trabalho, e que as mortes por intoxicação alcoólica aguda chegaram a cerca de 51 mil ao ano no fim dos anos 1970 (TREML, 1987). Segundo, a produtividade: estatísticos soviéticos citados por Treml estimavam, já no início dos anos 1970, que o abuso de álcool reduzia a produtividade do trabalho em cerca de 10% (TREML, 1987). Terceiro, as finanças do Estado: a venda de vodca gerava receita orçamentária relevante via imposto sobre circulação, o que criava um conflito de interesses documentado — combater o alcoolismo significava abrir mão de receita. As resoluções partidárias e governamentais contra a embriaguez de 1958 e de 1972, com restrição de horários de venda e centros de tratamento pelo trabalho, tiveram efeito breve e foram esvaziadas, em parte, por esse custo fiscal.
+
+É importante não transformar o álcool em explicação única. Ele agravava a mortalidade cardiovascular, os acidentes e o absenteísmo, mas atuava sobre uma população já submetida a dieta, tabagismo, poluição industrial, condições de moradia e um sistema de saúde extensivo em cobertura e desigual em qualidade. O debate entre demógrafos é sobre pesos relativos; o consenso é que nenhum indicador social da URSS tardia pode ser lido sem o álcool.
+
+### 10.3. A segunda economia: o plano e o seu avesso
+
+Em 1977, o economista Gregory Grossman, da Universidade da Califórnia em Berkeley, deu nome e definição ao fenômeno que todo cidadão soviético conhecia na prática. Em síntese atribuída, a segunda economia compreendia a produção e a troca realizadas para ganho privado direto ou em contravenção consciente da lei vigente, incluindo atividades privadas legais mas ideologicamente estranhas ao sistema, como o lote privado agrícola (GROSSMAN, 1977). A citação direta curta da definição, no original, é a seguinte: "being directly for private gain" e "in some significant respect in knowing contravention of existing law" (GROSSMAN, 1977, p. 25).
+
+O lote privado ilustra a escala do avesso do plano. Grossman registrou que, em 1974, a agricultura privada respondia por quase um terço das horas de trabalho agrícola e por quase um décimo das horas de toda a economia; cerca de 50 milhões de lotes minúsculos, ocupando em torno de 3% da terra cultivada, produziam mais de um quarto da produção agrícola bruta, com peso especial em batata, hortaliças, frutas e produtos animais (GROSSMAN, 1977). Ou seja: o setor formalmente marginal sustentava parte decisiva da mesa soviética, enquanto os kolkozes e sovkozes, com a quase totalidade da terra e dos investimentos, não garantiam o abastecimento — fato que conecta esta seção às importações de grãos tratadas no capítulo.
+
+Quanto ao tamanho total da segunda economia, os números são disputados e dependem do que se conta: apenas o ilegal, ou também o privado legal; renda das famílias, ou valor adicionado nas contas nacionais. Pesquisas com emigrados conduzidas por Grossman e Treml estimaram que, no fim dos anos 1970, a população urbana obtinha cerca de 30% de sua renda de fontes não oficiais, com variação regional forte — menor na Rússia central e nos Bálticos, maior no Cáucaso e na Ásia Central. Estudos posteriores com dados arquivísticos de orçamentos familiares soviéticos chegaram a valores menores para o valor adicionado informal, da ordem de 6,8% do produto nacional bruto em média entre 1969 e 1990, com cerca de 23% da despesa das famílias passando pela economia informal (KIM, 2003). As duas cifras não se contradizem necessariamente: medem coisas diferentes, com métodos diferentes. O que o consenso sustenta é a função: a segunda economia tornava o sistema mais suportável e mais duradouro, ao mesmo tempo em que corroía a autoridade do plano, alimentava a corrupção e desviava recursos do setor oficial.
+
+---
+
+## 11. O AFEGANISTÃO E O CUSTO EXTERNO DA SUPERPOTÊNCIA
+
+Em dezembro de 1979, a URSS invadiu o Afeganistão para sustentar um governo aliado em crise. A decisão, tomada por um círculo restrito da liderança, transformou-se numa guerra de quase uma década que o capítulo precisa registrar por três razões: custo humano, custo econômico e custo de legitimidade — sem exagerar nenhum dos três.
+
+### 11.1. Custo humano e custo econômico, com faixa e método
+
+As estimativas contemporâneas da inteligência norte-americana, hoje desclassificadas e portanto fontes primárias do que Washington sabia e de como calculava, são instrutivas justamente por declararem método e incerteza. Um estudo da CIA de fevereiro de 1987 estimou que, da invasão em dezembro de 1979 até 1986, os soviéticos haviam gasto cerca de 15 bilhões de rublos na condução da guerra, dos quais cerca de 3 bilhões teriam sido gastos mesmo sem a ocupação; em 1985 e 1986, o gasto anual aproximava-se de 3 bilhões de rublos, algo como 2 a 2,5% do gasto total de defesa, e a própria agência advertia que sua estimativa tendia mais ao alto do que ao baixo, sobretudo pelo custo atribuído às perdas de aeronaves (CENTRAL INTELLIGENCE AGENCY, 1987).
+
+O mesmo estudo julgava que a guerra ainda não era um dreno substancial da economia soviética como um todo, embora seus custos crescessem mais rápido que o gasto de defesa total (CENTRAL INTELLIGENCE AGENCY, 1987). Essa avaliação contemporânea corrige duas narrativas posteriores simplistas: a de que o Afeganistão, sozinho, faliu a URSS, e a de que ele não custou nada. Custou, crescia e pesava sobre um orçamento já pressionado, mas a crise estrutural descrita neste capítulo é anterior a 1979 e mais profunda que a guerra.
+
+No custo humano soviético, as estimativas variam conforme a contagem — mortos em combate, mortos por ferimentos e doenças, desaparecidos. A CIA estimava, até 1986, entre 30 mil e 35 mil baixas de combate soviéticas, cerca de um terço delas fatais (CENTRAL INTELLIGENCE AGENCY, 1987). Balanços posteriores, com acesso a registros soviéticos e russos, convergiram para uma ordem de grandeza de cerca de 15 mil militares soviéticos mortos ao longo de toda a guerra, até a retirada de 1989. Para o Afeganistão, o custo foi de outra escala: mortes civis estimadas na casa das centenas de milhares a mais de um milhão, conforme o método, e milhões de refugiados — faixa ampla que deve ser apresentada como tal, sem falsa precisão.
+
+### 11.2. Custo político: detente, boicote e legitimidade
+
+O custo político foi imediato. A invasão encerrou o ciclo da detente, provocou o boicote liderado pelos Estados Unidos aos Jogos Olímpicos de Moscou de 1980, embargos de grãos e tecnologia e um endurecimento da corrida armamentista justamente quando a economia soviética menos podia financiá-la. Internamente, a guerra atingiu famílias de recrutas, alimentou o cinismo de uma geração e deu à dissidência um tema que o regime não conseguia censurar por completo. A superpotência que se apresentava como defensora da paz e do anti-imperialismo passava a ocupar um país vizinho pobre — contradição explorada por adversários externos e percebida dentro da própria sociedade soviética.
+
+---
+
+## 12. DISSIDÊNCIA, HELSINQUE E A EROSÃO DA LEGITIMIDADE
+
+A crise do sistema não era só econômica. Era também uma crise de crença: a distância entre o discurso oficial e a experiência cotidiana corroía a legitimidade do Partido, sobretudo entre jovens urbanos, intelectuais e nacionalidades não russas. A dissidência organizada era pequena e reprimida; seu significado histórico está menos no tamanho do que em ter formulado, com documentos, a linguagem com que o próprio sistema seria julgado.
+
+### 12.1. A Ata Final de Helsinque como fonte primária
+
+Em 1º de agosto de 1975, a URSS assinou a Ata Final da Conferência sobre Segurança e Cooperação na Europa, em Helsinque, buscando o reconhecimento ocidental das fronteiras do pós-guerra. O documento, porém, continha o Princípio VII, cujo compromisso os dissidentes passariam a cobrar literalmente. Em citação direta longa, na tradução do trecho oficial em inglês:
+
+> Os Estados participantes respeitarão os direitos humanos e as liberdades fundamentais, incluindo a liberdade de pensamento, consciência, religião ou crença, para todos, sem distinção de raça, sexo, língua ou religião. (CONFERENCE ON SECURITY AND CO-OPERATION IN EUROPE, 1975, p. 6)
+
+Grupos de monitoramento de Helsinque, formados a partir de 1976 em Moscou e em repúblicas como Ucrânia, Lituânia, Geórgia e Armênia, passaram a documentar violações e a enviar relatórios ao Ocidente. A resposta do regime foi a repressão seletiva: prisões, exílios internos, internações psiquiátricas punitivas e o exílio forçado de Andrei Sakharov para Gorki em 1980, após suas críticas à invasão do Afeganistão. A repressão continha a dissidência organizada, mas confirmava, aos olhos de quem observava, exatamente aquilo que os dissidentes denunciavam.
+
+### 12.2. Legitimidade, nacionalidades e o cotidiano
+
+A erosão mais ampla, porém, não passava pelas organizações dissidentes. Passava pelas filas, pela escassez, pela segunda economia, pelo álcool, pela corrupção cotidiana e pela percepção de que os cargos e privilégios da *nomenklatura* — a elite partidária e administrativa estudada por Mikhail Voslensky — se transmitiam como herança, contradizendo a promessa igualitária fundadora (VOSLENSKY, 1984). Nas repúblicas não russas, somava-se a tensão entre a retórica da amizade dos povos e a russificação prática de carreiras, língua e decisões centrais. Nada disso, em 1985, derrubava o sistema por si só; mas explica por que, quando as reformas de Gorbachev abriram espaço de crítica, a defesa do velho modelo encontrou tão poucos defensores convictos fora do aparelho.
+
+---
+
+## 13. REFORMAS TENTADAS ANTES DE GORBACHEV
+
+Seria um erro concluir que ninguém, dentro do sistema, percebeu a crise. Economistas, sociólogos e dirigentes diagnosticaram os problemas com clareza crescente — e esbarraram, repetidamente, no limite político de corrigi-los.
+
+### 13.1. Da reforma de Kosygin ao experimento de 1983
+
+A reforma associada a Alexei Kosygin, a partir de 1965, tentou ampliar a autonomia das empresas e substituir parte das metas físicas por indicadores de vendas e rentabilidade, sem tocar em preços, propriedade ou monopólio político. Seu esvaziamento ao longo dos anos 1970 é o padrão que se repetiria: autonomia concedida no papel, recentralização na prática, sempre que a autonomia ameaçava o controle ministerial e partidário (NOVE, 1991; RUTLAND, 1992). Em julho de 1983, já sob Andropov, um experimento econômico concedeu a empresas selecionadas maior autonomia de autofinanciamento — sinal de que a busca por mecanismos novos continuava, ainda dentro dos limites do sistema.
+
+### 13.2. O Relatório de Novosibirsk, documento primário do diagnóstico interno
+
+Em abril de 1983, uma conferência fechada em Novosibirsk discutiu o documento preparado sob direção da socióloga Tatiana Zaslavskaya, sobre o aperfeiçoamento das relações de produção socialistas e as tarefas da sociologia econômica. O texto, de circulação interna, vazou para a imprensa ocidental ainda em 1983 e ficou conhecido como Relatório de Novosibirsk (ZASLAVSKAYA, 1984). Em síntese atribuída, Zaslavskaya argumentava que as instituições centralizadas de gestão, formadas cinco décadas antes, já não correspondiam ao nível de tecnologia, escolaridade e iniciativa da sociedade soviética, e que grupos com interesses estabelecidos resistiriam a qualquer reforma — diagnóstico que desafiava a doutrina oficial da unidade moral e política da sociedade socialista.
+
+O relatório importa por três razões documentais. Primeiro, prova que o diagnóstico estrutural da crise existia dentro da própria Academia de Ciências soviética, antes de Gorbachev. Segundo, mostra a linguagem disponível para dizê-lo: ainda marxista, ainda dentro do sistema, mas já incompatível com o triunfalismo oficial. Terceiro, antecipa o problema político central da perestroika: reformar significava enfrentar interesses organizados, não apenas corrigir fórmulas econômicas.
+
+### 13.3. Andropov: disciplina sem redesenho
+
+Yuri Andropov, ex-chefe do KGB, assumiu em novembro de 1982 com um programa de disciplina do trabalho, combate à corrupção e renovação de quadros, combinado com interesse por reformas econômicas estudadas por equipes que incluíam o jovem Mikhail Gorbachev. Sua gestão curta, encerrada pela morte em fevereiro de 1984, demonstrou ao mesmo tempo a consciência da crise no topo e o limite da resposta disciplinar: era possível punir absenteísmo e corrupção, mas não redesenhar incentivos, preços e informação apenas com campanhas. O interregno de Konstantin Chernenko, até março de 1985, confirmou o esgotamento da fórmula da estabilidade de quadros herdada de Brejnev.
+
+---
+
+## 14. O DEBATE DOS ESPECIALISTAS: CONSENSO E DIVERGÊNCIA
+
+Fechar a coleção exige separar o que é consenso do que continua disputado, para que o leitor não confunda interpretação com fato.
+
+### 14.1. O consenso
+
+Há consenso amplo em quatro pontos. Primeiro, a desaceleração foi real e prolongada, medida tanto pelas estatísticas oficiais do Produto Material Líquido quanto pelas reconstruções ocidentais, ainda que as taxas exatas divirjam por método (INTERNATIONAL MONETARY FUND, 1991). Segundo, a eficiência do capital caiu de forma persistente: cada unidade adicional de produto exigia investimento crescente (EASTERLY; FISCHER, 1995; KUKIĆ, 2024). Terceiro, as receitas de petróleo e gás dos anos 1970 aliviaram o balanço externo e adiaram ajustes, sem resolver produtividade, qualidade e incentivos (GUSTAFSON, 1985; GAIDAR, 2007). Quarto, a dissolução de 1991 não estava predeterminada em 1970 ou em 1985: foi resultado posterior de escolhas políticas, conflitos institucionais e mobilizações nacionais combinados à crise herdada.
+
+### 14.2. As divergências
+
+A primeira divergência é sobre a natureza do limite. Para Alec Nove e Peter Rutland, o problema era institucional e político: um sistema centralizado, sem preços informativos nem fiscalização independente, gerava incentivos perversos e bloqueava a própria reforma (NOVE, 1991; RUTLAND, 1992). Para Robert C. Allen, em interpretação divergente e influente, o planejamento havia sido eficaz para a industrialização e a desaceleração pós-1970 deveu-se em grande parte a erros de política — desvio de recursos para o setor militar e investimentos desperdiçados, como a expansão para recursos siberianos caros — mais do que a uma impossibilidade inerente do modelo (ALLEN, 2003). O leitor deve notar que Allen não nega a estagnação; disputa sua causa e, portanto, sua inevitabilidade.
+
+A segunda divergência é quantitativa: quanto custava a defesa. O orçamento oficial soviético declarava, em 1980, cerca de 17 bilhões de rublos, menos de 3% do produto recalculado em bases ocidentais — cifra que nenhum especialista aceita como completa. As estimativas ocidentais por custeio direto, como as da CIA, situavam o gasto real várias vezes acima, em faixas que, conforme autor, ano e método, vão de cerca de 12% a mais de 20% do produto nacional; Mark Harrison, ao revisar as estimativas e um documento interno de 1982 de autenticidade não plenamente assegurada, mostrou que a dispersão entre estimativas é ela mesma um dado histórico, produzido pelo sigilo soviético (HARRISON, 2003). Por isso este capítulo não apresenta um percentual único de gastos militares: apresenta a faixa, o método e o debate. Easterly e Fischer, por sua vez, encontraram evidência apenas modesta e tentativa de que o ônus da defesa tenha contribuído para o declínio do crescimento, cujo motor principal, em seu modelo, foi o produto marginal decrescente do capital (EASTERLY; FISCHER, 1995).
+
+A terceira divergência é o peso do petróleo. Yegor Gaidar, economista e ex-primeiro-ministro russo, sustentou que a história pode ser contada, de forma simplificada, como grãos e petróleo: a URSS tornou-se importadora estrutural de alimentos e pagou a conta com energia, de modo que a queda dos preços do petróleo nos anos 1980 retirou o amortecedor e expôs a insolvência do modelo (GAIDAR, 2007). Críticos dessa ênfase respondem que a crise de produtividade e de legitimidade é anterior e independente do preço do barril, e que o petróleo explica o adiamento e a forma do colapso fiscal, não a estagnação em si. As duas posições são compatíveis em parte: sem a renda energética, o ajuste teria vindo antes; sem a crise estrutural, a queda do petróleo seria um choque administrável, como foi para outros exportadores.
+
+### 14.3. O que este capítulo sustenta
+
+A interpretação que organiza este capítulo, à luz do debate, é a da interação: um modelo de mobilização extensiva que perdeu eficiência ao amadurecer; instituições que bloqueavam a correção dos próprios erros; uma sociedade que contornava o plano pela segunda economia e pagava, em saúde e mortalidade, parte do custo da estagnação; receitas energéticas que adiaram o ajuste; e uma superpotência que gastava em defesa e no Afeganistão recursos que a modernização civil disputava. Nenhum fator, isolado, explica o período. Juntos, eles explicam por que, em março de 1985, a nova liderança herdou não um país sem recursos, mas um sistema cuja capacidade de se corrigir estava em crise — e por que a tentativa de corrigi-lo, examinada no capítulo sobre as crises e a dissolução, teve consequências que ninguém, em 1970, poderia deduzir como necessárias.
+
+---
+
 ## CONCLUSÃO
 
 Entre 1970 e 1985, a União Soviética enfrentou um problema central: como manter uma economia de grande escala e uma posição de superpotência quando as fontes tradicionais de crescimento já não produziam resultados suficientes?
@@ -490,6 +599,22 @@ INTERNATIONAL MONETARY FUND. *A Study of the Soviet Economy*. 3 v. Washington, D
 
 ---
 
+ALLEN, Robert C. Farm to Factory: A Reinterpretation of the Soviet Industrial Revolution. Princeton: Princeton University Press, 2003.
+CENTRAL INTELLIGENCE AGENCY. The Costs of Soviet Involvement in Afghanistan. SOV 87-10007, fev. 1987. Documento desclassificado.
+CONFERENCE ON SECURITY AND CO-OPERATION IN EUROPE. Final Act. Helsinki, 1 ago. 1975.
+DAVIS, Christopher; FESHBACH, Murray. Rising Infant Mortality in the USSR in the 1970s. Washington, D.C.: U.S. Bureau of the Census, 1980.
+EASTERLY, William; FISCHER, Stanley. The Soviet Economic Decline. The World Bank Economic Review, v. 9, n. 3, p. 341-371, 1995.
+EBERSTADT, Nick. The Health Crisis in the USSR. The New York Review of Books, 19 fev. 1981.
+GAIDAR, Yegor. Collapse of an Empire: Lessons for Modern Russia. Washington, D.C.: Brookings Institution Press, 2007.
+GROSSMAN, Gregory. The Second Economy of the USSR. Problems of Communism, v. 26, n. 5, p. 25-40, set./out. 1977.
+HARRISON, Mark. How Much Did the Soviets Really Spend on Defence? New Evidence from the Close of the Brezhnev Era. University of Warwick, 2003. (Working paper).
+KIM, Byung-Yeon. Informal Economy Activities of Soviet Households: Size and Dynamics. University of Warwick, 2003. (Working paper).
+TREML, Vladimir G. Drinking and Alcohol Abuse in the USSR in the Early 1980s. In: U.S. CONGRESS. Joint Economic Committee. Gorbachev's Economic Plans. Washington, D.C., 1987. v. 2, p. 297-311.
+VOSLENSKY, Michael. Nomenklatura: Anatomy of the Soviet Ruling Class. Garden City: Doubleday, 1984.
+ZASLAVSKAYA, Tatiana. The Novosibirsk Report. Survey, v. 28, n. 1, p. 83-109, 1984.
+
+---
+
 ## FONTES COMPLEMENTARES PARA CONSULTA
 
 **1. Fundo Monetário Internacional — A Study of the Soviet Economy (1991)**
@@ -515,13 +640,39 @@ https://www.cambridge.org/core/books/politics-of-economic-stagnation-in-the-sovi
 **5. Alec Nove — The Soviet Economic Crisis (1991)**
 Análise das fragilidades do planejamento centralizado e das dificuldades enfrentadas pelas reformas econômicas de Gorbachev.
 
-https://journals.sagepub.com/doi/10.1177/002795019113800108`;
+https://journals.sagepub.com/doi/10.1177/002795019113800108
+
+**6. Gregory Grossman — The Second Economy of the USSR (1977)**
+Artigo clássico que definiu a segunda economia soviética; texto integral em biblioteca digital universitária.
+
+https://public.econ.duke.edu/webfiles/treml/grossman.294
+
+**7. William Easterly e Stanley Fischer — The Soviet Economic Decline (1995)**
+Estudo do Banco Mundial sobre produtividade do capital e declínio do crescimento; registro bibliográfico oficial.
+
+https://EconPapers.repec.org/RePEc:oup:wbecrv:v:9:y:1995:i:3:p:341-71
+
+**8. Mark Harrison — How Much Did the Soviets Really Spend on Defence? (2003)**
+Revisão das estimativas de gastos militares soviéticos e de documento interno de 1982; PDF acadêmico da Universidade de Warwick.
+
+https://wrap-test.warwick.ac.uk/1527/1/WRAP_Harrison_twerp662.pdf
+
+**9. Ata Final de Helsinque (1975) — OSCE**
+Documento primário integral, incluindo o Princípio VII sobre direitos humanos; PDF oficial da OSCE.
+
+https://news.osce.org/sites/default/files/f/documents/5/c/39501_1.pdf
+
+**10. CIA — The Costs of Soviet Involvement in Afghanistan (1987)**
+Estimativa desclassificada dos custos da guerra do Afeganistão, com método e incerteza declarados.
+
+https://archive.org/details/cia-readingroom-document-cia-rdp08s01350r000300950001-0
+`;
 
 export const CHAPTER_20: AcademicChapter = {
   topicId: 20,
   title: 'CRISE DO SISTEMA SOVIÉTICO: ESTAGNAÇÃO ECONÔMICA, BUROCRACIA E LIMITES DO PLANEJAMENTO CENTRAL (1970–1985)',
   subtitle: 'Crise e Falência Estrutural do Sistema Soviético · 1970–1985 · A Estagnação (Zastoy)',
-  authorCatedra: 'Cátedra de História Econômica e das Instituições · Capítulo Acadêmico nº 20',
+  authorCatedra: 'Cátedra de História Econômica e das Instituições · Capítulo Acadêmico nº 19',
   introduction: `Entre 1970 e 1985, a União das Repúblicas Socialistas Soviéticas (URSS) permaneceu uma superpotência militar, científica e industrial. Possuía um vasto território, importantes recursos naturais, capacidade nuclear, um programa espacial avançado e influência internacional. Entretanto, por trás dessa força, acumulavam-se dificuldades econômicas e institucionais que comprometiam sua capacidade de sustentar o crescimento e responder às necessidades da população.
 
 O período ficou associado à expressão russa *zastoy*, geralmente traduzida como “estagnação”. A palavra tornou-se uma referência para descrever a desaceleração econômica e a rigidez política das últimas décadas da liderança de Leonid Brejnev. Entretanto, não deve ser interpretada literalmente como ausência completa de crescimento ou paralisação de toda a economia. A produção continuou aumentando em diversos setores; o problema estava na perda de dinamismo, na eficiência insuficiente dos investimentos e na crescente dificuldade de converter os recursos disponíveis em ganhos de produtividade e melhorias proporcionais no consumo.
@@ -532,7 +683,10 @@ A economia soviética, portanto, não deixou simplesmente de produzir. Ela passo
 
 A pergunta central deste capítulo é: **por que um sistema capaz de mobilizar recursos em grande escala para a industrialização, a defesa e a exploração espacial encontrou dificuldades crescentes para sustentar o crescimento econômico e melhorar a vida cotidiana?**
 
-A resposta exige examinar não apenas o funcionamento do planejamento central, mas também a relação entre economia e poder político, as prioridades de investimento, a circulação de informações e os mecanismos institucionais que dificultavam a correção dos problemas.`,
+A resposta exige examinar não apenas o funcionamento do planejamento central, mas também a relação entre economia e poder político, as prioridades de investimento, a circulação de informações e os mecanismos institucionais que dificultavam a correção dos problemas.
+
+**Tese examinada neste capítulo.** O mito a examinar é o de que a União Soviética dos anos 1970 era uma superpotência em ascensão irreversível, cuja economia apenas aguardava ajustes administrativos para retomar o crescimento acelerado. O consenso entre historiadores e economistas da URSS tardia é mais preciso: houve desaceleração prolongada, perda de eficiência do capital e rigidez institucional, sem paralisação completa da produção (NOVE, 1991; EASTERLY; FISCHER, 1995; KUKIĆ, 2024). O debate permanece sobre o peso relativo de cada causa — planejamento e incentivos, burocracia partidária, petróleo, gastos militares, demografia e segunda economia — e é esse debate, com os dois lados citados, que o capítulo percorre até 1985, sem tratar a dissolução de 1991 como destino inevitável já inscrito em 1970.
+`,
   sections: [
     {
       number: "1",
@@ -955,7 +1109,108 @@ As reformas iniciadas por Gorbachev, os conflitos entre instituições centrais 
 Explicar retrospectivamente o período de Brejnev como se ele necessariamente conduzisse à dissolução seria substituir a análise histórica por uma narrativa teleológica.
 
 Em 1970, a URSS ainda possuía recursos, capacidade institucional e alternativas políticas. O resultado de 1991 não estava predeterminado.`
-    }
+    },
+    {
+      number: "10",
+      title: "SOCIEDADE, DEMOGRAFIA E SAÚDE: A CRISE FORA DAS FÁBRICAS",
+      content: `A estagnação não se mediu apenas em toneladas de aço ou taxas de crescimento. Ela apareceu também no corpo da população: mortalidade adulta crescente, expectativa de vida masculina em queda, alcoolismo, absenteísmo e uma segunda economia que compensava, fora do plano, aquilo que o plano não entregava. Um capítulo que fechasse a coleção apenas com ministérios e metas deixaria de fora a sociedade que sustentava — e ao mesmo tempo contornava — o sistema.
+
+### 10.1. Mortalidade, expectativa de vida e o silêncio estatístico
+
+Desde meados dos anos 1960, a URSS registrou um fenômeno raro entre países industrializados em tempo de paz: a mortalidade adulta voltou a subir e a expectativa de vida, sobretudo a masculina, recuou. Demógrafos ocidentais que reconstruíram as séries a partir de dados fragmentários concluíram que a deterioração era real e não um artefato estatístico; a partir de 1974, o governo soviético restringiu a publicação dos dados de mortalidade e, por volta de 1976, sua divulgação pública praticamente cessou, o que transformou a própria ausência de números em documento histórico (DAVIS; FESHBACH, 1980; EBERSTADT, 1981).
+
+Os valores exatos variam conforme a reconstrução, o território e o ano de referência, e devem ser lidos como faixa, não como cifra única. Vladimir Treml, economista da Duke University especializado em estatísticas soviéticas, sintetizou a trajetória assim: a expectativa de vida masculina ao nascer caiu cerca de cinco anos, de aproximadamente 67 anos em 1964 para cerca de 62 no fim dos anos 1970, recuperando cerca de um ano no início dos anos 1980 (TREML, 1987). Outras reconstruções demográficas chegam a valores próximos, com diferenças de um a dois anos conforme o método; o consenso está na direção e na magnitude da queda, não no decimal.
+
+### 10.2. Álcool: consumo, produtividade e mortes evitáveis
+
+O álcool foi o principal mediador entre a crise social e a crise econômica. Treml estimou que, entre 1955 e 1984, o consumo de álcool cresceu cerca de duas vezes e meia, ultrapassando 16 litros de álcool absoluto por ano por pessoa de 15 anos ou mais no início dos anos 1980, com bebidas destiladas respondendo por cerca de 62–63% do total — padrão associado a mais violência, acidentes e intoxicações fatais do que o consumo predominante de vinho ou cerveja (TREML, 1987). Estimativas soviéticas contemporâneas de consumo per capita eram menores, porque excluíam parte da produção caseira ilegal, o *samogon*; por isso a literatura trabalha com faixas e declara o método, em vez de um número seco.
+
+As consequências apareciam em três registros. Primeiro, a mortalidade: Treml calculou que, no início dos anos 1980, mortes prematuras direta ou indiretamente ligadas ao álcool respondiam por cerca de um quinto de todas as mortes, concentradas entre homens em idade de trabalho, e que as mortes por intoxicação alcoólica aguda chegaram a cerca de 51 mil ao ano no fim dos anos 1970 (TREML, 1987). Segundo, a produtividade: estatísticos soviéticos citados por Treml estimavam, já no início dos anos 1970, que o abuso de álcool reduzia a produtividade do trabalho em cerca de 10% (TREML, 1987). Terceiro, as finanças do Estado: a venda de vodca gerava receita orçamentária relevante via imposto sobre circulação, o que criava um conflito de interesses documentado — combater o alcoolismo significava abrir mão de receita. As resoluções partidárias e governamentais contra a embriaguez de 1958 e de 1972, com restrição de horários de venda e centros de tratamento pelo trabalho, tiveram efeito breve e foram esvaziadas, em parte, por esse custo fiscal.
+
+É importante não transformar o álcool em explicação única. Ele agravava a mortalidade cardiovascular, os acidentes e o absenteísmo, mas atuava sobre uma população já submetida a dieta, tabagismo, poluição industrial, condições de moradia e um sistema de saúde extensivo em cobertura e desigual em qualidade. O debate entre demógrafos é sobre pesos relativos; o consenso é que nenhum indicador social da URSS tardia pode ser lido sem o álcool.
+
+### 10.3. A segunda economia: o plano e o seu avesso
+
+Em 1977, o economista Gregory Grossman, da Universidade da Califórnia em Berkeley, deu nome e definição ao fenômeno que todo cidadão soviético conhecia na prática. Em síntese atribuída, a segunda economia compreendia a produção e a troca realizadas para ganho privado direto ou em contravenção consciente da lei vigente, incluindo atividades privadas legais mas ideologicamente estranhas ao sistema, como o lote privado agrícola (GROSSMAN, 1977). A citação direta curta da definição, no original, é a seguinte: "being directly for private gain" e "in some significant respect in knowing contravention of existing law" (GROSSMAN, 1977, p. 25).
+
+O lote privado ilustra a escala do avesso do plano. Grossman registrou que, em 1974, a agricultura privada respondia por quase um terço das horas de trabalho agrícola e por quase um décimo das horas de toda a economia; cerca de 50 milhões de lotes minúsculos, ocupando em torno de 3% da terra cultivada, produziam mais de um quarto da produção agrícola bruta, com peso especial em batata, hortaliças, frutas e produtos animais (GROSSMAN, 1977). Ou seja: o setor formalmente marginal sustentava parte decisiva da mesa soviética, enquanto os kolkozes e sovkozes, com a quase totalidade da terra e dos investimentos, não garantiam o abastecimento — fato que conecta esta seção às importações de grãos tratadas no capítulo.
+
+Quanto ao tamanho total da segunda economia, os números são disputados e dependem do que se conta: apenas o ilegal, ou também o privado legal; renda das famílias, ou valor adicionado nas contas nacionais. Pesquisas com emigrados conduzidas por Grossman e Treml estimaram que, no fim dos anos 1970, a população urbana obtinha cerca de 30% de sua renda de fontes não oficiais, com variação regional forte — menor na Rússia central e nos Bálticos, maior no Cáucaso e na Ásia Central. Estudos posteriores com dados arquivísticos de orçamentos familiares soviéticos chegaram a valores menores para o valor adicionado informal, da ordem de 6,8% do produto nacional bruto em média entre 1969 e 1990, com cerca de 23% da despesa das famílias passando pela economia informal (KIM, 2003). As duas cifras não se contradizem necessariamente: medem coisas diferentes, com métodos diferentes. O que o consenso sustenta é a função: a segunda economia tornava o sistema mais suportável e mais duradouro, ao mesmo tempo em que corroía a autoridade do plano, alimentava a corrupção e desviava recursos do setor oficial.`
+    },
+    {
+      number: "11",
+      title: "O AFEGANISTÃO E O CUSTO EXTERNO DA SUPERPOTÊNCIA",
+      content: `Em dezembro de 1979, a URSS invadiu o Afeganistão para sustentar um governo aliado em crise. A decisão, tomada por um círculo restrito da liderança, transformou-se numa guerra de quase uma década que o capítulo precisa registrar por três razões: custo humano, custo econômico e custo de legitimidade — sem exagerar nenhum dos três.
+
+### 11.1. Custo humano e custo econômico, com faixa e método
+
+As estimativas contemporâneas da inteligência norte-americana, hoje desclassificadas e portanto fontes primárias do que Washington sabia e de como calculava, são instrutivas justamente por declararem método e incerteza. Um estudo da CIA de fevereiro de 1987 estimou que, da invasão em dezembro de 1979 até 1986, os soviéticos haviam gasto cerca de 15 bilhões de rublos na condução da guerra, dos quais cerca de 3 bilhões teriam sido gastos mesmo sem a ocupação; em 1985 e 1986, o gasto anual aproximava-se de 3 bilhões de rublos, algo como 2 a 2,5% do gasto total de defesa, e a própria agência advertia que sua estimativa tendia mais ao alto do que ao baixo, sobretudo pelo custo atribuído às perdas de aeronaves (CENTRAL INTELLIGENCE AGENCY, 1987).
+
+O mesmo estudo julgava que a guerra ainda não era um dreno substancial da economia soviética como um todo, embora seus custos crescessem mais rápido que o gasto de defesa total (CENTRAL INTELLIGENCE AGENCY, 1987). Essa avaliação contemporânea corrige duas narrativas posteriores simplistas: a de que o Afeganistão, sozinho, faliu a URSS, e a de que ele não custou nada. Custou, crescia e pesava sobre um orçamento já pressionado, mas a crise estrutural descrita neste capítulo é anterior a 1979 e mais profunda que a guerra.
+
+No custo humano soviético, as estimativas variam conforme a contagem — mortos em combate, mortos por ferimentos e doenças, desaparecidos. A CIA estimava, até 1986, entre 30 mil e 35 mil baixas de combate soviéticas, cerca de um terço delas fatais (CENTRAL INTELLIGENCE AGENCY, 1987). Balanços posteriores, com acesso a registros soviéticos e russos, convergiram para uma ordem de grandeza de cerca de 15 mil militares soviéticos mortos ao longo de toda a guerra, até a retirada de 1989. Para o Afeganistão, o custo foi de outra escala: mortes civis estimadas na casa das centenas de milhares a mais de um milhão, conforme o método, e milhões de refugiados — faixa ampla que deve ser apresentada como tal, sem falsa precisão.
+
+### 11.2. Custo político: detente, boicote e legitimidade
+
+O custo político foi imediato. A invasão encerrou o ciclo da detente, provocou o boicote liderado pelos Estados Unidos aos Jogos Olímpicos de Moscou de 1980, embargos de grãos e tecnologia e um endurecimento da corrida armamentista justamente quando a economia soviética menos podia financiá-la. Internamente, a guerra atingiu famílias de recrutas, alimentou o cinismo de uma geração e deu à dissidência um tema que o regime não conseguia censurar por completo. A superpotência que se apresentava como defensora da paz e do anti-imperialismo passava a ocupar um país vizinho pobre — contradição explorada por adversários externos e percebida dentro da própria sociedade soviética.`
+    },
+    {
+      number: "12",
+      title: "DISSIDÊNCIA, HELSINQUE E A EROSÃO DA LEGITIMIDADE",
+      content: `A crise do sistema não era só econômica. Era também uma crise de crença: a distância entre o discurso oficial e a experiência cotidiana corroía a legitimidade do Partido, sobretudo entre jovens urbanos, intelectuais e nacionalidades não russas. A dissidência organizada era pequena e reprimida; seu significado histórico está menos no tamanho do que em ter formulado, com documentos, a linguagem com que o próprio sistema seria julgado.
+
+### 12.1. A Ata Final de Helsinque como fonte primária
+
+Em 1º de agosto de 1975, a URSS assinou a Ata Final da Conferência sobre Segurança e Cooperação na Europa, em Helsinque, buscando o reconhecimento ocidental das fronteiras do pós-guerra. O documento, porém, continha o Princípio VII, cujo compromisso os dissidentes passariam a cobrar literalmente. Em citação direta longa, na tradução do trecho oficial em inglês:
+
+> Os Estados participantes respeitarão os direitos humanos e as liberdades fundamentais, incluindo a liberdade de pensamento, consciência, religião ou crença, para todos, sem distinção de raça, sexo, língua ou religião. (CONFERENCE ON SECURITY AND CO-OPERATION IN EUROPE, 1975, p. 6)
+
+Grupos de monitoramento de Helsinque, formados a partir de 1976 em Moscou e em repúblicas como Ucrânia, Lituânia, Geórgia e Armênia, passaram a documentar violações e a enviar relatórios ao Ocidente. A resposta do regime foi a repressão seletiva: prisões, exílios internos, internações psiquiátricas punitivas e o exílio forçado de Andrei Sakharov para Gorki em 1980, após suas críticas à invasão do Afeganistão. A repressão continha a dissidência organizada, mas confirmava, aos olhos de quem observava, exatamente aquilo que os dissidentes denunciavam.
+
+### 12.2. Legitimidade, nacionalidades e o cotidiano
+
+A erosão mais ampla, porém, não passava pelas organizações dissidentes. Passava pelas filas, pela escassez, pela segunda economia, pelo álcool, pela corrupção cotidiana e pela percepção de que os cargos e privilégios da *nomenklatura* — a elite partidária e administrativa estudada por Mikhail Voslensky — se transmitiam como herança, contradizendo a promessa igualitária fundadora (VOSLENSKY, 1984). Nas repúblicas não russas, somava-se a tensão entre a retórica da amizade dos povos e a russificação prática de carreiras, língua e decisões centrais. Nada disso, em 1985, derrubava o sistema por si só; mas explica por que, quando as reformas de Gorbachev abriram espaço de crítica, a defesa do velho modelo encontrou tão poucos defensores convictos fora do aparelho.`
+    },
+    {
+      number: "13",
+      title: "REFORMAS TENTADAS ANTES DE GORBACHEV",
+      content: `Seria um erro concluir que ninguém, dentro do sistema, percebeu a crise. Economistas, sociólogos e dirigentes diagnosticaram os problemas com clareza crescente — e esbarraram, repetidamente, no limite político de corrigi-los.
+
+### 13.1. Da reforma de Kosygin ao experimento de 1983
+
+A reforma associada a Alexei Kosygin, a partir de 1965, tentou ampliar a autonomia das empresas e substituir parte das metas físicas por indicadores de vendas e rentabilidade, sem tocar em preços, propriedade ou monopólio político. Seu esvaziamento ao longo dos anos 1970 é o padrão que se repetiria: autonomia concedida no papel, recentralização na prática, sempre que a autonomia ameaçava o controle ministerial e partidário (NOVE, 1991; RUTLAND, 1992). Em julho de 1983, já sob Andropov, um experimento econômico concedeu a empresas selecionadas maior autonomia de autofinanciamento — sinal de que a busca por mecanismos novos continuava, ainda dentro dos limites do sistema.
+
+### 13.2. O Relatório de Novosibirsk, documento primário do diagnóstico interno
+
+Em abril de 1983, uma conferência fechada em Novosibirsk discutiu o documento preparado sob direção da socióloga Tatiana Zaslavskaya, sobre o aperfeiçoamento das relações de produção socialistas e as tarefas da sociologia econômica. O texto, de circulação interna, vazou para a imprensa ocidental ainda em 1983 e ficou conhecido como Relatório de Novosibirsk (ZASLAVSKAYA, 1984). Em síntese atribuída, Zaslavskaya argumentava que as instituições centralizadas de gestão, formadas cinco décadas antes, já não correspondiam ao nível de tecnologia, escolaridade e iniciativa da sociedade soviética, e que grupos com interesses estabelecidos resistiriam a qualquer reforma — diagnóstico que desafiava a doutrina oficial da unidade moral e política da sociedade socialista.
+
+O relatório importa por três razões documentais. Primeiro, prova que o diagnóstico estrutural da crise existia dentro da própria Academia de Ciências soviética, antes de Gorbachev. Segundo, mostra a linguagem disponível para dizê-lo: ainda marxista, ainda dentro do sistema, mas já incompatível com o triunfalismo oficial. Terceiro, antecipa o problema político central da perestroika: reformar significava enfrentar interesses organizados, não apenas corrigir fórmulas econômicas.
+
+### 13.3. Andropov: disciplina sem redesenho
+
+Yuri Andropov, ex-chefe do KGB, assumiu em novembro de 1982 com um programa de disciplina do trabalho, combate à corrupção e renovação de quadros, combinado com interesse por reformas econômicas estudadas por equipes que incluíam o jovem Mikhail Gorbachev. Sua gestão curta, encerrada pela morte em fevereiro de 1984, demonstrou ao mesmo tempo a consciência da crise no topo e o limite da resposta disciplinar: era possível punir absenteísmo e corrupção, mas não redesenhar incentivos, preços e informação apenas com campanhas. O interregno de Konstantin Chernenko, até março de 1985, confirmou o esgotamento da fórmula da estabilidade de quadros herdada de Brejnev.`
+    },
+    {
+      number: "14",
+      title: "O DEBATE DOS ESPECIALISTAS: CONSENSO E DIVERGÊNCIA",
+      content: `Fechar a coleção exige separar o que é consenso do que continua disputado, para que o leitor não confunda interpretação com fato.
+
+### 14.1. O consenso
+
+Há consenso amplo em quatro pontos. Primeiro, a desaceleração foi real e prolongada, medida tanto pelas estatísticas oficiais do Produto Material Líquido quanto pelas reconstruções ocidentais, ainda que as taxas exatas divirjam por método (INTERNATIONAL MONETARY FUND, 1991). Segundo, a eficiência do capital caiu de forma persistente: cada unidade adicional de produto exigia investimento crescente (EASTERLY; FISCHER, 1995; KUKIĆ, 2024). Terceiro, as receitas de petróleo e gás dos anos 1970 aliviaram o balanço externo e adiaram ajustes, sem resolver produtividade, qualidade e incentivos (GUSTAFSON, 1985; GAIDAR, 2007). Quarto, a dissolução de 1991 não estava predeterminada em 1970 ou em 1985: foi resultado posterior de escolhas políticas, conflitos institucionais e mobilizações nacionais combinados à crise herdada.
+
+### 14.2. As divergências
+
+A primeira divergência é sobre a natureza do limite. Para Alec Nove e Peter Rutland, o problema era institucional e político: um sistema centralizado, sem preços informativos nem fiscalização independente, gerava incentivos perversos e bloqueava a própria reforma (NOVE, 1991; RUTLAND, 1992). Para Robert C. Allen, em interpretação divergente e influente, o planejamento havia sido eficaz para a industrialização e a desaceleração pós-1970 deveu-se em grande parte a erros de política — desvio de recursos para o setor militar e investimentos desperdiçados, como a expansão para recursos siberianos caros — mais do que a uma impossibilidade inerente do modelo (ALLEN, 2003). O leitor deve notar que Allen não nega a estagnação; disputa sua causa e, portanto, sua inevitabilidade.
+
+A segunda divergência é quantitativa: quanto custava a defesa. O orçamento oficial soviético declarava, em 1980, cerca de 17 bilhões de rublos, menos de 3% do produto recalculado em bases ocidentais — cifra que nenhum especialista aceita como completa. As estimativas ocidentais por custeio direto, como as da CIA, situavam o gasto real várias vezes acima, em faixas que, conforme autor, ano e método, vão de cerca de 12% a mais de 20% do produto nacional; Mark Harrison, ao revisar as estimativas e um documento interno de 1982 de autenticidade não plenamente assegurada, mostrou que a dispersão entre estimativas é ela mesma um dado histórico, produzido pelo sigilo soviético (HARRISON, 2003). Por isso este capítulo não apresenta um percentual único de gastos militares: apresenta a faixa, o método e o debate. Easterly e Fischer, por sua vez, encontraram evidência apenas modesta e tentativa de que o ônus da defesa tenha contribuído para o declínio do crescimento, cujo motor principal, em seu modelo, foi o produto marginal decrescente do capital (EASTERLY; FISCHER, 1995).
+
+A terceira divergência é o peso do petróleo. Yegor Gaidar, economista e ex-primeiro-ministro russo, sustentou que a história pode ser contada, de forma simplificada, como grãos e petróleo: a URSS tornou-se importadora estrutural de alimentos e pagou a conta com energia, de modo que a queda dos preços do petróleo nos anos 1980 retirou o amortecedor e expôs a insolvência do modelo (GAIDAR, 2007). Críticos dessa ênfase respondem que a crise de produtividade e de legitimidade é anterior e independente do preço do barril, e que o petróleo explica o adiamento e a forma do colapso fiscal, não a estagnação em si. As duas posições são compatíveis em parte: sem a renda energética, o ajuste teria vindo antes; sem a crise estrutural, a queda do petróleo seria um choque administrável, como foi para outros exportadores.
+
+### 14.3. O que este capítulo sustenta
+
+A interpretação que organiza este capítulo, à luz do debate, é a da interação: um modelo de mobilização extensiva que perdeu eficiência ao amadurecer; instituições que bloqueavam a correção dos próprios erros; uma sociedade que contornava o plano pela segunda economia e pagava, em saúde e mortalidade, parte do custo da estagnação; receitas energéticas que adiaram o ajuste; e uma superpotência que gastava em defesa e no Afeganistão recursos que a modernização civil disputava. Nenhum fator, isolado, explica o período. Juntos, eles explicam por que, em março de 1985, a nova liderança herdou não um país sem recursos, mas um sistema cuja capacidade de se corrigir estava em crise — e por que a tentativa de corrigi-lo, examinada no capítulo sobre as crises e a dissolução, teve consequências que ninguém, em 1970, poderia deduzir como necessárias.`
+    },
   ],
   conclusion: `Entre 1970 e 1985, a União Soviética enfrentou um problema central: como manter uma economia de grande escala e uma posição de superpotência quando as fontes tradicionais de crescimento já não produziam resultados suficientes?
 
@@ -978,6 +1233,19 @@ A estagnação soviética não representou o desaparecimento imediato de uma sup
     "NOVE, Alec. The Soviet Economic Crisis. National Institute Economic Review, v. 138, n. 1, p. 84–96, nov. 1991. DOI: 10.1177/002795019113800108.",
     "RUTLAND, Peter. The Politics of Economic Stagnation in the Soviet Union. Cambridge: Cambridge University Press, 1992.",
     "UNITED STATES DEPARTMENT OF STATE. Foreign Relations of the United States, 1981–1988. v. V: Soviet Union, March 1985–October 1986. Washington, D.C.: U.S. Government Printing Office.",
-    "INTERNATIONAL MONETARY FUND. A Study of the Soviet Economy. 3 v. Washington, D.C.: International Monetary Fund, 1991."
+    "INTERNATIONAL MONETARY FUND. A Study of the Soviet Economy. 3 v. Washington, D.C.: International Monetary Fund, 1991.",
+    "ALLEN, Robert C. Farm to Factory: A Reinterpretation of the Soviet Industrial Revolution. Princeton: Princeton University Press, 2003.",
+    "CENTRAL INTELLIGENCE AGENCY. The Costs of Soviet Involvement in Afghanistan. SOV 87-10007, fev. 1987. Documento desclassificado.",
+    "CONFERENCE ON SECURITY AND CO-OPERATION IN EUROPE. Final Act. Helsinki, 1 ago. 1975.",
+    "DAVIS, Christopher; FESHBACH, Murray. Rising Infant Mortality in the USSR in the 1970s. Washington, D.C.: U.S. Bureau of the Census, 1980.",
+    "EASTERLY, William; FISCHER, Stanley. The Soviet Economic Decline. The World Bank Economic Review, v. 9, n. 3, p. 341-371, 1995.",
+    "EBERSTADT, Nick. The Health Crisis in the USSR. The New York Review of Books, 19 fev. 1981.",
+    "GAIDAR, Yegor. Collapse of an Empire: Lessons for Modern Russia. Washington, D.C.: Brookings Institution Press, 2007.",
+    "GROSSMAN, Gregory. The Second Economy of the USSR. Problems of Communism, v. 26, n. 5, p. 25-40, set./out. 1977.",
+    "HARRISON, Mark. How Much Did the Soviets Really Spend on Defence? New Evidence from the Close of the Brezhnev Era. University of Warwick, 2003. (Working paper).",
+    "KIM, Byung-Yeon. Informal Economy Activities of Soviet Households: Size and Dynamics. University of Warwick, 2003. (Working paper).",
+    "TREML, Vladimir G. Drinking and Alcohol Abuse in the USSR in the Early 1980s. In: U.S. CONGRESS. Joint Economic Committee. Gorbachev's Economic Plans. Washington, D.C., 1987. v. 2, p. 297-311.",
+    "VOSLENSKY, Michael. Nomenklatura: Anatomy of the Soviet Ruling Class. Garden City: Doubleday, 1984.",
+    "ZASLAVSKAYA, Tatiana. The Novosibirsk Report. Survey, v. 28, n. 1, p. 83-109, 1984."
   ]
 };
