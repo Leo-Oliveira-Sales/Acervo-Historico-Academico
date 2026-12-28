@@ -9,6 +9,7 @@ import { CHAPTER_IDEOLOGIAS_07 } from '../chapters/chapter_ideologias_07';
 import { CHAPTER_IDEOLOGIAS_08 } from '../chapters/chapter_ideologias_08';
 import { CHAPTER_IDEOLOGIAS_09 } from '../chapters/chapter_ideologias_09';
 import { CHAPTER_IDEOLOGIAS_10 } from '../chapters/chapter_ideologias_10';
+import { CHAPTER_IDEOLOGIAS_12 } from '../chapters/chapter_ideologias_12';
 
 export const IDEOLOGIAS_CHAPTERS: Record<number, AcademicChapter> = {
   // =========================================================================
@@ -57,6 +58,11 @@ export const IDEOLOGIAS_CHAPTERS: Record<number, AcademicChapter> = {
   // =========================================================================
   111: CHAPTER_IDEOLOGIAS_10,
   110: CHAPTER_IDEOLOGIAS_10,
+
+  // =========================================================================
+  // CAPÍTULO 12 (TÓPICO 114): HISTÓRIA DO ASSISTENCIALISMO
+  // =========================================================================
+  114: CHAPTER_IDEOLOGIAS_12,
 
   // =========================================================================
   // CAPÍTULO 02 (TÓPICO 112): FILOSOFIA POLÍTICA, REVOLUÇÃO E ESTADO SOCIAL

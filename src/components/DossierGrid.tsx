@@ -106,7 +106,7 @@ export const DossierGrid: React.FC<DossierGridProps> = ({
         <div className="flex items-center gap-1.5 overflow-x-auto pb-1 text-xs touch-pan-x no-scrollbar scroll-smooth w-full max-w-full">
           {isIdeologias ? (
             [
-              { id: 'todos', label: 'Todos os 11 Capítulos' },
+              { id: 'todos', label: 'Todos os 12 Capítulos' },
               { id: '1-2', label: '1–2. Iluminismo & Origens da Revolução' },
               { id: '3-4', label: '3–4. Capitalismo & Socialismo' },
               { id: '5-6', label: '5–6. Marxismo & Comunismo' },
