@@ -1,0 +1,189 @@
+// Links novos verificados em 28/12/2026 para a aba Citações e Documentos.
+// Fonte: links-por-capitulo-citacoes-documentos.md (URLs transcritas exatamente como verificadas).
+// Chave = topic id do capítulo (URSS 1–19; Ideologias 101–113; Guerras 201–210).
+
+export interface VerifiedLink {
+  title: string;
+  url: string;
+  note?: string;
+}
+
+export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
+  // URSS
+  // URSS 01 — Revolução Russa 1917
+  1: [
+    { title: "EuroDocs/BYU — Russia: Revolution (Teses de Abril, Decreto da Paz)", url: "https://eudocs.lib.byu.edu/index.php/Russia:_Revolution", note: "Biblioteca digital universitária, documentos primários." },
+    { title: "WWI Document Archive/BYU — 1917 Documents", url: "https://wwi.lib.byu.edu/index.php/1917_Documents", note: "Coleção documental 1917." },
+  ],
+  // URSS 02 — Lenin e Bolchevismo
+  2: [
+    { title: "Lenin, Cartas de Longe, carta 4 (Marxists.org)", url: "https://www.marxists.org/archive/lenin/works/1917/lfafar/fourth.htm", note: "Texto primário, domínio público." },
+    { title: "Lenin, Imperialismo e a cisão do socialismo, 1916 (Marxists.org)", url: "https://www.marxists.org/archive/lenin/works/1916/oct/x01.htm", note: "Texto primário." },
+  ],
+  // URSS 03 — Stalin e Grande Terror
+  3: [
+    { title: "Werth — NKVD mass secret national operations, 1937–1938 (Sciences Po)", url: "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/nkvd-mass-secret-national-operations-august-1937-november-1938.html", note: "Documento/estudo da Ordem 00447 e operações nacionais." },
+    { title: "Map of Memory — Great Terror 1937–1938", url: "https://en.mapofmemory.org/great-terror-1937-1938", note: "Memorial/arquivo de lugares e vítimas." },
+  ],
+  // URSS 04 — Perseguição Religiosa, Científica e Censura
+  4: [
+    { title: "LOC — Revelations from the Russian Archives: campanhas antirreligiosas/censura", url: "https://www.loc.gov/exhibits/archives/intn.html", note: "Library of Congress, exposição com documentos." },
+    { title: "Zaslavsky, Censorship in the Soviet Union, Society 2022 (DOI)", url: "https://doi.org/10.1007/s12115-022-00721-z", note: "Artigo científico, link oficial DOI." },
+  ],
+  // URSS 05 — Economia e Sociedade
+  5: [
+    { title: "Davies, Harrison & Wheatcroft — The Economic Transformation of the Soviet Union, 1913–1945 (Cambridge UP)", url: "https://www.cambridge.org/core/books/economic-transformation-of-the-soviet-union-19131945/4E8FDD10A13D1ADABF12C130A05607AF", note: "Obra central, página oficial da editora." },
+  ],
+  // URSS 06 — Expansão e Ocupações
+  6: [
+    { title: "Protocolo secreto adicional, 23/08/1939 — esferas, Bálticos, Bessarábia (Avalon/Yale)", url: "https://avalon.law.yale.edu/20th_century/addsepro.asp", note: "Documento primário." },
+  ],
+  // URSS 07 — Crises e Dissolução
+  7: [
+    { title: "Office of the Historian — Collapse of the Soviet Union", url: "https://history.state.gov/milestones/1989-1992/collapse-soviet-union", note: "Página oficial aposentada/sem manutenção." },
+  ],
+  // URSS 08 — Stalin, Hitler e Nazismo: Pactos
+  8: [
+    { title: "Pacto de não agressão germano-soviético, Blue Book (Avalon/Yale)", url: "https://avalon.law.Yale.edu/wwii/blbk61.asp", note: "Texto do pacto." },
+    { title: "Protocolo confidencial, 28/09/1939 (Avalon via Britannica primary source)", url: "https://cdn.britannica.com/primary_source/avalon/20th_century/conproto.asp", note: "Documento primário (Avalon via Britannica)." },
+  ],
+  // URSS 09 — Comunismo e Fascismo
+  9: [
+    { title: "Artigo Cambridge 2022 sobre fascismo/comunismo (DOI)", url: "https://doi.org/10.1017/S0010417521000384", note: "Artigo científico; não substitui a obra central." },
+  ],
+  // URSS 10 — Cooperação Militar Teuto-Soviética
+  10: [
+    { title: "Tratado de Rapallo, 16/04/1922 — texto (GHDI)", url: "https://germanhistorydocs.org/en/weimar-germany-1918-1933/german-russian-treaty-of-rapallo-april-16-1922", note: "Documento primário traduzido, fonte citada Avalon/Reichs-Gesetzblatt." },
+  ],
+  // URSS 11 — Gulag
+  11: [
+    { title: "Hoover Institution — Prisons and Forced Labor (guia de arquivo)", url: "https://guides.hoover.org/c.php?g=1410647&p=10446428", note: "Guia arquivístico." },
+    { title: "Hoover — Gulag: Life Inside", url: "https://www.hoover.org/research/gulag-life-inside", note: "Página oficial de pesquisa/exposição." },
+  ],
+  // URSS 12 — Fomes / Holodomor
+  12: [
+    { title: "Resolução sobre coletas de grãos, 14/12/1932 (HREC)", url: "https://education.holodomor.ca/teaching-materials/primary-documents/resolution-of-cc-aucpb-and-ussr-snk-on-grain-procurements-in-ukraine-the-northern-caucasus-and-the-western-oblast/", note: "Documento primário, com cotas RGASPI/TsDAHO." },
+    { title: "Pyrih — Holodomor (PDF público HREC)", url: "https://education.holodomor.ca/wp-content/uploads/2017/09/Pyrih-Holodomor-Book_ENG_June2011.pdf", note: "PDF público oficial do centro." },
+  ],
+  // URSS 13 — Katyn
+  13: [
+    { title: "IPN — decisão CEDH Janowiec (Katyn)", url: "https://katyn.ipn.gov.pl/download/42/13579/Decyzjaodopuszcalnosci.pdf", note: "PDF oficial; cita Beria 05/03/1940, Shelepin 03/03/1959 e 21.857 vítimas." },
+    { title: "Yale UP — Katyn (página da obra; página antiga com aviso)", url: "https://drupal.yalebooks.yale.edu/book/9780300195477/katyn", note: "Editora oficial; página antiga, com aviso." },
+  ],
+  // URSS 14 — Nacionalidades e Deportações
+  14: [
+    { title: "MFA Ucrânia — deportação dos tártaros da Crimeia, 1944", url: "https://usa.mfa.gov.ua/en/news/22718-deportacija-krimsykih-tatar-1944-r-ta-zahodi-shho-vzhivajutysya-uryadom-ukrajini-z-metoju-oblashtuvannya-ta-integraciji-v-ukrajinsyke-suspilystvo-kolishnih-deportovanihkrimsykih-tatar", note: "Fonte oficial estatal." },
+  ],
+  // URSS 15 — Guerra Fria e Espionagem
+  15: [
+    { title: "CIA/CSI — Venona: Soviet Espionage and the American Response, 1939–1957", url: "https://www.cia.gov/resources/csi/books-monographs/venona/", note: "Página oficial com PDFs desclassificados." },
+    { title: "CIA — Venona Part II: Selected Messages 1939–1957 (PDF público oficial)", url: "https://cia.gov/resources/csi/static/Venona-Part-II-Selected-Messages-1939-1957.pdf", note: "Mensagens primárias." },
+  ],
+  // URSS 16 — Dissidência e Samizdat
+  16: [
+    { title: "NSArchive/GWU — Alexeyeva e o movimento dissidente (NSAEBB387)", url: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB387/", note: "Documentos desclassificados." },
+    { title: "NSArchive/GWU — Moscow Helsinki Group, 30 anos (NSAEBB191)", url: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB191/index.htm", note: "Documentos." },
+    { title: "Bukovsky Archive — relatório KGB 15/11/1976 (trad. Savranskaya/NSArchive)", url: "https://bukovsky-archive.com/2018/09/12/15-november-1976/", note: "Documento primário traduzido." },
+  ],
+  // URSS 17 — Propaganda e Agitprop
+  17: [
+    { title: "Brandenberger — catálogo Stanford/Hoover-Yale (biblioteca)", url: "https://searchworks.stanford.edu/view/13037498", note: "Registro bibliográfico oficial." },
+    { title: "Introdução do autor, Univ. of Richmond (PDF/página acadêmica)", url: "http://scholarship.richmond.edu/bookshelf/58", note: "Texto acadêmico aberto." },
+  ],
+  // URSS 18 — Intervenções no Bloco Oriental
+  18: [
+    { title: "Wilson Center — Looking Back at the Cold War: 1956", url: "https://www.wilsoncenter.org/article/looking-back-the-cold-war-1956", note: "Artigo oficial do centro (Hungria, Polônia, doutrina Brezhnev avant la lettre)." },
+    { title: "Wilson Center CWIHP Bulletin 2 — Inside the Warsaw Pact (1956/1968)", url: "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACF1C1.pdf", note: "Boletim com documentos traduzidos." },
+  ],
+  // URSS 19 — Crise do Sistema Soviético 1970–1985
+  19: [
+    { title: "Registro bibliográfico, Univ. of Wisconsin Library", url: "https://search.library.wisc.edu/catalog/999698010902121", note: "Biblioteca universitária." },
+  ],
+  // Ideologias
+  // Ideologias 01 — Iluminismo e Pensamento Moderno
+  101: [
+    { title: "Rousseau — The Social Contract and Discourses (Liberty Fund, Online Library of Liberty)", url: "https://oll.libertyfund.org/titles/638", note: "Edição de domínio público em biblioteca digital." },
+  ],
+  // Ideologias 02 — França 1715–1975
+  112: [
+    { title: "Declaração dos Direitos do Homem e do Cidadão, 1789 — texto oficial (Légifrance)", url: "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000697056/2023-12-12", note: "Fonte oficial francesa." },
+    { title: "Élysée — The Declaration of the Rights of Man and of the Citizen (cita Archives nationales AE/II/1129)", url: "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen", note: "Página oficial com cota arquivística." },
+  ],
+  // Ideologias 03 — Revolução Industrial e Capitalismo
+  103: [
+    { title: "Parliament UK — Factory Act 1833", url: "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/", note: "Página oficial do Parlamento." },
+  ],
+  // Ideologias 05 — Marx e Engels
+  105: [
+    { title: "Marx — Capital, vol. I (Marxists.org, domínio público)", url: "https://www.marxists.org/archive/marx/works/1867-c1/", note: "Texto primário." },
+    { title: "Marx/Engels — índice de obras (Marxists.org)", url: "https://www.marxists.org/archive/marx/works/index.htm", note: "Acervo primário." },
+    { title: "IISH — Marx-Engels Papers online (arquivo, com UNESCO Memory of the World)", url: "https://ialhi-foundation.org/marx-engels-papers-online/", note: "Arquivo oficial dos manuscritos." },
+  ],
+  // Ideologias 06 — Comunismo e Movimentos Revolucionários 1871–1945
+  106: [
+    { title: "As 21 Condições da Comintern, 1920 (ed. Riddell)", url: "https://johnriddell.com/2022/04/20/the-cominterns-twenty-one-conditions-1920/", note: "Documento primário com cota RGASPI fond 489, delo 16." },
+    { title: "Debate do 3º Congresso da Comintern sobre os termos de admissão (PDF, Marxists.org)", url: "https://www.marxists.org/history/international/comintern/1921/debate-3rd-int-terms.pdf", note: "PDF de documento primário." },
+  ],
+  // Ideologias 07 — Fascismo Italiano
+  107: [
+    { title: "Leis raciais 1938 — texto oficial (Normattiva, RDL 17/11/1938 n. 1728)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1938-11-17;1728@originale", note: "Fonte oficial italiana." },
+    { title: "Código Civil 1942 com texto da Carta del Lavoro (Normattiva)", url: "https://www.normattiva.it/eli/id/1942/04/04/042U0262/ORIGINAL", note: "Texto legal oficial." },
+  ],
+  // Ideologias 08 — Nazismo Alemão
+  108: [
+    { title: "Protocolo da Conferência de Wannsee (Yad Vashem)", url: "https://www.yadvashem.org/docs/wannsee-conference-protocol.html", note: "Documento primário em instituição oficial de memória." },
+  ],
+  // Ideologias 09 — Social-Democracia e Democracia Liberal
+  109: [
+    { title: "Beveridge Report, 1942 — National Archives (PDF, PREM 4/89/2)", url: "https://cdn.nationalarchives.gov.uk/documents/education/spotlight-on-beveridge-report.pdf", note: "PDF oficial com cota arquivística." },
+  ],
+  // Ideologias 10 — Comunismo Internacional
+  111: [
+    { title: "USHMM — Cambodia: tribunal (ECCC)", url: "https://www.ushmm.org/genocide-prevention/countries/cambodia/tribunal", note: "Página oficial." },
+    { title: "ECCC booklet, 6ª ed. (tribunal do Camboja)", url: "https://www.eccc.gov.kh/sites/default/files/publications/Resized%20ECCC%20booklet%20ENG%20-%206th%20Edition%20final.pdf", note: "PDF público oficial." },
+  ],
+  // Ideologias 11 — Adam Smith
+  113: [
+    { title: "EconLib — Adam Smith, biografia/obra (Encyclopedia)", url: "https://www.econlib.org/library/Enc/bios/Smith.html", note: "Biblioteca digital." },
+    { title: "Liberty Fund — The Glasgow Edition of the Works of Adam Smith (coleção oficial)", url: "https://about.libertyfund.org/collections/the-glasgow-edition-of-the-works-of-adam-smith/", note: "Página oficial da edição." },
+  ],
+  // Guerras
+  // Guerras 01 — Origens da 1ª Guerra 1871–1914
+  201: [
+    { title: "The Cambridge History of the First World War (Cambridge UP)", url: "https://www.cambridge.org/core/books/cambridge-history-of-the-first-world-war/97A15F86A086DDCC0475D19D717FBC42", note: "Obra central, página oficial da editora." },
+  ],
+  // Guerras 02 — Estopim de 1914 / Crise de Julho
+  202: [
+    { title: "Ultimato austro-húngaro à Sérvia, jul/1914 — tradução inglesa (GWPDA/BYU)", url: "http://www.gwpda.org/1914/austro-hungarian-ultimatum.html", note: "Documento primário." },
+    { title: "Documentos oficiais russos, 1914 (AJIL, JSTOR Early Journal Content, PDF)", url: "https://archive.org/download/jstor-2212552/2212552.pdf", note: "PDF público de periódico antigo (AJIL, JSTOR Early Journal Content)." },
+  ],
+  // Guerras 03 — Trincheiras / Frente Ocidental
+  203: [
+    { title: "National Archives — diários de guerra WWI, WO 95, 2ª leva (PDF oficial)", url: "https://cdn.nationalarchives.gov.uk/documents/second-batch-first-world-war-diaries.pdf", note: "PDF oficial." },
+    { title: "National Archives — diários de unidade WWI, WO 95, 3ª leva (PDF oficial)", url: "https://cdn.nationalarchives.gov.uk/documents/third-batch-unit-war-diaries.pdf", note: "PDF oficial." },
+  ],
+  // Guerras 04 — Frente Oriental e Colapso Russo
+  204: [
+    { title: "Tratado de Brest-Litovsk (Avalon/Yale)", url: "https://avalon.law.yale.edu/20th_century/brest.asp", note: "Documento primário." },
+    { title: "Brest-Litovsk (WWI Document Archive/BYU)", url: "https://wwi.lib.byu.edu/index.php/The_Peace_Treaty_of_Brest-Litovsk", note: "Coleção documental." },
+  ],
+  // Guerras 05 — Guerra Global: África, Oriente Médio, Otomano
+  205: [
+    { title: "USHMM — The Armenian Genocide (1915–16): In Depth", url: "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth", note: "Enciclopédia oficial, faixa 664 mil–1,2 milhão com método." },
+    { title: "USHMM — World War I and the Armenian Genocide", url: "https://encyclopedia.ushmm.org/content/en/article/world-war-i-and-the-armenian-genocide", note: "Contexto de guerra." },
+  ],
+  // Guerras 06 — Guerra Total: economia, sociedade, propaganda
+  206: [
+    { title: "GHDI — Food Distribution by the Teltower War Provisions Management Society, 1917", url: "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:image-2132", note: "Documento/imagem primária com contexto (bloqueio, racionamento)." },
+    { title: "FRUS 1918 — telegrama sobre greves de jan/1918 e rações na Alemanha (Office of the Historian)", url: "https://history.state.gov//historicaldocuments/frus1918Supp01v01/d57", note: "Documento diplomático primário; URL com barra dupla como retornada — testar ao publicar." },
+  ],
+  // Guerras 07 — Entrada dos EUA, colapso alemão, armistício
+  207: [
+    { title: "National Archives — Zimmermann Telegram, 1917", url: "https://www.archives.gov/milestone-documents/zimmermann-telegram", note: "Documento oficial com contexto." },
+    { title: "Wilson, Fourteen Points, 1918 (Hanover College)", url: "https://history.hanover.edu/courses/excerpts/336fourteen.html", note: "Texto primário; preferir Avalon/National Archives se a URL direta for confirmada." },
+  ],
+  // Guerras 08 — Versalhes e nova ordem europeia
+  208: [
+    { title: "Pacto da Liga das Nações, Parte I de Versalhes (Wikisource, texto de domínio público)", url: "https://en.wikisource.org/wiki/League_of_Nations_Charter", note: "Texto primário complementar ao Avalon/ONU." },
+  ],
+};
