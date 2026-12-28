@@ -191,4 +191,10 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   208: [
     { title: "Pacto da Liga das Nações, Parte I de Versalhes (Wikisource, texto de domínio público)", url: "https://en.wikisource.org/wiki/League_of_Nations_Charter", note: "Texto primário complementar ao Avalon/ONU." },
   ],
+  // Guerras 10 — Expansão do Eixo e Fracasso da Segurança Coletiva (1931–1939)
+  210: [
+    { title: "Nota de Stimson, 7 jan. 1932 — não reconhecimento (Office of the Historian/FRUS)", url: "https://history.state.gov/historicaldocuments/frus1932v03/d10", note: "Documento primário oficial." },
+    { title: "Discurso de Haile Selassie à Liga das Nações, 30 jun. 1936 (texto integral)", url: "https://www.americanrhetoric.com/speeches/haileselassieleagueofnations.htm", note: "Fonte primária, tradução inglesa integral." },
+    { title: "Acordo de Munique, 29 set. 1938 — texto integral (Ministério das Relações Exteriores tcheco)", url: "https://mzv.gov.cz/jnp/en/foreign_relations/archiv/second_world_war_and_its_impact/documents/munich_agreement.html", note: "Documento primário oficial." },
+  ],
 };
