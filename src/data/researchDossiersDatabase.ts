@@ -2677,7 +2677,7 @@ INSTITUTE OF NATIONAL REMEMBRANCE (IPN). *The Katyń Massacre*. Warsaw: IPN, 202
 
 INSTITUTE OF NATIONAL REMEMBRANCE (IPN). *The Katyn Massacre timeline*. 1 mar. 2021. Disponível em: https://eng.ipn.gov.pl/en/news/8009,The-Katyn-Massacre-timeline.html. Acesso em: 26 out. 2026.
 
-INSTITUTE OF NATIONAL REMEMBRANCE (IPN). *Notatka Szelepina*. Documentação arquivística. Disponível em: https://katyn.ipn.gov.pl/kat/bibliografia-i-mediatek/dokumentacja-archiwalna/12381,Notatka-Szelepina.html. Acesso em: 26 out. 2026.
+INSTITUTE OF NATIONAL REMEMBRANCE (IPN). *Decisão do Politburo de 5 de março de 1940 (extrato do protocolo nº 13)*. Documentação arquivística. Página intitulada “Notatka Szelepina” no site do IPN; o conteúdo é a decisão de 05/03/1940, não o memorando Shelepin de 1959. Disponível em: https://katyn.ipn.gov.pl/kat/bibliografia-i-mediatek/dokumentacja-archiwalna/12381,Notatka-Szelepina.html. Acesso em: 26 out. 2026.
 
 YALE UNIVERSITY PRESS. *Katyn: A Crime Without Punishment*. Disponível em: https://yalebooks.yale.edu/book/9780300195477/katyn/. Acesso em: 26 out. 2026.
 

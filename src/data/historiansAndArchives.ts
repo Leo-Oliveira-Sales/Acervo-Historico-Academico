@@ -583,8 +583,8 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
   },
   {
     id: 'wilson-center',
-    name: 'Wilson Center — Digital Archive (Cold War International History Project)',
-    institution: 'Woodrow Wilson International Center for Scholars (Washington, D.C.)',
+    name: 'Digital Archive — University of Maryland (ex-Wilson Center / CWIHP)',
+    institution: 'Global Policy Institute, University of Maryland (acervo transferido do Wilson Center)',
     focus: 'Desclassificação internacional de documentos soviéticos, chineses e do Pacto de Varsóvia sobre a Guerra Fria',
     description: 'A principal referência mundial para documentos primários traduzidos do Bloco Soviético: atas do Politburo, gravações secretas das invasões da Hungria (1956) e Tchecoslováquia (1968), mensagens da Crise dos Mísseis e os despachos confidenciais sobre Chernobyl.',
     notableCollections: [
@@ -593,7 +593,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Coleção Guerra da Coreia: telegramas cifrados entre Stalin, Mao Tsé-Tung e Kim Il-sung',
       'Coleção Invasão da Tchecoslováquia: atas secretas das reuniões de Brejnev em 1968'
     ],
-    url: 'https://digitalarchive.wilsoncenter.org/',
+    url: 'https://gpi.umd.edu/research-impact/projects/digital-archive',
     relatedTopicIds: [7, 13, 15, 16, 17, 19]
   },
   {
@@ -608,7 +608,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Tratado de Amizade e Fronteiras de 28 de setembro de 1939',
       'Tratado de Rapallo de 16 de abril de 1922 (RSFSR e Alemanha)'
     ],
-    url: 'https://avalon.law.yale.edu/sub_nazsov.asp',
+    url: 'https://avalon.law.yale.edu/20th_century/nazsov.asp',
     relatedTopicIds: [1, 6, 8, 10]
   },
   {
@@ -681,7 +681,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Stalin\'s Letters to Molotov, 1925–1936 (Lars T. Lih, Oleg Khlevniuk e Oleg Naumov)',
       'The KGB\'s Villa: Soviet Secret Operations and Internal Directives'
     ],
-    url: 'https://yalebooks.yale.edu/series/annals-of-communism/',
+    url: 'https://yalebooks.yale.edu/search-results-list/?series=yle5-annals-of-communism-series',
     relatedTopicIds: [2, 3, 8, 11, 13, 15]
   },
   {
@@ -715,8 +715,12 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Coleções de dirigentes políticos, intelectuais e organizações da esquerda europeia.'
     ],
     url: 'https://archief.socialhistory.org/en/collections/marx-engels-papers?language=en',
-    accessLabel: 'Acessar Acervo Marx-Engels',
+    accessLabel: 'Acessar Acervo Marx-Engels (manutenção até janeiro, horário CET; retestar)',
     extraLinks: [
+      {
+        label: 'Acesso alternativo oficial: Marx & Engels Papers — Social History Portal',
+        url: 'https://socialhistoryportal.org/index.php/node/308205'
+      },
       {
         label: 'Acessar Coleções e Arquivos do IISH',
         url: 'https://iisg.amsterdam/en/collections'
@@ -806,7 +810,13 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Registros sobre reformas políticas, crises institucionais e transformações da década de 1980.'
     ],
     url: 'https://archives.gov.ru/',
-    accessLabel: 'Acessar Portal do Arquivo Federal Russo',
+    accessLabel: 'Portal: Arquivo Federal Russo (Rosarkhiv) — instituição do RGANI; site específico a retestar em janeiro',
+    extraLinks: [
+      {
+        label: 'Acesso alternativo oficial: RGANI — Digital Handbook for Research on Soviet History (Harvard)',
+        url: 'https://dccollection.share.library.harvard.edu/items/show/16477'
+      }
+    ],
     relatedTopicIds: []
   },
   {
@@ -893,7 +903,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Livros, manuscritos e documentos relacionados aos movimentos socialistas e republicanos.'
     ],
     url: 'https://gallica.bnf.fr/',
-    accessLabel: 'Acessar Gallica — Biblioteca Nacional da França',
+    accessLabel: 'Portal: Gallica — Biblioteca Nacional da França',
     relatedTopicIds: []
   }
 ];
