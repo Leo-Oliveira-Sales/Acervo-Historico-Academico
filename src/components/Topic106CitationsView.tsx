@@ -177,7 +177,7 @@ https://www.marxists.org/
 Repositório de documentos históricos relacionados à história internacional e às relações entre Estados.
 https://gpi.umd.edu/research-impact/projects/digital-archive
 
-3. Gallica — Bibliothèque nationale de France
+3. Portal: Gallica — Bibliothèque nationale de France
 Biblioteca digital com periódicos, livros, documentos e materiais históricos franceses, incluindo fontes relevantes para a Comuna de Paris.
 https://gallica.bnf.fr/
 
@@ -185,7 +185,7 @@ https://gallica.bnf.fr/
 Acervo digital de livros e publicações históricas, sujeito às condições de acesso e empréstimo de cada obra.
 https://archive.org/
 
-5. Biblioteca Nacional da França
+5. Portal: Biblioteca Nacional da França
 Instituição fundamental para pesquisas sobre a história política e social francesa.
 https://www.bnf.fr/
 
@@ -620,7 +620,7 @@ A comparação entre os documentos dos próprios revolucionários e as pesquisas
               url: 'https://gpi.umd.edu/research-impact/projects/digital-archive'
             },
             {
-              name: '3. Gallica — Bibliothèque nationale de France',
+              name: '3. Portal: Gallica — Bibliothèque nationale de France',
               desc: 'Biblioteca digital com periódicos, livros, documentos e materiais históricos franceses, incluindo fontes relevantes para a Comuna de Paris.',
               url: 'https://gallica.bnf.fr/'
             },
@@ -630,7 +630,7 @@ A comparação entre os documentos dos próprios revolucionários e as pesquisas
               url: 'https://archive.org/'
             },
             {
-              name: '5. Biblioteca Nacional da França',
+              name: '5. Portal: Biblioteca Nacional da França',
               desc: 'Instituição fundamental para pesquisas sobre a história política e social francesa.',
               url: 'https://www.bnf.fr/'
             }

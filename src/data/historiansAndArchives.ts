@@ -806,7 +806,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Registros sobre reformas políticas, crises institucionais e transformações da década de 1980.'
     ],
     url: 'https://archives.gov.ru/',
-    accessLabel: 'Acessar Portal do Arquivo Federal Russo',
+    accessLabel: 'Portal: Arquivo Federal Russo (Rosarkhiv) — instituição do RGANI; site específico a retestar',
     relatedTopicIds: []
   },
   {
@@ -893,7 +893,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Livros, manuscritos e documentos relacionados aos movimentos socialistas e republicanos.'
     ],
     url: 'https://gallica.bnf.fr/',
-    accessLabel: 'Acessar Gallica — Biblioteca Nacional da França',
+    accessLabel: 'Portal: Gallica — Biblioteca Nacional da França',
     relatedTopicIds: []
   }
 ];

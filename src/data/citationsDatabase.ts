@@ -530,7 +530,7 @@ export const TOPIC_CITATIONS_DATABASE: Record<number, TopicCitationsData> = {
           "UK Parliamentary Archives — Hansard 1803–2005 & Factory Acts Legislation: https://api.parliament.uk/historic-hansard/index.html",
           "British Library — Working Class Movements and Industrial Revolution Manuscripts: https://www.webarchive.org.uk/archive/20210617103447mp_/https://www.bl.uk/romantics-and-victorians/themes",
           "Marxists Internet Archive — Marx & Engels Collected Works (MECW): https://www.marxists.org/archive/marx/works/",
-          "Gallica (Bibliothèque Nationale de France) — Documentos da Revolução Industrial Francesa e Saint-Simon: https://gallica.bnf.fr",
+          "Portal: Gallica (Bibliothèque Nationale de France) — buscar documentos da Revolução Industrial Francesa e Saint-Simon: https://gallica.bnf.fr",
           "Internet Archive — Primary Sources on the Industrial Revolution: https://archive.org"
         ]
       },
