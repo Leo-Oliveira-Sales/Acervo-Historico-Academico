@@ -583,8 +583,8 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
   },
   {
     id: 'wilson-center',
-    name: 'Wilson Center — Digital Archive (Cold War International History Project)',
-    institution: 'Woodrow Wilson International Center for Scholars (Washington, D.C.)',
+    name: 'Digital Archive — University of Maryland (ex-Wilson Center / CWIHP)',
+    institution: 'Global Policy Institute, University of Maryland (acervo transferido do Wilson Center)',
     focus: 'Desclassificação internacional de documentos soviéticos, chineses e do Pacto de Varsóvia sobre a Guerra Fria',
     description: 'A principal referência mundial para documentos primários traduzidos do Bloco Soviético: atas do Politburo, gravações secretas das invasões da Hungria (1956) e Tchecoslováquia (1968), mensagens da Crise dos Mísseis e os despachos confidenciais sobre Chernobyl.',
     notableCollections: [
@@ -608,7 +608,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Tratado de Amizade e Fronteiras de 28 de setembro de 1939',
       'Tratado de Rapallo de 16 de abril de 1922 (RSFSR e Alemanha)'
     ],
-    url: 'https://avalon.law.yale.edu/sub_nazsov.asp',
+    url: 'https://avalon.law.yale.edu/20th_century/nazsov.asp',
     relatedTopicIds: [1, 6, 8, 10]
   },
   {

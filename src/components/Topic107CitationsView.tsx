@@ -265,7 +265,7 @@ A legislação também estabeleceu restrições relativas à vida pública e às
 Referência:
 ITALIA. Regio Decreto-Legge 17 novembre 1938, n. 1728.
 Fonte oficial:
-https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=038U1728
+https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1938-11-17;1728@originale
 
 PARTE IX — O COLAPSO DO REGIME
 
@@ -905,12 +905,12 @@ Estudos historiográficos
               <p className="font-mono text-xs text-stone-300">ITALIA. Regio Decreto-Legge 17 novembre 1938, n. 1728.</p>
               <p className="font-bold text-stone-100 pt-1">Fonte oficial:</p>
               <a
-                href="https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=038U1728"
+                href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1938-11-17;1728@originale"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 font-mono text-xs text-amber-400 hover:underline break-all"
               >
-                <span>https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=038U1728</span>
+                <span>https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1938-11-17;1728@originale</span>
                 <ExternalLink className="w-3 h-3 shrink-0" />
               </a>
             </div>

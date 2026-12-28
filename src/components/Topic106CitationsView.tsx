@@ -173,7 +173,7 @@ Acesso ao documento: https://www.marxists.org/history/international/comintern/
 Reúne textos de Marx, Engels, Lenin, Luxemburg, Trotsky, Kautsky e documentos da Internacional Comunista.
 https://www.marxists.org/
 
-2. Wilson Center Digital Archive
+2. Digital Archive — University of Maryland (ex-Wilson Center)
 Repositório de documentos históricos relacionados à história internacional e às relações entre Estados.
 https://gpi.umd.edu/research-impact/projects/digital-archive
 
@@ -615,7 +615,7 @@ A comparação entre os documentos dos próprios revolucionários e as pesquisas
               url: 'https://www.marxists.org/'
             },
             {
-              name: '2. Wilson Center Digital Archive',
+              name: '2. Digital Archive — University of Maryland (ex-Wilson Center)',
               desc: 'Repositório de documentos históricos relacionados à história internacional e às relações entre Estados.',
               url: 'https://gpi.umd.edu/research-impact/projects/digital-archive'
             },
