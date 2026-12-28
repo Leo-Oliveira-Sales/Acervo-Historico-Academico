@@ -602,6 +602,61 @@ Nas ruas de Praga, operários e estudantes ergueram barricadas pacíficas diante
 
   19: [
     {
+      title: 'Crônica 1 — O Ano em que a Superpotência Comprou Pão do Adversário (1972)',
+      location: 'Moscou e Washington, verão de 1972',
+      narrative: `No verão de 1972, equipes comerciais soviéticas fecharam, em poucas semanas, compras de grãos em escala inédita no mercado internacional, grande parte nos Estados Unidos. As importações contratadas para 1972–1973 somaram cerca de 28 milhões de toneladas, num valor estimado em torno de 1,8 bilhão de dólares, financiado com vendas de ouro e créditos ocidentais.
+
+O episódio ficou conhecido no Ocidente como o "grande roubo de grãos", porque os compradores soviéticos atuaram discretamente antes que os preços reagissem. Para o historiador, porém, o fato central é outro: a segunda maior potência do planeta, dona de algumas das maiores extensões agrícolas do mundo, precisava importar comida em massa para sustentar o abastecimento interno e a pecuária.
+
+A colheita fraca de 1972 foi o gatilho, não a causa única. Por trás dela estavam a baixa produtividade dos kolkozes e sovkozes, perdas no transporte e no armazenamento e uma demanda crescente por carne, que exigia ração. A partir de então, importar grãos deixou de ser emergência e virou estrutura: o petróleo pagaria a conta nos anos seguintes, adiando o enfrentamento do problema agrícola.`,
+      eyewitnessOrDocQuote: 'A URSS importará cerca de 28 milhões de toneladas de grãos, no valor de 1,8 bilhão de dólares, contratados para entrega em 1972–1973.',
+      quoteAuthor: 'Síntese de memorando desclassificado da CIA, Financing Soviet Imports from the Developed West, fevereiro de 1973'
+    },
+    {
+      title: 'Crônica 2 — Helsinque: A Assinatura que os Dissidentes Cobraram (1975)',
+      location: 'Helsinque, 1º de agosto de 1975; Moscou, 1976',
+      narrative: `Em 1º de agosto de 1975, Leonid Brejnev assinou em Helsinque a Ata Final da Conferência sobre Segurança e Cooperação na Europa. Para Moscou, o prêmio era o reconhecimento das fronteiras surgidas da Segunda Guerra Mundial. No mesmo documento, porém, o Princípio VII comprometia os signatários a respeitar direitos humanos e liberdades fundamentais, incluindo pensamento, consciência, religião ou crença.
+
+Em 1976, dissidentes em Moscou formaram o Grupo de Monitoramento de Helsinque e passaram a fazer algo simples e perigoso: comparar, caso a caso, o compromisso assinado com prisões, internações psiquiátricas e proibições religiosas dentro da URSS. Grupos semelhantes surgiram na Ucrânia, na Lituânia, na Geórgia e na Armênia.
+
+O regime respondeu com prisões e exílios, contendo os grupos, mas não a contradição que eles expunham. A crônica de Helsinque mostra a crise de legitimidade em sua forma documental: o próprio texto que consagrava o status quo territorial fornecia a linguagem legal com que cidadãos soviéticos julgavam o sistema.`,
+      eyewitnessOrDocQuote: 'Os Estados participantes respeitarão os direitos humanos e as liberdades fundamentais, incluindo a liberdade de pensamento, consciência, religião ou crença.',
+      quoteAuthor: 'Ata Final de Helsinque, Princípio VII, 1º de agosto de 1975 (tradução)'
+    },
+    {
+      title: 'Crônica 3 — A Noite da Invasão: Cabul, Dezembro de 1979',
+      location: 'Cabul, Afeganistão, 24–27 de dezembro de 1979',
+      narrative: `Na véspera de Natal de 1979, aviões de transporte soviéticos começaram a pousar em Cabul em ritmo intenso. Em 27 de dezembro, forças especiais tomaram o palácio presidencial, o presidente Hafizullah Amin — até então aliado de Moscou — foi morto, e Babrak Karmal foi instalado no poder sob proteção soviética.
+
+A operação foi apresentada como ajuda fraterna a pedido do governo afegão. Na prática, iniciava uma guerra de quase dez anos contra uma insurgência que o Exército Vermelho, treinado para batalhas blindadas na Europa, não conseguiu vencer. Estimativas desclassificadas da CIA calcularam cerca de 15 bilhões de rublos gastos até 1986 e dezenas de milhares de baixas soviéticas; para os afegãos, mortos e refugiados contaram-se em escala muito maior.
+
+O Afeganistão não criou a crise econômica soviética, anterior a 1979. Mas cobrou seu preço em moeda, em recrutas e em legitimidade: encerrou a detente, provocou o boicote aos Jogos de Moscou de 1980 e deu a uma geração de famílias soviéticas uma razão concreta para desconfiar do discurso oficial.`,
+      eyewitnessOrDocQuote: 'A guerra ainda não foi um dreno substancial da economia soviética, embora seus custos estejam crescendo mais rápido que o gasto total de defesa.',
+      quoteAuthor: 'Síntese de estudo desclassificado da CIA, The Costs of Soviet Involvement in Afghanistan, fevereiro de 1987'
+    },
+    {
+      title: 'Crônica 4 — O Relatório que Vazou: Novosibirsk, Abril de 1983',
+      location: 'Akademgorodok, Novosibirsk, abril de 1983',
+      narrative: `Em abril de 1983, numa conferência fechada na cidade científica de Akademgorodok, em Novosibirsk, a socióloga Tatiana Zaslavskaya apresentou um documento de circulação interna sobre a crise das relações de produção socialistas. Em linguagem ainda marxista, o texto dizia o indizível: as instituições de gestão formadas cinquenta anos antes já não correspondiam à sociedade que deveriam dirigir, e grupos com interesses estabelecidos resistiriam a qualquer reforma.
+
+O documento vazou para a imprensa ocidental ainda em 1983 e ficou conhecido como Relatório de Novosibirsk. Dentro da URSS, as cópias foram recolhidas. Zaslavskaya foi repreendida, mas o diagnóstico circulou entre dirigentes e economistas reformistas, incluindo o círculo de Mikhail Gorbachev.
+
+A crônica importa porque desfaz o mito de que ninguém sabia. Dentro da própria Academia de Ciências, o diagnóstico estrutural da estagnação já estava escrito, com assinatura, dois anos antes da perestroika. O que faltava não era conhecimento: era decisão política capaz de enfrentar os interesses que o relatório nomeava.`,
+      eyewitnessOrDocQuote: 'As instituições centralizadas de gestão mudaram muito pouco desde os anos 1930, enquanto a tecnologia e as atitudes da força de trabalho mudaram enormemente.',
+      quoteAuthor: 'Síntese atribuída do Relatório de Novosibirsk, de Tatiana Zaslavskaya, 1983 (publicado em Survey, 1984)'
+    },
+    {
+      title: 'Crônica 5 — Três Funerais e um Secretário-Geral de 54 Anos (1982–1985)',
+      location: 'Praça Vermelha, Moscou, novembro de 1982 a março de 1985',
+      narrative: `Em 10 de novembro de 1982 morreu Leonid Brejnev, após dezoito anos no poder. Seu sucessor, Yuri Andropov, ex-chefe do KGB, lançou campanhas de disciplina do trabalho e combate à corrupção e mandou estudar reformas econômicas, mas morreu em 9 de fevereiro de 1984. Konstantin Chernenko, já doente ao assumir, morreu em 10 de março de 1985.
+
+Três funerais de Estado em pouco mais de dois anos transformaram a gerontocracia soviética em imagem mundial da estagnação. A sucessão repetida de dirigentes idosos não era apenas um problema de idade: era o sintoma de um sistema de seleção que premiava lealdade e estabilidade de quadros e punia renovação.
+
+Em 11 de março de 1985, o Politburo escolheu Mikhail Gorbachev, de 54 anos, o mais jovem secretário-geral desde Stalin. Ele herdou uma superpotência com indústria, ciência e armas nucleares — e com crescimento em queda, filas, segunda economia, mortalidade crescente e uma guerra no Afeganistão. O que ele faria com essa herança pertence ao capítulo seguinte da história soviética; o que ele herdou é o objeto deste capítulo.`,
+      eyewitnessOrDocQuote: 'O destino quis que, no momento em que me tornei chefe de Estado, já estivesse claro que o país estava gravemente doente.',
+      quoteAuthor: 'Mikhail Gorbachev, discurso de renúncia, 25 de dezembro de 1991 (balanço retrospectivo)'
+    },
+    {
       title: 'O Colapso do Kremlin: O Discurso de Renúncia de Gorbachev e a Bandeira Arriada',
       location: 'Gabinete Presidencial do Kremlin e Praça Vermelha, Moscou',
       narrative: `Às 19h00 da noite de Natal de 25 de dezembro de 1991, sob a iluminação fria dos refletores da televisão estatal soviética e transmitido ao vivo para centenas de milhões de espectadores nos quatro cantos do mundo, Mikhail Sergeyevich Gorbachev sentou-se à sua mesa no Kremlin para ler seu discurso final de renúncia como o primeiro e último presidente da União das Repúblicas Socialistas Soviéticas.

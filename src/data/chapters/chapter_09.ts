@@ -294,7 +294,7 @@ export const CHAPTER_09: AcademicChapter = {
     "PAYNE, Stanley G. *A History of Fascism, 1914–1945*. Madison: University of Wisconsin Press, 1995.",
     "PRESTON, Paul. *The Spanish Civil War: Reaction, Revolution and Revenge*. London: Harper Perennial, 2006.",
     "TOOZE, Adam. *The Wages of Destruction: The Making and Breaking of the Nazi Economy*. London: Allen Lane, 2006.",
-    "WRIGHT, Anthony. *The Communist International and the Spanish Civil War*. Estudos sobre a política comunista internacional e o conflito espanhol.",
+    "KIRSCHENBAUM, Lisa A. *International Communism and the Spanish Civil War: Solidarity and Suspicion*. Cambridge: Cambridge University Press, 2015. (Substitui referência anterior atribuída a Anthony Wright, não localizada em catálogo editorial; mantida esta nota para rastreabilidade da correção.)",
     "NOTA METODOLÓGICA",
     "Este capítulo adota uma abordagem histórica comparativa, distinguindo projetos ideológicos, estruturas institucionais e práticas políticas.",
     "A análise do comunismo concentra-se principalmente na experiência soviética sob Stalin e na atuação do Komintern, evitando generalizações sobre todas as tradições socialistas e comunistas.",

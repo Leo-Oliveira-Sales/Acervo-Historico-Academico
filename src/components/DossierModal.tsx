@@ -118,6 +118,19 @@ import {
 import { AppTheme } from '../utils/theme';
 import { ChapterChronologyScheme } from './ChapterChronologyScheme';
 import { ChapterPrimarySourcesScheme } from './ChapterPrimarySourcesScheme';
+import { ChapterChronologySection } from './ChapterChronologySection';
+import { ChapterThesisOpeningSection } from './ChapterThesisOpeningSection';
+import { ChapterSourcesUnionSection } from './ChapterSourcesUnionSection';
+import { CHRONOLOGY_BY_TOPIC } from '../data/chronologies';
+import { VERIFIED_LINKS_BY_TOPIC } from '../data/verifiedLinksDatabase';
+
+/**
+ * Chave liga/desliga da aba Ensaio Acadêmico (decisão de Leo, 28/12/2026):
+ * oculta por enquanto para o app ler como livro acadêmico (Capítulo,
+ * Crônicas e Citações e Documentos), sem excluir dados nem código —
+ * basta voltar para true para reativar a aba do jeito que estava.
+ */
+const SHOW_ENSAIO_ACADEMICO = false;
 
 interface DossierModalProps {
   topic: DossierTopic;
@@ -144,12 +157,12 @@ export const DossierModal: React.FC<DossierModalProps> = ({
   const hasChapterTab = Boolean(chapter) || Boolean(rawChapterText) || isColecao3;
   const hasBritishContextTab = topic.id === 101;
   const [activeTab, setActiveTab] = useState<'chapter' | 'essay' | 'stories' | 'citations' | 'advancedInvestigation' | 'marketLaws' | 'britishContext' | AdamSmithTabId>(
-    topic.id === 113 ? 'aba1' : hasChapterTab ? 'chapter' : 'essay'
+    topic.id === 113 ? 'aba1' : hasChapterTab ? 'chapter' : 'citations'
   );
   const isAdamSmithTab = (tab: string): tab is AdamSmithTabId => /^aba(10|[1-9])$/.test(tab);
 
   useEffect(() => {
-    setActiveTab(topic.id === 113 ? 'aba1' : hasChapterTab ? 'chapter' : 'essay');
+    setActiveTab(topic.id === 113 ? 'aba1' : hasChapterTab ? 'chapter' : 'citations');
   }, [topic.id, hasChapterTab]);
 
   const [activeSection, setActiveSection] = useState<number | string>(1);
@@ -165,10 +178,31 @@ export const DossierModal: React.FC<DossierModalProps> = ({
   const hasAdvancedInvestigation = Boolean(advancedInvestigation) || topic.id === 108 || topic.id === 109;
   const marketLaws = (topic.id === 103 || topic.id === 105) ? MARKET_LAWS_CHAPTERS[topic.id] : undefined;
 
+  // Cronologia padrão do capítulo (todos os capítulos com conteúdo)
+  const chronologyEntries = CHRONOLOGY_BY_TOPIC[topic.id] || [];
+
+  // União de fontes: capítulo + ensaio + dossiê de pesquisa + abas extras
+  const sourcesUnionStructured: string[] = [
+    ...(chapter?.bibliographicReferences || []),
+    ...(essay?.bibliographicReferences || []),
+    ...(marketLaws?.bibliographicReferences || []),
+  ];
+  const sourcesUnionRawTexts: string[] = [
+    researchDossierText || '',
+    advancedInvestigation?.rawText || '',
+    topic.id === 108 ? RAW_ADVANCED_INVESTIGATION_08 : '',
+    topic.id === 109 ? RAW_ADVANCED_INVESTIGATION_09 : '',
+    topic.id === 101 ? RAW_CONTEXTO_HISTORICO_BRITANICO_101 : '',
+    ...(topic.id === 113
+      ? [RAW_ADAM_SMITH_ABA1, RAW_ADAM_SMITH_ABA2, RAW_ADAM_SMITH_ABA3, RAW_ADAM_SMITH_ABA4, RAW_ADAM_SMITH_ABA5,
+         RAW_ADAM_SMITH_ABA6, RAW_ADAM_SMITH_ABA7, RAW_ADAM_SMITH_ABA8, RAW_ADAM_SMITH_ABA9, RAW_ADAM_SMITH_ABA10]
+      : []),
+  ];
+
   // Numeração sequencial organizada das abas (com Ensaio Acadêmico unificado e Citações & Documentos unificados)
   let tabIdx = 1;
   const chapterTabNum = hasChapterTab ? tabIdx++ : null;
-  const essayTabNum = tabIdx++; // Ensaio Acadêmico (contém Ensaio + Síntese + Dossiê de Pesquisa)
+  const essayTabNum = SHOW_ENSAIO_ACADEMICO ? tabIdx++ : null; // Ensaio Acadêmico oculto por enquanto (dados/código preservados)
   const storiesTabNum = tabIdx++;
   const citationsTabNum = tabIdx++;
   const advTabNum = hasAdvancedInvestigation ? tabIdx++ : null;
@@ -393,6 +427,15 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           : 'text-sm sm:text-base leading-relaxed';
     }
   };
+
+  const chapterSourcesUnion = (
+    <ChapterSourcesUnionSection
+      structuredReferences={sourcesUnionStructured}
+      rawTextsWithReferences={sourcesUnionRawTexts}
+      verifiedLinks={VERIFIED_LINKS_BY_TOPIC[topic.id] || []}
+      getFontSizeClass={getFontSizeClass}
+    />
+  );
 
   const renderFormattedChapterParagraph = (text: string) => {
     const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
@@ -1712,7 +1755,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'CON', label: 'Conclusão do Acervo', target: 'cit-conclusao' },
         ];
       }
-      if (isColecao3 && !GUERRAS_MUNDIAIS_CITATIONS[topic.id] && topic.primarySources.length === 0 && !TOPIC_CITATIONS_DATABASE[topic.id]) {
+      if (isColecao3 && topic.id !== 210 && !GUERRAS_MUNDIAIS_CITATIONS[topic.id] && topic.primarySources.length === 0 && !TOPIC_CITATIONS_DATABASE[topic.id]) {
         return [{ num: 1, label: '4. Citações & Documentos', target: 'em-producao-citations' }];
       }
       if (topic.id === 107) {
@@ -2051,6 +2094,19 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                 </button>
               ))}
             </div>
+            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar touch-pan-x">
+              <button
+                onClick={() => { playTypewriterClack(); setActiveTab('citations'); }}
+                className={`px-2.5 py-1.5 min-h-[36px] text-[11px] font-semibold rounded-lg transition-colors flex items-center gap-1 border shrink-0 ${
+                  activeTab === 'citations'
+                    ? 'bg-amber-950/60 text-amber-300 border-amber-500 shadow-sm font-bold'
+                    : 'bg-stone-900/60 text-stone-400 hover:text-stone-200 border-stone-800'
+                }`}
+              >
+                <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
+                <span>11. Citações &amp; Documentos</span>
+              </button>
+            </div>
           </>
         ) : (
           <>
@@ -2073,7 +2129,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                 </button>
               )}
 
-              <button
+              {SHOW_ENSAIO_ACADEMICO && (<button
                 onClick={() => {
                   playTypewriterClack();
                   setActiveTab('essay');
@@ -2087,6 +2143,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                 <GraduationCap className="w-3.5 h-3.5 shrink-0" />
                 <span>{essayTabNum}. Ensaio Acadêmico</span>
               </button>
+              )}
 
               <button
                 onClick={() => {
@@ -2197,6 +2254,17 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                 <span>{tab.shortLabel}</span>
               </button>
             ))}
+            <button
+              onClick={() => { playTypewriterClack(); setActiveTab('citations'); }}
+              className={`px-2.5 py-1.5 min-h-[34px] text-xs font-semibold rounded-lg transition-colors flex items-center gap-1.5 border shrink-0 ${
+                activeTab === 'citations'
+                  ? 'bg-amber-950/60 text-amber-300 border-amber-500 shadow-sm font-bold'
+                  : 'bg-stone-900/60 text-stone-400 hover:text-stone-200 border-stone-800'
+              }`}
+            >
+              <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
+              <span>11. Citações &amp; Documentos</span>
+            </button>
           </div>
         ) : (
           <div className="flex items-center gap-1.5 whitespace-nowrap">
@@ -2219,7 +2287,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
             )}
 
             {/* 2. Ensaio Acadêmico */}
-            <button
+            {SHOW_ENSAIO_ACADEMICO && (<button
               onClick={() => {
                 playTypewriterClack();
                 setActiveTab('essay');
@@ -2233,6 +2301,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               <GraduationCap className="w-3.5 h-3.5 shrink-0" />
               <span>{essayTabNum}. Ensaio Acadêmico</span>
             </button>
+            )}
 
             {/* 3. Crônicas */}
             <button
@@ -2515,12 +2584,16 @@ export const DossierModal: React.FC<DossierModalProps> = ({
         <main className="flex-1 overflow-y-auto p-3 sm:p-6 lg:p-10 space-y-8 bg-[#121214] overscroll-contain max-w-full box-border">
           
           {/* CAPÍTULO Nº 11 (ADAM SMITH E O PENSAMENTO ECONÔMICO — 10 ABAS) */}
-          {isAdamSmith && (
+          {isAdamSmith && isAdamSmithTab(activeTab) && (
             <Topic113TabsView
               activeTab={isAdamSmithTab(activeTab) ? activeTab : 'aba1'}
               onSelectTab={(tab) => setActiveTab(tab)}
               getFontSizeClass={getFontSizeClass}
             />
+          )}
+
+          {activeTab === 'chapter' && (chapter || rawChapterText) && (
+            <ChapterThesisOpeningSection topic={topic} getFontSizeClass={getFontSizeClass} />
           )}
 
           {/* TAB: ACADEMIC CHAPTER (EMPTY EM PRODUÇÃO! FOR COLEÇÃO III WHEN BLANK) */}
@@ -2742,6 +2815,12 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           )}
 
 
+
+          {((activeTab === 'chapter') || (isAdamSmith && activeTab === 'aba1')) && chronologyEntries.length > 0 && (
+            <div className="pt-8">
+              <ChapterChronologySection entries={chronologyEntries} getFontSizeClass={getFontSizeClass} />
+            </div>
+          )}
 
           {/* TAB: ESSAY (JUNÇÃO DE ENSAIO ACADÊMICO + SÍNTESE + DOSSIÊ DE PESQUISA) */}
           {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 && topic.id !== 205 && topic.id !== 206 && topic.id !== 207 && topic.id !== 208 ? (
@@ -3307,7 +3386,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                 </div>
               );
             }
-            if (isColecao3 && !GUERRAS_MUNDIAIS_CITATIONS[topic.id] && topic.primarySources.length === 0 && !TOPIC_CITATIONS_DATABASE[topic.id]) {
+            if (isColecao3 && topic.id !== 210 && !GUERRAS_MUNDIAIS_CITATIONS[topic.id] && topic.primarySources.length === 0 && !TOPIC_CITATIONS_DATABASE[topic.id]) {
               return (
                 <article id="em-producao-citations" className="max-w-4xl mx-auto w-full box-border">
                   <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
@@ -3363,7 +3442,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                 </div>
               );
             }
-            if (topic.id === 10 || topic.id === 110 || topic.id === 111) {
+            if (topic.id === 110 || topic.id === 111) {
               return (
                 <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
                   <Topic111CitationsView getFontSizeClass={getFontSizeClass} />
@@ -3888,6 +3967,12 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               </div>
             );
           })()}
+
+          {activeTab === 'citations' && (
+            <div className="pt-8">
+              {chapterSourcesUnion}
+            </div>
+          )}
 
           {/* TAB: ADVANCED INVESTIGATION (INVESTIGAÇÃO AVANÇADA) */}
           {activeTab === 'advancedInvestigation' && (

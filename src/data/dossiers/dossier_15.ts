@@ -81,7 +81,7 @@ A cronologia não deve ser interpretada como uma sequência exclusivamente deter
 
 **Limitações:** Nem todas as mensagens foram decifradas integralmente; a identificação de nomes de código pode depender de inferências; o significado de uma mensagem precisa ser analisado em seu contexto. A documentação não deve ser usada como prova automática de todas as alegações formuladas posteriormente.
 
-**Fonte pública:** [Coleção VENONA — CIA/NSA](https://www.cia.gov/resources/csi/books-monographs/venona/?utm_source=chatgpt.com)
+**Fonte pública:** [Coleção VENONA — CIA/NSA](https://www.cia.gov/resources/csi/books-monographs/venona/)
 
 ### 4.2. Arquivo Mitrokhin
 
@@ -93,7 +93,7 @@ A cronologia não deve ser interpretada como uma sequência exclusivamente deter
 
 **Limitações:** As anotações não equivalem ao arquivo operacional integral do KGB. O pesquisador deve distinguir o conteúdo copiado, as sínteses de Mitrokhin e as interpretações dos autores que utilizaram o material.
 
-**Fonte institucional:** [Papers of Vasiliy Mitrokhin — Churchill Archives Centre](https://archives.chu.cam.ac.uk/collections/mitrokhin/?s=09&utm_source=chatgpt.com)
+**Fonte institucional:** [Papers of Vasiliy Mitrokhin — Churchill Archives Centre](https://archives.chu.cam.ac.uk/collections/mitrokhin/?s=09)
 
 ### 4.3. Coleções de inteligência na Biblioteca do Congresso
 
@@ -101,7 +101,7 @@ A Biblioteca do Congresso dos Estados Unidos reúne guias para coleções relaci
 
 Essas coleções permitem cruzar documentos, correspondência, registros de investigação e transcrições. A presença de uma pessoa em um documento de inteligência não basta, isoladamente, para estabelecer culpa criminal: é necessário avaliar o conteúdo e a confiabilidade do registro.
 
-**Fonte:** [Guia de pesquisa da Biblioteca do Congresso — Intelligence and Espionage](https://guides.loc.gov/cold-war-mss/intelligence?utm_source=chatgpt.com)
+**Fonte:** [Guia de pesquisa da Biblioteca do Congresso — Intelligence and Espionage](https://guides.loc.gov/cold-war-mss/intelligence)
 
 ### 4.4. Documentação de inteligência norte-americana sobre o início da Guerra Fria
 
@@ -109,7 +109,7 @@ A CIA disponibilizou relatórios de inteligência produzidos entre 1946 e 1950. 
 
 Essa distinção é importante: um relatório de inteligência documenta uma avaliação feita por determinada instituição em uma data específica. Ele não prova automaticamente que a avaliação estava correta.
 
-**Fonte:** [Assessing the Soviet Threat: The Early Cold War Years, 1946–50](https://www.cia.gov/resources/csi/books-monographs/assessing-the-soviet-threat/?utm_source=chatgpt.com)
+**Fonte:** [Assessing the Soviet Threat: The Early Cold War Years, 1946–50](https://www.cia.gov/resources/csi/books-monographs/assessing-the-soviet-threat/)
 
 ### 4.5. Fundos arquivísticos: critérios de utilização
 
@@ -202,7 +202,7 @@ A NSA descreve o objetivo do projeto nos seguintes termos:
 
 **Natureza da citação:** descrição institucional do programa publicada pela NSA; não é uma declaração de um dirigente soviético nem uma citação de época sobre os objetivos gerais da Guerra Fria.
 
-**Fonte:** [Exposição histórica da NSA sobre o projeto VENONA](https://www.nsa.gov/History/National-Cryptologic-Museum/Exhibits-Artifacts/Exhibit-View/Article/2718842/cold-war-venona/?utm_source=chatgpt.com)
+**Fonte:** [Exposição histórica da NSA sobre o projeto VENONA](https://www.nsa.gov/History/National-Cryptologic-Museum/Exhibits-Artifacts/Exhibit-View/Article/2718842/cold-war-venona/)
 
 ### 7.2. Regra de interpretação das fontes
 
@@ -222,15 +222,15 @@ HAYNES, John Earl; KLEHR, Harvey. *Venona: Decoding Soviet Espionage in America*
 
 ### 8.2. Documentos e acervos institucionais
 
-CENTRAL INTELLIGENCE AGENCY (CIA). *Venona: Soviet Espionage and The American Response, 1939–1957: Selected Documents and Messages*. Edição de Robert Louis Benson e Michael Warner. Washington, DC: CIA/NSA, 1996. Disponível em: [Coleção documental VENONA](https://www.cia.gov/resources/csi/books-monographs/venona/?utm_source=chatgpt.com). Acesso em: 26 out. 2026.
+CENTRAL INTELLIGENCE AGENCY (CIA). *Venona: Soviet Espionage and The American Response, 1939–1957: Selected Documents and Messages*. Edição de Robert Louis Benson e Michael Warner. Washington, DC: CIA/NSA, 1996. Disponível em: [Coleção documental VENONA](https://www.cia.gov/resources/csi/books-monographs/venona/). Acesso em: 26 out. 2026.
 
-LIBRARY OF CONGRESS. *Intelligence and Espionage: Cold War Resources in the Manuscript Division*. Washington, DC: Library of Congress. Disponível em: [Guia de pesquisa da Biblioteca do Congresso](https://guides.loc.gov/cold-war-mss/intelligence?utm_source=chatgpt.com). Acesso em: 26 out. 2026.
+LIBRARY OF CONGRESS. *Intelligence and Espionage: Cold War Resources in the Manuscript Division*. Washington, DC: Library of Congress. Disponível em: [Guia de pesquisa da Biblioteca do Congresso](https://guides.loc.gov/cold-war-mss/intelligence). Acesso em: 26 out. 2026.
 
-NATIONAL SECURITY AGENCY (NSA). *Cold War: VENONA*. Fort Meade, MD: National Security Agency, 2021. Disponível em: [Exposição histórica da NSA sobre VENONA](https://www.nsa.gov/History/National-Cryptologic-Museum/Exhibits-Artifacts/Exhibit-View/Article/2718842/cold-war-venona/?utm_source=chatgpt.com). Acesso em: 26 out. 2026.
+NATIONAL SECURITY AGENCY (NSA). *Cold War: VENONA*. Fort Meade, MD: National Security Agency, 2021. Disponível em: [Exposição histórica da NSA sobre VENONA](https://www.nsa.gov/History/National-Cryptologic-Museum/Exhibits-Artifacts/Exhibit-View/Article/2718842/cold-war-venona/). Acesso em: 26 out. 2026.
 
-CHURCHILL ARCHIVES CENTRE. *The Papers of Vasiliy Mitrokhin (1922–2004)*. Cambridge: University of Cambridge. Disponível em: [Catálogo do Arquivo Mitrokhin](https://archives.chu.cam.ac.uk/collections/mitrokhin/?s=09&utm_source=chatgpt.com). Acesso em: 26 out. 2026.
+CHURCHILL ARCHIVES CENTRE. *The Papers of Vasiliy Mitrokhin (1922–2004)*. Cambridge: University of Cambridge. Disponível em: [Catálogo do Arquivo Mitrokhin](https://archives.chu.cam.ac.uk/collections/mitrokhin/?s=09). Acesso em: 26 out. 2026.
 
-CENTRAL INTELLIGENCE AGENCY (CIA). *Assessing the Soviet Threat: The Early Cold War Years, 1946–50*. Washington, DC: CIA, 1997. Disponível em: [Coleção de relatórios de inteligência desclassificados](https://www.cia.gov/resources/csi/books-monographs/assessing-the-soviet-threat/?utm_source=chatgpt.com). Acesso em: 26 out. 2026.
+CENTRAL INTELLIGENCE AGENCY (CIA). *Assessing the Soviet Threat: The Early Cold War Years, 1946–50*. Washington, DC: CIA, 1997. Disponível em: [Coleção de relatórios de inteligência desclassificados](https://www.cia.gov/resources/csi/books-monographs/assessing-the-soviet-threat/). Acesso em: 26 out. 2026.
 
 ### Nota bibliográfica
 
