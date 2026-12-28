@@ -22,17 +22,18 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   ],
   // URSS 03 — Stalin e Grande Terror
   3: [
-    { title: "Werth — NKVD mass secret national operations, 1937–1938 (Sciences Po)", url: "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/nkvd-mass-secret-national-operations-august-1937-november-1938.html", note: "Documento/estudo da Ordem 00447 e operações nacionais." },
+    { title: "Werth — The NKVD Mass Secret Operation nº 00447, 1937–1938 (Sciences Po)", url: "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/nkvd-mass-secret-national-operations-august-1937-november-1938.html", note: "Estudo da Operação 00447; operações nacionais tratadas em Mass Crimes under Stalin (Sciences Po)." },
+    { title: "Werth — Mass Crimes under Stalin, 1930–1953 (Sciences Po)", url: "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/mass-crimes-under-stalin-1930-1953.html", note: "Inclui operações nacionais do Grande Terror." },
     { title: "Map of Memory — Great Terror 1937–1938", url: "https://en.mapofmemory.org/great-terror-1937-1938", note: "Memorial/arquivo de lugares e vítimas." },
   ],
   // URSS 04 — Perseguição Religiosa, Científica e Censura
   4: [
     { title: "LOC — Revelations from the Russian Archives: campanhas antirreligiosas/censura", url: "https://www.loc.gov/exhibits/archives/intn.html", note: "Library of Congress, exposição com documentos." },
-    { title: "Zaslavsky, Censorship in the Soviet Union, Society 2022 (DOI)", url: "https://doi.org/10.1007/s12115-022-00721-z", note: "Artigo científico, link oficial DOI." },
+    { title: "Zaslavsky, Censorship in the Soviet Union, Society 2022 (DOI)", url: "https://doi.org/10.1007/s12115-022-00721-z", note: "Artigo científico, link oficial DOI (resumo; texto integral pode exigir acesso)." },
   ],
   // URSS 05 — Economia e Sociedade
   5: [
-    { title: "Davies, Harrison & Wheatcroft — The Economic Transformation of the Soviet Union, 1913–1945 (Cambridge UP)", url: "https://www.cambridge.org/core/books/economic-transformation-of-the-soviet-union-19131945/4E8FDD10A13D1ADABF12C130A05607AF", note: "Obra central, página oficial da editora." },
+    { title: "Davies, Harrison & Wheatcroft — The Economic Transformation of the Soviet Union, 1913–1945 (Cambridge UP)", url: "https://www.cambridge.org/core/books/economic-transformation-of-the-soviet-union-19131945/4E8FDD10A13D1ADABF12C130A05607AF", note: "Obra central, página oficial da editora (resumo/sumário; texto integral pode exigir acesso)." },
   ],
   // URSS 06 — Expansão e Ocupações
   6: [
@@ -49,7 +50,7 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   ],
   // URSS 09 — Comunismo e Fascismo
   9: [
-    { title: "Artigo Cambridge 2022 sobre fascismo/comunismo (DOI)", url: "https://doi.org/10.1017/S0010417521000384", note: "Artigo científico; não substitui a obra central." },
+    { title: "Artigo Cambridge 2022 sobre fascismo/comunismo (DOI)", url: "https://doi.org/10.1017/S0010417521000384", note: "Artigo científico, DOI oficial (resumo; texto integral pode exigir acesso); não substitui a obra central." },
   ],
   // URSS 10 — Cooperação Militar Teuto-Soviética
   10: [
@@ -126,7 +127,7 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   ],
   // Ideologias 06 — Comunismo e Movimentos Revolucionários 1871–1945
   106: [
-    { title: "As 21 Condições da Comintern, 1920 (ed. Riddell)", url: "https://johnriddell.com/2022/04/20/the-cominterns-twenty-one-conditions-1920/", note: "Documento primário com cota RGASPI fond 489, delo 16." },
+    { title: "As 21 Condições da Comintern, 1920 (texto completo 1–21)", url: "https://intcp.org/en/periodicals/il-programma-comunista/1960-22/", note: "Documento primário, condições 1 a 21; republicação pública verificada em 28/12/2026 (edição Riddell fora do ar)." },
     { title: "Debate do 3º Congresso da Comintern sobre os termos de admissão (PDF, Marxists.org)", url: "https://www.marxists.org/history/international/comintern/1921/debate-3rd-int-terms.pdf", note: "PDF de documento primário." },
   ],
   // Ideologias 07 — Fascismo Italiano
@@ -140,7 +141,7 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   ],
   // Ideologias 09 — Social-Democracia e Democracia Liberal
   109: [
-    { title: "Beveridge Report, 1942 — National Archives (PDF, PREM 4/89/2)", url: "https://cdn.nationalarchives.gov.uk/documents/education/spotlight-on-beveridge-report.pdf", note: "PDF oficial com cota arquivística." },
+    { title: "Beveridge Report, 1942 — National Archives (fundação do NHS, PREM 4/89/2)", url: "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-foundation-of-the-nhs/", note: "Página oficial do acervo sobre o relatório e a fundação do NHS." },
   ],
   // Ideologias 10 — Comunismo Internacional
   111: [
@@ -150,12 +151,12 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   // Ideologias 11 — Adam Smith
   113: [
     { title: "EconLib — Adam Smith, biografia/obra (Encyclopedia)", url: "https://www.econlib.org/library/Enc/bios/Smith.html", note: "Biblioteca digital." },
-    { title: "Liberty Fund — The Glasgow Edition of the Works of Adam Smith (coleção oficial)", url: "https://about.libertyfund.org/collections/the-glasgow-edition-of-the-works-of-adam-smith/", note: "Página oficial da edição." },
+    { title: "Adam Smith — Online Library of Liberty (Liberty Fund)", url: "https://oll.libertyfund.org/people/adam-smith", note: "Página oficial do autor no OLL; a Glasgow Edition não é mais hospedada no Liberty Fund." },
   ],
   // Guerras
   // Guerras 01 — Origens da 1ª Guerra 1871–1914
   201: [
-    { title: "The Cambridge History of the First World War (Cambridge UP)", url: "https://www.cambridge.org/core/books/cambridge-history-of-the-first-world-war/97A15F86A086DDCC0475D19D717FBC42", note: "Obra central, página oficial da editora." },
+    { title: "The Cambridge History of the First World War (Cambridge UP)", url: "https://www.cambridge.org/core/series/cambridge-history-of-the-first-world-war/1A599EFEB1C1E409DB615C16D8D18691", note: "Obra central, página oficial da editora (resumo/sumário; texto integral pode exigir acesso)." },
   ],
   // Guerras 02 — Estopim de 1914 / Crise de Julho
   202: [
@@ -164,8 +165,8 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   ],
   // Guerras 03 — Trincheiras / Frente Ocidental
   203: [
-    { title: "National Archives — diários de guerra WWI, WO 95, 2ª leva (PDF oficial)", url: "https://cdn.nationalarchives.gov.uk/documents/second-batch-first-world-war-diaries.pdf", note: "PDF oficial." },
-    { title: "National Archives — diários de unidade WWI, WO 95, 3ª leva (PDF oficial)", url: "https://cdn.nationalarchives.gov.uk/documents/third-batch-unit-war-diaries.pdf", note: "PDF oficial." },
+    { title: "National Archives — guia de pesquisa: diários de guerra do Exército britânico 1914–1922 (WO 95)", url: "http://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-war-diaries-1914-1922", note: "PDF oficial." },
+    { title: "National Archives — diários de unidade WWI, série WO 95 (guia oficial)", url: "http://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-war-diaries-1914-1922", note: "PDF oficial." },
   ],
   // Guerras 04 — Frente Oriental e Colapso Russo
   204: [
@@ -189,6 +190,6 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   ],
   // Guerras 08 — Versalhes e nova ordem europeia
   208: [
-    { title: "Pacto da Liga das Nações, Parte I de Versalhes (Wikisource, texto de domínio público)", url: "https://en.wikisource.org/wiki/League_of_Nations_Charter", note: "Texto primário complementar ao Avalon/ONU." },
+    { title: "Covenant of the League of Nations, Parte I do Tratado de Versalhes (Wikisource)", url: "https://en.wikisource.org/wiki/League_of_Nations_Charter", note: "Texto primário complementar ao Avalon/ONU." },
   ],
 };

@@ -640,7 +640,7 @@ https://www.cambridge.org/core/books/politics-of-economic-stagnation-in-the-sovi
 **5. Alec Nove — The Soviet Economic Crisis (1991)**
 Análise das fragilidades do planejamento centralizado e das dificuldades enfrentadas pelas reformas econômicas de Gorbachev.
 
-https://journals.sagepub.com/doi/10.1177/002795019113800108
+http://dx.doi.org/10.1177/002795019113800108
 
 **6. Gregory Grossman — The Second Economy of the USSR (1977)**
 Artigo clássico que definiu a segunda economia soviética; texto integral em biblioteca digital universitária.

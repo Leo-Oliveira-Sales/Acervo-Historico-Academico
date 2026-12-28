@@ -135,7 +135,7 @@ O dispositivo deve ser analisado dentro da transformação institucional que sub
 Referência:
 ITALIA. Legge 24 dicembre 1925, n. 2263.
 Fonte oficial:
-https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=025U2263
+https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1925-12-29&atto.codiceRedazionale=025U2263&tipoDettaglio=originario&qId=&classica=true&dataVigenza=&generaTabId=true&bloccoAggiornamentoBreadCrumb=true&title=lbl.dettaglioAtto&tabID=
 
 DOCUMENTO 08 — LEI Nº 100, DE 31 DE JANEIRO DE 1926
 Título: Facoltà del potere esecutivo di emanare norme giuridiche.
@@ -648,12 +648,12 @@ Estudos historiográficos
               <p className="font-mono text-xs text-stone-300">ITALIA. Legge 24 dicembre 1925, n. 2263.</p>
               <p className="font-bold text-stone-100 pt-1">Fonte oficial:</p>
               <a
-                href="https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=025U2263"
+                href="https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1925-12-29&atto.codiceRedazionale=025U2263&tipoDettaglio=originario&qId=&classica=true&dataVigenza=&generaTabId=true&bloccoAggiornamentoBreadCrumb=true&title=lbl.dettaglioAtto&tabID="
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 font-mono text-xs text-amber-400 hover:underline break-all"
               >
-                <span>https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=025U2263</span>
+                <span>https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1925-12-29&atto.codiceRedazionale=025U2263&tipoDettaglio=originario&qId=&classica=true&dataVigenza=&generaTabId=true&bloccoAggiornamentoBreadCrumb=true&title=lbl.dettaglioAtto&tabID=</span>
                 <ExternalLink className="w-3 h-3 shrink-0" />
               </a>
             </div>

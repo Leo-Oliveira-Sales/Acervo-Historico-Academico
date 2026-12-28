@@ -593,7 +593,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Coleção Guerra da Coreia: telegramas cifrados entre Stalin, Mao Tsé-Tung e Kim Il-sung',
       'Coleção Invasão da Tchecoslováquia: atas secretas das reuniões de Brejnev em 1968'
     ],
-    url: 'https://digitalarchive.wilsoncenter.org/',
+    url: 'https://gpi.umd.edu/research-impact/projects/digital-archive',
     relatedTopicIds: [7, 13, 15, 16, 17, 19]
   },
   {
@@ -681,7 +681,7 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Stalin\'s Letters to Molotov, 1925–1936 (Lars T. Lih, Oleg Khlevniuk e Oleg Naumov)',
       'The KGB\'s Villa: Soviet Secret Operations and Internal Directives'
     ],
-    url: 'https://yalebooks.yale.edu/series/annals-of-communism/',
+    url: 'https://yalebooks.yale.edu/search-results-list/?series=yle5-annals-of-communism-series',
     relatedTopicIds: [2, 3, 8, 11, 13, 15]
   },
   {

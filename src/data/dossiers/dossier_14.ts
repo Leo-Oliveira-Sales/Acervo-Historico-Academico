@@ -356,7 +356,7 @@ POHL, J. Otto. *Ethnic Cleansing in the USSR, 1937–1949*. Westport: Praeger, 1
 
 LIBRARY OF CONGRESS. *Revelations from the Russian Archives: Internal Workings of the Soviet Union*. Disponível em: https://www.loc.gov/exhibits/archives/intn.html. Acesso em: 26 out. 2026.
 
-UNITED NATIONS HIGH COMMISSIONER FOR REFUGEES (UNHCR). *Punished Peoples: The Mass Deportations of the 1940s*. Disponível em: https://www.unhcr.org/us/publications/unhcr-publication-cis-conference-displacement-cis/punished-peoples-mass-deportations. Acesso em: 26 out. 2026.
+UNITED NATIONS HIGH COMMISSIONER FOR REFUGEES (UNHCR). *Punished Peoples: The Mass Deportations of the 1940s*. Disponível em: https://www.unhcr.org/publications/unhcr-publication-cis-conference-displacement-cis-punished-peoples-mass-deportations. Acesso em: 26 out. 2026.
 
 BLOOMSBURY PUBLISHING. *Ethnic Cleansing in the USSR, 1937–1949*. Disponível em: https://www.bloomsbury.com/us/ethnic-cleansing-in-the-ussr-19371949-9780313309212/. Acesso em: 26 out. 2026.
 

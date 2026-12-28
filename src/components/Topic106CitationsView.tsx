@@ -175,7 +175,7 @@ https://www.marxists.org/
 
 2. Wilson Center Digital Archive
 Repositório de documentos históricos relacionados à história internacional e às relações entre Estados.
-https://digitalarchive.wilsoncenter.org/
+https://gpi.umd.edu/research-impact/projects/digital-archive
 
 3. Gallica — Bibliothèque nationale de France
 Biblioteca digital com periódicos, livros, documentos e materiais históricos franceses, incluindo fontes relevantes para a Comuna de Paris.
@@ -617,7 +617,7 @@ A comparação entre os documentos dos próprios revolucionários e as pesquisas
             {
               name: '2. Wilson Center Digital Archive',
               desc: 'Repositório de documentos históricos relacionados à história internacional e às relações entre Estados.',
-              url: 'https://digitalarchive.wilsoncenter.org/'
+              url: 'https://gpi.umd.edu/research-impact/projects/digital-archive'
             },
             {
               name: '3. Gallica — Bibliothèque nationale de France',

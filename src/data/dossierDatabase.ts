@@ -936,7 +936,7 @@ export const HISTORICAL_ARCHIVES = [
     name: 'Memorial Human Rights Society',
     description: 'Arquivo independente (laureado com o Prêmio Nobel da Paz 2022) com milhões de registros de vítimas do Gulag e do Terror.',
     focus: 'Vítimas do terror e mapas do Gulag',
-    url: 'https://memo.ru/'
+    url: 'https://www.memo.site/'
   },
   {
     name: 'Wilson Center Cold War Project (CWIHP)',
