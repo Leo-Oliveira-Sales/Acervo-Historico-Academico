@@ -63,6 +63,7 @@ A coordenação administrativa podia mobilizar investimentos em grandes projetos
 O sistema também apresentava dificuldades para encerrar projetos improdutivos e reorganizar empresas que não alcançavam resultados satisfatórios. A continuidade de determinadas estruturas podia ser favorecida por sua importância administrativa e política, mesmo quando sua eficiência econômica era questionável.
 
 Assim, o planejamento centralizado não deve ser avaliado apenas pela capacidade de estabelecer metas e mobilizar recursos. É necessário considerar também sua capacidade de corrigir erros, reorganizar a produção e adaptar-se a mudanças tecnológicas.
+A literatura especializada descreve esse descompasso como um problema de incentivos e de informação, não de esforço individual: empresas premiadas por cumprir metas quantitativas tendiam a acumular estoques, subdeclarar capacidade e negociar metas folgadas, comportamento racional dentro das regras do sistema (NOVE, 1991; RUTLAND, 1992). Robert C. Allen, ao reinterpretar a industrialização soviética, mostra que o modelo de mobilização extensiva — transferir trabalho e capital em grande escala para setores prioritários — foi eficaz enquanto havia reservas a mobilizar, e perdeu rendimento quando o crescimento passou a depender de eficiência e inovação (ALLEN, 2003). É essa transição, do crescimento extensivo ao intensivo, que as seções seguintes medem nos anos 1970.
 
 ---
 
@@ -115,6 +116,7 @@ Kukić destaca especialmente os problemas relacionados aos investimentos em estr
 O resultado era uma economia que acumulava instalações e equipamentos sem necessariamente obter deles o retorno produtivo esperado (KUKIĆ, 2024).
 
 Essa interpretação é relevante porque evita reduzir toda a desaceleração à suposta falta de esforço dos trabalhadores ou à ausência de tecnologia. Parte importante do problema estava na maneira como o capital era investido, distribuído e utilizado.
+As reconstruções quantitativas convergem nesse ponto, ainda que divirjam nas taxas exatas conforme preços, cobertura e método: Easterly e Fischer atribuem o declínio sobretudo à queda da produtividade do capital, e Kukić, em perspectiva de longo prazo, confirma a desaceleração e o papel da eficiência do capital sem reduzir o processo a um único fator (EASTERLY; FISCHER, 1995; KUKIĆ, 2024). O estudo conjunto do Fundo Monetário Internacional, do Banco Mundial, da OCDE e do BERD, publicado em 1991 com acesso a dados então inéditos, registra a mesma trajetória de desaceleração nas séries oficiais e nas recalculadas (INTERNATIONAL MONETARY FUND, 1991).
 
 ---
 
@@ -160,6 +162,7 @@ A existência de garantias de emprego, moradia subsidiada e determinados serviç
 Essa combinação ajuda a compreender a complexidade do sistema. A experiência soviética não pode ser resumida à afirmação de que todos viviam na miséria, mas tampouco se pode ignorar a diferença entre garantir uma oferta básica de determinados bens e oferecer variedade, qualidade e capacidade de resposta às preferências dos consumidores.
 
 O relatório do FMI sobre a economia soviética destaca justamente a coexistência entre serviços e benefícios sociais e problemas persistentes de abastecimento, filas, seleção limitada e qualidade insatisfatória de bens de consumo (INTERNATIONAL MONETARY FUND, 1991).
+Convém precisar os números das importações de grãos de 1972–1973, que aparecem de duas formas neste capítulo e nas Crônicas sem se contradizerem. Os cerca de 19 milhões de toneladas mencionados na fonte primária da caixa do capítulo referem-se às compras de trigo dos Estados Unidos e do Canadá cogitadas no momento do alerta interno de 1972, isto é, a um subconjunto — trigo, dois fornecedores, decisão em curso. Os cerca de 28 milhões de toneladas da Crônica 1 referem-se ao total de grãos de todos os tipos contratado para entrega em 1972–1973, de todos os fornecedores, conforme síntese do memorando desclassificado da CIA de fevereiro de 1973. Critérios diferentes — produto, fornecedor e momento da contagem — produzem números diferentes para o mesmo episódio; nenhum dos dois deve ser lido como total definitivo sem declarar o critério.
 
 ---
 
@@ -208,6 +211,7 @@ Entretanto, a disponibilidade de receitas energéticas reduzia a pressão imedia
 Quando a produção de petróleo perdeu dinamismo, tornou-se mais evidente a dificuldade de manter o mesmo padrão de financiamento externo.
 
 O petróleo não foi a causa única da crise soviética. As receitas externas amorteceram dificuldades, enquanto os problemas de produtividade, organização e coordenação tinham origens mais profundas.
+Thane Gustafson demonstrou que a crise petrolífera soviética não foi um acidente externo, mas resultado de decisões de investimento que privilegiaram extração rápida nos campos da Sibéria Ocidental e adiaram exploração e tecnologia de recuperação, de modo que a receita dos anos 1970 financiou o presente hipotecando a produção futura (GUSTAFSON, 1985). Yegor Gaidar, em leitura mais forte e debatida, sustenta que a dependência das receitas de energia tornou o orçamento refém dos preços internacionais; críticos respondem que a crise de eficiência é anterior e mais profunda que o choque de preços, como se examina na seção 14 (GAIDAR, 2007).
 
 ---
 
@@ -262,6 +266,7 @@ A censura e a limitação da participação política reduziam mecanismos de fis
 O sistema possuía mecanismos de controle administrativo, auditorias, inspeções e debates dentro do Partido. Entretanto, esses mecanismos não substituíam plenamente a fiscalização pública independente.
 
 A crise econômica, portanto, não pode ser explicada apenas pela ausência de mercado. É necessário considerar também a maneira como o poder político organizava a produção, distribuía autoridade e processava informações.
+Michael Voslensky descreveu essa burocracia como uma camada dirigente com interesses próprios de reprodução — a *nomenklatura* —, leitura influente e também criticada por tratar como bloco homogêneo um aparelho atravessado por rivalidades entre ministérios, regiões e redes informais (VOSLENSKY, 1984). Peter Rutland, em chave institucional, mostra como as intervenções do Partido na administração econômica, pensadas para corrigir o plano, acabavam por reforçar a negociação de metas e a irresponsabilidade gerencial que pretendiam combater (RUTLAND, 1992). Nos dois casos, o ponto comum é que reformar exigia enfrentar interesses instalados dentro do próprio Estado.
 
 ---
 
@@ -314,6 +319,11 @@ O estudo de Leonard Kukić destaca que a redução da eficiência do capital est
 Em outras palavras, o problema não era simplesmente a falta de investimento. Em determinadas situações, a economia investia muito, mas não conseguia transformar todo esse investimento em capacidade produtiva efetivamente utilizada.
 
 Essa distinção é essencial para compreender a crise: **acumular capital não é o mesmo que utilizar capital de maneira eficiente** (KUKIĆ, 2024).
+### 6.4. A Iniciativa de Defesa Estratégica (SDI) e o custo de acompanhar o adversário
+
+Em 23 de março de 1983, o presidente norte-americano Ronald Reagan anunciou a Iniciativa de Defesa Estratégica (SDI), programa de pesquisa de defesas antimísseis baseadas em tecnologias avançadas, apelidado de "Guerra nas Estrelas". Para a liderança soviética, o anúncio colocava um dilema que este capítulo precisa registrar porque ele consta dos temas anunciados na caixa: acompanhar tecnologicamente um programa cuja viabilidade era incerta exigiria desviar ainda mais recursos civis para o complexo militar-industrial, justamente no terreno — microeletrônica, computação, sensores — em que a difusão civil soviética era mais fraca, como visto em 6.2.
+
+Os especialistas divergem sobre o peso da SDI no desfecho. Uma leitura enfatiza o efeito político e psicológico: a SDI sinalizou a Moscou que a paridade estratégica, conquistada a custo enorme, poderia ser desvalorizada por uma nova corrida tecnológica, reforçando entre dirigentes reformistas o argumento de que o sistema precisava mudar para competir. Outra leitura, mais cética, observa que o programa norte-americano estava longe de operar, que os gastos militares soviéticos já eram elevados antes dele e que a crise econômica interna tinha causas anteriores e independentes, de modo que atribuir à SDI o colapso posterior seria inverter a ordem das causas. Mark Harrison, ao revisar as estimativas de gasto de defesa soviético com documentos do fim da era Brejnev, mostra que o peso militar já era estrutural antes de 1983, o que recomenda tratar a SDI como agravante e símbolo, não como causa única (HARRISON, 2003). O documento diplomático norte-americano do período, reunido na série *Foreign Relations of the United States*, permite acompanhar como Washington lia, ano a ano, a capacidade soviética de responder (UNITED STATES DEPARTMENT OF STATE, [198-]).
 
 ---
 
@@ -346,6 +356,7 @@ Ampliar a autonomia das empresas significava permitir maior liberdade de decisã
 O problema era que a economia necessitava de mudanças que poderiam enfraquecer algumas das instituições responsáveis por manter o próprio sistema.
 
 Essa contradição tornou-se um dos principais desafios herdados pelas lideranças posteriores.
+A reforma de Kosygin, examinada também na seção 13.1 a partir do experimento de 1983, é o caso clássico desse limite: indicadores de lucro e vendas foram introduzidos sem preços que refletissem escassez nem concorrência que punisse ineficiência, e o aparelho ministerial recuperou gradualmente o controle que a reforma pretendia afrouxar (NOVE, 1991; RUTLAND, 1992). A repetição do tema nas duas seções não é duplicação gratuita: aqui a reforma aparece como antecedente que explica a continuidade do modelo nos anos 1970; na seção 13, ela reaparece como repertório a que os reformistas de 1983–1985 voltaram, já sabendo onde ela havia falhado.
 
 ---
 
@@ -394,6 +405,7 @@ A agenda inicial de Gorbachev procurou acelerar o crescimento e melhorar o funci
 Posteriormente, suas reformas adquiriram maior profundidade e passaram a envolver transformações econômicas, políticas e institucionais.
 
 A *perestroika* e a *glasnost*, assim como a crise política e a dissolução da URSS, pertencem principalmente ao período iniciado em 1985 e devem ser examinadas em conjunto com o Dossiê nº 7.
+Andropov e Chernenko reaparecem na seção 13.3 sob outro ângulo, e convém explicitar a relação entre as duas passagens: nesta seção, a sucessão de lideranças é tratada como fato político e geracional — estabilidade de quadros, envelhecimento do Politburo, funerais em sequência; na seção 13, o mesmo interregno é examinado como tentativa de reforma por disciplina, sem redesenho dos incentivos. Lidas juntas, as duas passagens sustentam a tese do capítulo: o sistema conseguia trocar de dirigente sem conseguir trocar de mecanismo (RUTLAND, 1992; NOVE, 1991).
 
 ---
 
@@ -454,6 +466,13 @@ As reformas iniciadas por Gorbachev, os conflitos entre instituições centrais 
 Explicar retrospectivamente o período de Brejnev como se ele necessariamente conduzisse à dissolução seria substituir a análise histórica por uma narrativa teleológica.
 
 Em 1970, a URSS ainda possuía recursos, capacidade institucional e alternativas políticas. O resultado de 1991 não estava predeterminado.
+### 9.5. O que falta examinar: ponte para as seções seguintes
+
+Até aqui, o capítulo examinou o sistema por dentro de suas instituições econômicas: plano, metas, petróleo, burocracia, defesa e reformas tentadas. Essa interpretação, porém, ficaria incompleta — e o debate da seção 9.3, prematuro — se parasse neste ponto. Faltam quatro dimensões que as seções 10 a 13 acrescentam e sem as quais o veredito final da seção 14 não se sustenta.
+
+Primeiro, a sociedade: mortalidade crescente, álcool e segunda economia mostram a crise fora das fábricas e explicam por que a escassez era vivida como perda de legitimidade, e não apenas como estatística (seção 10). Segundo, o custo externo da superpotência: o Afeganistão cobrou em moeda, recrutas e reputação um preço que as contas internas não registravam (seção 11). Terceiro, a dissidência e Helsinque: o compromisso assinado em 1975 forneceu aos cidadãos a linguagem legal para julgar o próprio sistema, erosão política que nenhum indicador de produção capta (seção 12). Quarto, as reformas tentadas antes de Gorbachev — Kosygin revisitado, o Relatório de Novosibirsk e a disciplina de Andropov —, que mostram diagnóstico interno disponível e bloqueio político persistente (seção 13).
+
+É por isso que Kosygin, Andropov e Chernenko, já apresentados nas seções 7 e 8, retornam adiante: não como repetição, mas como segunda leitura, agora com a sociedade, a guerra e a dissidência no quadro. E é também por isso que o debate historiográfico esboçado em 9.3 só recebe veredito na seção 14, depois de examinadas essas dimensões. O leitor que chegou até aqui já sabe que houve desaceleração e rigidez; o que as próximas seções decidem é quanto pesou cada causa.
 
 ---
 
@@ -615,6 +634,12 @@ TREML, Vladimir G. Drinking and Alcohol Abuse in the USSR in the Early 1980s. In
 VOSLENSKY, Michael. Nomenklatura: Anatomy of the Soviet Ruling Class. Garden City: Doubleday, 1984.
 ZASLAVSKAYA, Tatiana. The Novosibirsk Report. Survey, v. 28, n. 1, p. 83-109, 1984.
 
+CENTRAL INTELLIGENCE AGENCY. Financing Soviet Imports from the Developed West. Memorando desclassificado, fev. 1973. Fonte da Crônica 1 (grãos, 1972–1973).
+
+GORBACHEV, Mikhail. Discurso de renúncia à presidência da URSS. Moscou, 25 dez. 1991. Fonte das Crônicas 5 e 6.
+
+REAGAN, Ronald. Address to the Nation on Defense and National Security. Washington, D.C., 23 mar. 1983. Anúncio da Iniciativa de Defesa Estratégica (SDI), seção 6.4.
+
 ---
 
 ## FONTES COMPLEMENTARES PARA CONSULTA
@@ -668,6 +693,24 @@ https://news.osce.org/sites/default/files/f/documents/5/c/39501_1.pdf
 Estimativa desclassificada dos custos da guerra do Afeganistão, com método e incerteza declarados.
 
 https://archive.org/details/cia-readingroom-document-cia-rdp08s01350r000300950001-0
+
+**11. Obras antes sem link de acesso — verificados em 28/12/2026**
+Allen (Princeton University Press): https://press.princeton.edu/books/ebook/9781400832552/farm-to-factory
+Davis e Feshbach (HathiTrust, texto integral): https://catalog.hathitrust.org/Record/007402201
+Eberstadt (New York Review of Books, 19 fev. 1981): https://www.nybooks.com/articles/1981/02/19/the-health-crisis-in-the-ussr/
+Gaidar (Brookings): https://www.brookings.edu/books/collapse-of-an-empire/1160
+Kim (Warwick, PDF público): https://warwick.ac.uk/fac/soc/economics/staff/mharrison/archive/persa/026fulltext.pdf
+Treml (Duke University): https://public.econ.duke.edu/webfiles/treml/noble-ex.294
+Voslensky (registro NYPL): https://www.nypl.org/research/research-catalog/bib/b10884095
+Zaslavskaya: sem link oficial do artigo em *Survey* localizado; verbete acadêmico de referência: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/novosibirsk-report (paginação citada como p. 83-109 ou 88-108 conforme a fonte).
+
+**12. Fontes das Crônicas**
+CIA, *Financing Soviet Imports from the Developed West*, fev. 1973: https://archive.org/download/cia-readingroom-document-cia-rdp85t00875r001700050011-3/cia-rdp85t00875r001700050011-3_text.pdf
+Gorbachev, discurso de renúncia, 25 dez. 1991: https://soviethistory.msu.edu/1991/end-of-the-soviet-union/end-of-the-soviet-union-texts/gorbachev-resigns-as-president/
+Politburo e crise polonesa, 1980–1981 (Wilson Center): http://afghanistan.wilsoncenter.org/sites/default/files/media/documents/publication/ACF56F.PDF
+Sakharov, declaração de 27 jan. 1980: https://www.sakharov.space/lib/statement-of-27-january-1980
+Boicote olímpico, documento oficial FRUS: https://history.state.gov//historicaldocuments/frus1977-80v06/d259
+CIA, *The Brezhnev Food Program*, 1982: https://archive.org/download/cia-readingroom-document-0000496809/0000496809_text.pdf
 `;
 
 export const CHAPTER_20: AcademicChapter = {
@@ -727,7 +770,8 @@ A coordenação administrativa podia mobilizar investimentos em grandes projetos
 
 O sistema também apresentava dificuldades para encerrar projetos improdutivos e reorganizar empresas que não alcançavam resultados satisfatórios. A continuidade de determinadas estruturas podia ser favorecida por sua importância administrativa e política, mesmo quando sua eficiência econômica era questionável.
 
-Assim, o planejamento centralizado não deve ser avaliado apenas pela capacidade de estabelecer metas e mobilizar recursos. É necessário considerar também sua capacidade de corrigir erros, reorganizar a produção e adaptar-se a mudanças tecnológicas.`
+Assim, o planejamento centralizado não deve ser avaliado apenas pela capacidade de estabelecer metas e mobilizar recursos. É necessário considerar também sua capacidade de corrigir erros, reorganizar a produção e adaptar-se a mudanças tecnológicas.
+A literatura especializada descreve esse descompasso como um problema de incentivos e de informação, não de esforço individual: empresas premiadas por cumprir metas quantitativas tendiam a acumular estoques, subdeclarar capacidade e negociar metas folgadas, comportamento racional dentro das regras do sistema (NOVE, 1991; RUTLAND, 1992). Robert C. Allen, ao reinterpretar a industrialização soviética, mostra que o modelo de mobilização extensiva — transferir trabalho e capital em grande escala para setores prioritários — foi eficaz enquanto havia reservas a mobilizar, e perdeu rendimento quando o crescimento passou a depender de eficiência e inovação (ALLEN, 2003). É essa transição, do crescimento extensivo ao intensivo, que as seções seguintes medem nos anos 1970.`
     },
     {
       number: "2",
@@ -778,7 +822,8 @@ Kukić destaca especialmente os problemas relacionados aos investimentos em estr
 
 O resultado era uma economia que acumulava instalações e equipamentos sem necessariamente obter deles o retorno produtivo esperado (KUKIĆ, 2024).
 
-Essa interpretação é relevante porque evita reduzir toda a desaceleração à suposta falta de esforço dos trabalhadores ou à ausência de tecnologia. Parte importante do problema estava na maneira como o capital era investido, distribuído e utilizado.`
+Essa interpretação é relevante porque evita reduzir toda a desaceleração à suposta falta de esforço dos trabalhadores ou à ausência de tecnologia. Parte importante do problema estava na maneira como o capital era investido, distribuído e utilizado.
+As reconstruções quantitativas convergem nesse ponto, ainda que divirjam nas taxas exatas conforme preços, cobertura e método: Easterly e Fischer atribuem o declínio sobretudo à queda da produtividade do capital, e Kukić, em perspectiva de longo prazo, confirma a desaceleração e o papel da eficiência do capital sem reduzir o processo a um único fator (EASTERLY; FISCHER, 1995; KUKIĆ, 2024). O estudo conjunto do Fundo Monetário Internacional, do Banco Mundial, da OCDE e do BERD, publicado em 1991 com acesso a dados então inéditos, registra a mesma trajetória de desaceleração nas séries oficiais e nas recalculadas (INTERNATIONAL MONETARY FUND, 1991).`
     },
     {
       number: "3",
@@ -822,7 +867,8 @@ A existência de garantias de emprego, moradia subsidiada e determinados serviç
 
 Essa combinação ajuda a compreender a complexidade do sistema. A experiência soviética não pode ser resumida à afirmação de que todos viviam na miséria, mas tampouco se pode ignorar a diferença entre garantir uma oferta básica de determinados bens e oferecer variedade, qualidade e capacidade de resposta às preferências dos consumidores.
 
-O relatório do FMI sobre a economia soviética destaca justamente a coexistência entre serviços e benefícios sociais e problemas persistentes de abastecimento, filas, seleção limitada e qualidade insatisfatória de bens de consumo (INTERNATIONAL MONETARY FUND, 1991).`
+O relatório do FMI sobre a economia soviética destaca justamente a coexistência entre serviços e benefícios sociais e problemas persistentes de abastecimento, filas, seleção limitada e qualidade insatisfatória de bens de consumo (INTERNATIONAL MONETARY FUND, 1991).
+Convém precisar os números das importações de grãos de 1972–1973, que aparecem de duas formas neste capítulo e nas Crônicas sem se contradizerem. Os cerca de 19 milhões de toneladas mencionados na fonte primária da caixa do capítulo referem-se às compras de trigo dos Estados Unidos e do Canadá cogitadas no momento do alerta interno de 1972, isto é, a um subconjunto — trigo, dois fornecedores, decisão em curso. Os cerca de 28 milhões de toneladas da Crônica 1 referem-se ao total de grãos de todos os tipos contratado para entrega em 1972–1973, de todos os fornecedores, conforme síntese do memorando desclassificado da CIA de fevereiro de 1973. Critérios diferentes — produto, fornecedor e momento da contagem — produzem números diferentes para o mesmo episódio; nenhum dos dois deve ser lido como total definitivo sem declarar o critério.`
     },
     {
       number: "4",
@@ -869,7 +915,8 @@ Entretanto, a disponibilidade de receitas energéticas reduzia a pressão imedia
 
 Quando a produção de petróleo perdeu dinamismo, tornou-se mais evidente a dificuldade de manter o mesmo padrão de financiamento externo.
 
-O petróleo não foi a causa única da crise soviética. As receitas externas amorteceram dificuldades, enquanto os problemas de produtividade, organização e coordenação tinham origens mais profundas.`
+O petróleo não foi a causa única da crise soviética. As receitas externas amorteceram dificuldades, enquanto os problemas de produtividade, organização e coordenação tinham origens mais profundas.
+Thane Gustafson demonstrou que a crise petrolífera soviética não foi um acidente externo, mas resultado de decisões de investimento que privilegiaram extração rápida nos campos da Sibéria Ocidental e adiaram exploração e tecnologia de recuperação, de modo que a receita dos anos 1970 financiou o presente hipotecando a produção futura (GUSTAFSON, 1985). Yegor Gaidar, em leitura mais forte e debatida, sustenta que a dependência das receitas de energia tornou o orçamento refém dos preços internacionais; críticos respondem que a crise de eficiência é anterior e mais profunda que o choque de preços, como se examina na seção 14 (GAIDAR, 2007).`
     },
     {
       number: "5",
@@ -922,7 +969,8 @@ A censura e a limitação da participação política reduziam mecanismos de fis
 
 O sistema possuía mecanismos de controle administrativo, auditorias, inspeções e debates dentro do Partido. Entretanto, esses mecanismos não substituíam plenamente a fiscalização pública independente.
 
-A crise econômica, portanto, não pode ser explicada apenas pela ausência de mercado. É necessário considerar também a maneira como o poder político organizava a produção, distribuía autoridade e processava informações.`
+A crise econômica, portanto, não pode ser explicada apenas pela ausência de mercado. É necessário considerar também a maneira como o poder político organizava a produção, distribuía autoridade e processava informações.
+Michael Voslensky descreveu essa burocracia como uma camada dirigente com interesses próprios de reprodução — a *nomenklatura* —, leitura influente e também criticada por tratar como bloco homogêneo um aparelho atravessado por rivalidades entre ministérios, regiões e redes informais (VOSLENSKY, 1984). Peter Rutland, em chave institucional, mostra como as intervenções do Partido na administração econômica, pensadas para corrigir o plano, acabavam por reforçar a negociação de metas e a irresponsabilidade gerencial que pretendiam combater (RUTLAND, 1992). Nos dois casos, o ponto comum é que reformar exigia enfrentar interesses instalados dentro do próprio Estado.`
     },
     {
       number: "6",
@@ -973,7 +1021,12 @@ O estudo de Leonard Kukić destaca que a redução da eficiência do capital est
 
 Em outras palavras, o problema não era simplesmente a falta de investimento. Em determinadas situações, a economia investia muito, mas não conseguia transformar todo esse investimento em capacidade produtiva efetivamente utilizada.
 
-Essa distinção é essencial para compreender a crise: **acumular capital não é o mesmo que utilizar capital de maneira eficiente** (KUKIĆ, 2024).`
+Essa distinção é essencial para compreender a crise: **acumular capital não é o mesmo que utilizar capital de maneira eficiente** (KUKIĆ, 2024).
+### 6.4. A Iniciativa de Defesa Estratégica (SDI) e o custo de acompanhar o adversário
+
+Em 23 de março de 1983, o presidente norte-americano Ronald Reagan anunciou a Iniciativa de Defesa Estratégica (SDI), programa de pesquisa de defesas antimísseis baseadas em tecnologias avançadas, apelidado de "Guerra nas Estrelas". Para a liderança soviética, o anúncio colocava um dilema que este capítulo precisa registrar porque ele consta dos temas anunciados na caixa: acompanhar tecnologicamente um programa cuja viabilidade era incerta exigiria desviar ainda mais recursos civis para o complexo militar-industrial, justamente no terreno — microeletrônica, computação, sensores — em que a difusão civil soviética era mais fraca, como visto em 6.2.
+
+Os especialistas divergem sobre o peso da SDI no desfecho. Uma leitura enfatiza o efeito político e psicológico: a SDI sinalizou a Moscou que a paridade estratégica, conquistada a custo enorme, poderia ser desvalorizada por uma nova corrida tecnológica, reforçando entre dirigentes reformistas o argumento de que o sistema precisava mudar para competir. Outra leitura, mais cética, observa que o programa norte-americano estava longe de operar, que os gastos militares soviéticos já eram elevados antes dele e que a crise econômica interna tinha causas anteriores e independentes, de modo que atribuir à SDI o colapso posterior seria inverter a ordem das causas. Mark Harrison, ao revisar as estimativas de gasto de defesa soviético com documentos do fim da era Brejnev, mostra que o peso militar já era estrutural antes de 1983, o que recomenda tratar a SDI como agravante e símbolo, não como causa única (HARRISON, 2003). O documento diplomático norte-americano do período, reunido na série *Foreign Relations of the United States*, permite acompanhar como Washington lia, ano a ano, a capacidade soviética de responder (UNITED STATES DEPARTMENT OF STATE, [198-]).`
     },
     {
       number: "7",
@@ -1004,7 +1057,8 @@ Ampliar a autonomia das empresas significava permitir maior liberdade de decisã
 
 O problema era que a economia necessitava de mudanças que poderiam enfraquecer algumas das instituições responsáveis por manter o próprio sistema.
 
-Essa contradição tornou-se um dos principais desafios herdados pelas lideranças posteriores.`
+Essa contradição tornou-se um dos principais desafios herdados pelas lideranças posteriores.
+A reforma de Kosygin, examinada também na seção 13.1 a partir do experimento de 1983, é o caso clássico desse limite: indicadores de lucro e vendas foram introduzidos sem preços que refletissem escassez nem concorrência que punisse ineficiência, e o aparelho ministerial recuperou gradualmente o controle que a reforma pretendia afrouxar (NOVE, 1991; RUTLAND, 1992). A repetição do tema nas duas seções não é duplicação gratuita: aqui a reforma aparece como antecedente que explica a continuidade do modelo nos anos 1970; na seção 13, ela reaparece como repertório a que os reformistas de 1983–1985 voltaram, já sabendo onde ela havia falhado.`
     },
     {
       number: "8",
@@ -1051,7 +1105,8 @@ A agenda inicial de Gorbachev procurou acelerar o crescimento e melhorar o funci
 
 Posteriormente, suas reformas adquiriram maior profundidade e passaram a envolver transformações econômicas, políticas e institucionais.
 
-A *perestroika* e a *glasnost*, assim como a crise política e a dissolução da URSS, pertencem principalmente ao período iniciado em 1985 e devem ser examinadas em conjunto com o Dossiê nº 7.`
+A *perestroika* e a *glasnost*, assim como a crise política e a dissolução da URSS, pertencem principalmente ao período iniciado em 1985 e devem ser examinadas em conjunto com o Dossiê nº 7.
+Andropov e Chernenko reaparecem na seção 13.3 sob outro ângulo, e convém explicitar a relação entre as duas passagens: nesta seção, a sucessão de lideranças é tratada como fato político e geracional — estabilidade de quadros, envelhecimento do Politburo, funerais em sequência; na seção 13, o mesmo interregno é examinado como tentativa de reforma por disciplina, sem redesenho dos incentivos. Lidas juntas, as duas passagens sustentam a tese do capítulo: o sistema conseguia trocar de dirigente sem conseguir trocar de mecanismo (RUTLAND, 1992; NOVE, 1991).`
     },
     {
       number: "9",
@@ -1110,7 +1165,14 @@ As reformas iniciadas por Gorbachev, os conflitos entre instituições centrais 
 
 Explicar retrospectivamente o período de Brejnev como se ele necessariamente conduzisse à dissolução seria substituir a análise histórica por uma narrativa teleológica.
 
-Em 1970, a URSS ainda possuía recursos, capacidade institucional e alternativas políticas. O resultado de 1991 não estava predeterminado.`
+Em 1970, a URSS ainda possuía recursos, capacidade institucional e alternativas políticas. O resultado de 1991 não estava predeterminado.
+### 9.5. O que falta examinar: ponte para as seções seguintes
+
+Até aqui, o capítulo examinou o sistema por dentro de suas instituições econômicas: plano, metas, petróleo, burocracia, defesa e reformas tentadas. Essa interpretação, porém, ficaria incompleta — e o debate da seção 9.3, prematuro — se parasse neste ponto. Faltam quatro dimensões que as seções 10 a 13 acrescentam e sem as quais o veredito final da seção 14 não se sustenta.
+
+Primeiro, a sociedade: mortalidade crescente, álcool e segunda economia mostram a crise fora das fábricas e explicam por que a escassez era vivida como perda de legitimidade, e não apenas como estatística (seção 10). Segundo, o custo externo da superpotência: o Afeganistão cobrou em moeda, recrutas e reputação um preço que as contas internas não registravam (seção 11). Terceiro, a dissidência e Helsinque: o compromisso assinado em 1975 forneceu aos cidadãos a linguagem legal para julgar o próprio sistema, erosão política que nenhum indicador de produção capta (seção 12). Quarto, as reformas tentadas antes de Gorbachev — Kosygin revisitado, o Relatório de Novosibirsk e a disciplina de Andropov —, que mostram diagnóstico interno disponível e bloqueio político persistente (seção 13).
+
+É por isso que Kosygin, Andropov e Chernenko, já apresentados nas seções 7 e 8, retornam adiante: não como repetição, mas como segunda leitura, agora com a sociedade, a guerra e a dissidência no quadro. E é também por isso que o debate historiográfico esboçado em 9.3 só recebe veredito na seção 14, depois de examinadas essas dimensões. O leitor que chegou até aqui já sabe que houve desaceleração e rigidez; o que as próximas seções decidem é quanto pesou cada causa.`
     },
     {
       number: "10",
@@ -1250,6 +1312,9 @@ A estagnação soviética não representou o desaparecimento imediato de uma sup
     "KIM, Byung-Yeon. Informal Economy Activities of Soviet Households: Size and Dynamics. University of Warwick, 2003. (Working paper).",
     "TREML, Vladimir G. Drinking and Alcohol Abuse in the USSR in the Early 1980s. In: U.S. CONGRESS. Joint Economic Committee. Gorbachev's Economic Plans. Washington, D.C., 1987. v. 2, p. 297-311.",
     "VOSLENSKY, Michael. Nomenklatura: Anatomy of the Soviet Ruling Class. Garden City: Doubleday, 1984.",
-    "ZASLAVSKAYA, Tatiana. The Novosibirsk Report. Survey, v. 28, n. 1, p. 83-109, 1984."
+    "ZASLAVSKAYA, Tatiana. The Novosibirsk Report. Survey, v. 28, n. 1, p. 83-109, 1984.",
+    "CENTRAL INTELLIGENCE AGENCY. Financing Soviet Imports from the Developed West. Memorando desclassificado, fev. 1973. Fonte da Crônica 1 (grãos, 1972–1973).",
+    "GORBACHEV, Mikhail. Discurso de renúncia à presidência da URSS. Moscou, 25 dez. 1991. Fonte das Crônicas 5 e 6.",
+    "REAGAN, Ronald. Address to the Nation on Defense and National Security. Washington, D.C., 23 mar. 1983. Anúncio da Iniciativa de Defesa Estratégica (SDI), seção 6.4."
   ]
 };
