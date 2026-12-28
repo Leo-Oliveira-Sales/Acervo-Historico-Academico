@@ -1363,7 +1363,9 @@ A principal contradição histórica do fascismo italiano esteve na tentativa de
 
 O regime aspirava ao controle integral da sociedade, mas permaneceu condicionado pela monarquia, pela Igreja, pelos interesses econômicos e pelas estruturas administrativas herdadas.
 
-O fascismo italiano deve, portanto, ser compreendido simultaneamente como movimento, ideologia, regime e experiência histórica de transformação autoritária do Estado e da sociedade.`,
+O fascismo italiano deve, portanto, ser compreendido simultaneamente como movimento, ideologia, regime e experiência histórica de transformação autoritária do Estado e da sociedade.
+
+Confrontadas com esse veredito, as duas teses refutadas na abertura do capítulo não se sustentam. O fascismo italiano não foi mero fantoche do grande capital: setores proprietários financiaram e apoiaram o esquadrismo contra o socialismo, mas o movimento tinha base social, ideologia e dinâmica próprias, e o regime subordinou sindicatos e representação dos trabalhadores ao Estado sem se reduzir a comitê executivo da burguesia, como demonstram, por vias distintas, Robert O. Paxton e Stanley G. Payne em suas análises comparativas do fascismo como processo político e prática de poder (PAXTON, 2004; PAYNE, 1995). Tampouco foi um parêntese de loucura coletiva: Roger Griffin o define como ideologia de renascimento nacional ultranacionalista e Emilio Gentile evidencia sua religião política institucionalizada, com liturgia, mito e sacralização do Estado (GRIFFIN, 1991; GENTILE, 1996). R. J. B. Bosworth, ao reconstruir a vida sob a ditadura, mostra ainda a adesão, a acomodação e o consentimento que sustentaram o regime no cotidiano (BOSWORTH, 2005). O consenso historiográfico é, portanto, o que a conclusão acima formula: um projeto totalizante real, construído por alianças com monarquia, Igreja e elites que limitaram sua ambição sem anular sua natureza — e é essa combinação, e não as simplificações refutadas, que explica sua ascensão, sua duração e seu colapso.`,
   bibliographicReferences: [
     "REFERÊNCIAS BIBLIOGRÁFICAS FUNDAMENTAIS",
     "1. Historiografia especializada sobre o fascismo",
