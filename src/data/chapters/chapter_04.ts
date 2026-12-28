@@ -626,7 +626,7 @@ KHLEVNIUK, Oleg V. *Stalin: New Biography of a Dictator*. New Haven: Yale Univer
 
 ## 2. Ciência e lysenkoísmo
 
-SOYFER, Valery N. The consequences of political dictatorship for Russian science. *Nature Reviews Genetics*, v. 2, p. 723–729, 2001. DOI: 10.1038/35088598.
+SOYFER, Valery N. The consequences of political dictatorship for Russian science. *Nature Reviews Genetics*, v. 2, p. 723–729, 2001. DOI: 10.1038/35088598. Acesso alternativo oficial (PubMed, resumo): https://pubmed.ncbi.nlm.nih.gov/11533721/
 
 BORINSKAYA, Svetlana A.; ERMOLAEV, Andrei I.; KOLCHINSKY, Eduard I. Lysenkoism Against Genetics: The Meeting of the Lenin All-Union Academy of Agricultural Sciences of August 1948, Its Background, Causes, and Aftermath. *Genetics*, v. 212, n. 1, p. 1–12, 2019. DOI: 10.1534/genetics.118.301413.
 
@@ -1272,7 +1272,7 @@ A investigação dessas relações deve apoiar-se em documentos verificáveis e 
     'SMOLKIN, Victoria. A Sacred Space Is Never Empty: A History of Soviet Atheism. Princeton: Princeton University Press, 2018.',
     'FITZPATRICK, Sheila. Everyday Stalinism: Ordinary Life in Extraordinary Times: Soviet Russia in the 1930s. Oxford: Oxford University Press, 1999.',
     'KHLEVNIUK, Oleg V. Stalin: New Biography of a Dictator. New Haven: Yale University Press, 2015.',
-    'SOYFER, Valery N. The consequences of political dictatorship for Russian science. Nature Reviews Genetics, v. 2, p. 723–729, 2001. DOI: 10.1038/35088598.',
+    'SOYFER, Valery N. The consequences of political dictatorship for Russian science. Nature Reviews Genetics, v. 2, p. 723–729, 2001. DOI: 10.1038/35088598. Acesso alternativo oficial (PubMed, resumo): https://pubmed.ncbi.nlm.nih.gov/11533721/',
     'BORINSKAYA, Svetlana A.; ERMOLAEV, Andrei I.; KOLCHINSKY, Eduard I. Lysenkoism Against Genetics: The Meeting of the Lenin All-Union Academy of Agricultural Sciences of August 1948, Its Background, Causes, and Aftermath. Genetics, v. 212, n. 1, p. 1–12, 2019. DOI: 10.1534/genetics.118.301413.',
     'KASSOF, Brian. Glavlit, Ideological Censorship, and Russian-Language Book Publishing, 1922–38. The Russian Review, v. 74, n. 1, p. 69–96, 2015. DOI: 10.1111/russ.10757.',
     'NOTA METODOLÓGICA: Este capítulo diferencia políticas oficiais, práticas institucionais, experiências individuais e interpretações historiográficas. A pesquisa sobre a perseguição religiosa considera a diversidade das tradições e experiências regionais; a censura distingue normas oficiais de aplicação cotidiana; e a ciência soviética evita generalizações a partir do lysenkoísmo para todas as disciplinas.'

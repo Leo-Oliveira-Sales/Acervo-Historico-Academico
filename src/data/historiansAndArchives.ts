@@ -715,8 +715,12 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Coleções de dirigentes políticos, intelectuais e organizações da esquerda europeia.'
     ],
     url: 'https://archief.socialhistory.org/en/collections/marx-engels-papers?language=en',
-    accessLabel: 'Acessar Acervo Marx-Engels',
+    accessLabel: 'Acessar Acervo Marx-Engels (manutenção até janeiro, horário CET; retestar)',
     extraLinks: [
+      {
+        label: 'Acesso alternativo oficial: Marx & Engels Papers — Social History Portal',
+        url: 'https://socialhistoryportal.org/index.php/node/308205'
+      },
       {
         label: 'Acessar Coleções e Arquivos do IISH',
         url: 'https://iisg.amsterdam/en/collections'
@@ -806,7 +810,13 @@ export const ARCHIVES_DATABASE: HistoricalArchiveRepository[] = [
       'Registros sobre reformas políticas, crises institucionais e transformações da década de 1980.'
     ],
     url: 'https://archives.gov.ru/',
-    accessLabel: 'Portal: Arquivo Federal Russo (Rosarkhiv) — instituição do RGANI; site específico a retestar',
+    accessLabel: 'Portal: Arquivo Federal Russo (Rosarkhiv) — instituição do RGANI; site específico a retestar em janeiro',
+    extraLinks: [
+      {
+        label: 'Acesso alternativo oficial: RGANI — Digital Handbook for Research on Soviet History (Harvard)',
+        url: 'https://dccollection.share.library.harvard.edu/items/show/16477'
+      }
+    ],
     relatedTopicIds: []
   },
   {

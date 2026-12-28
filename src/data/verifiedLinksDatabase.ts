@@ -29,7 +29,8 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
   // URSS 04 — Perseguição Religiosa, Científica e Censura
   4: [
     { title: "LOC — Revelations from the Russian Archives: campanhas antirreligiosas/censura", url: "https://www.loc.gov/exhibits/archives/intn.html", note: "Library of Congress, exposição com documentos." },
-    { title: "Zaslavsky, Censorship in the Soviet Union, Society 2022 (DOI)", url: "https://doi.org/10.1007/s12115-022-00721-z", note: "Artigo científico, link oficial DOI (resumo; texto integral pode exigir acesso)." },
+    { title: "Zaslavsky, Censorship in the Soviet Union, Society 2022 (DOI)", url: "https://doi.org/10.1007/s12115-022-00721-z", note: "Artigo científico, link oficial DOI (resumo; texto integral pode exigir acesso; Springer Nature em erro 503 na conferência, retestar em janeiro)." },
+    { title: "Zaslavsky, Censorship in the Soviet Union — acesso alternativo oficial Springer Professional (resumo)", url: "https://www.springerprofessional.de/en/censorship-in-the-soviet-union/23086578", note: "Mesmo artigo, Society 2022; resumo aberto, texto integral pode exigir acesso." },
   ],
   // URSS 05 — Economia e Sociedade
   5: [
