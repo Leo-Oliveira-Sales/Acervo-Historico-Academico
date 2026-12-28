@@ -235,6 +235,7 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
     { title: "IPEA TD 2499 — efeitos do Bolsa Família em quinze anos", url: "https://repositorio.ipea.gov.br/items/53006dfc-16db-46d0-a9bc-212c7121c2af", note: "Avaliação científica em repositório aberto oficial." },
     { title: "MDS/SAGICAD — Bolsa Família no município", url: "https://wiki-sagi.mds.gov.br/home/F/PBFCAD", note: "Dados oficiais por município." },
     { title: "OCDE — Social Expenditure Database (SOCX)", url: "https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html", note: "Gasto social comparado oficial." },
+    { title: "Decreto 1602/2009 AUH Argentina — InfoLEG oficial", url: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/155000-159999/159466/norma.htm", note: "Fonte primária oficial argentina da Asignación Universal por Hijo." },
     { title: "OIT — World Social Protection Report 2024-26", url: "https://www.ilo.org/publications/flagship-reports/world-social-protection-report-2024-26-universal-social-protection-climate", note: "Relatório oficial de cobertura de proteção social." },
   ],
 };
