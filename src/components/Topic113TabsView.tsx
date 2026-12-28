@@ -25,6 +25,42 @@ import { Topic113Aba7View } from './Topic113Aba7View';
 import { Topic113Aba8View } from './Topic113Aba8View';
 import { Topic113Aba9View } from './Topic113Aba9View';
 import { Topic113Aba10View } from './Topic113Aba10View';
+import { ChapterThesisOpeningSection } from './ChapterThesisOpeningSection';
+import { getIdeologiasTopicById } from '../data/collections/collection_ideologias_database';
+import { RAW_ADAM_SMITH_CONCLUSAO_GERAL } from '../data/collections/chapter_12_adam_smith_content';
+
+/**
+ * Conclusão geral do Capítulo Nº 11 (Adam Smith), exibida após a Aba 10,
+ * amarrando as 10 abas à tese inicial do capítulo. Texto em
+ * RAW_ADAM_SMITH_CONCLUSAO_GERAL; padrão visual idêntico ao da caixa
+ * "Tese Examinada neste Capítulo" (ChapterThesisOpeningSection).
+ */
+const AdamSmithGeneralConclusion: React.FC<{
+  getFontSizeClass: (type?: 'body' | 'heading' | 'quote') => string;
+}> = ({ getFontSizeClass }) => {
+  const paragraphs = RAW_ADAM_SMITH_CONCLUSAO_GERAL.split('\n\n');
+  const [heading, ...body] = paragraphs;
+  return (
+    <section id="adam-smith-conclusao-geral" className="scroll-mt-24 bg-[#161619] p-5 sm:p-7 rounded-xl border border-amber-600/40 space-y-4 shadow-md max-w-4xl mx-auto w-full box-border">
+      <div className="flex items-center gap-3 border-b border-stone-800 pb-3">
+        <BookOpenCheck className="w-5 h-5 text-amber-400 shrink-0" />
+        <div>
+          <h3 className={`font-serif font-bold text-stone-100 uppercase tracking-wide ${getFontSizeClass('heading')}`}>
+            {heading}
+          </h3>
+          <p className="text-xs text-stone-400 font-mono">
+            Fechamento do capítulo: as 10 abas amarradas à tese inicial
+          </p>
+        </div>
+      </div>
+      {body.map((paragraph, idx) => (
+        <p key={idx} className={`font-serif text-stone-300 leading-relaxed text-justify whitespace-pre-line ${getFontSizeClass('body')}`}>
+          {paragraph}
+        </p>
+      ))}
+    </section>
+  );
+};
 
 interface Topic113TabsViewProps {
   activeTab: AdamSmithTabId;
@@ -63,7 +99,15 @@ export const Topic113TabsView: React.FC<Topic113TabsViewProps> = ({
   getFontSizeClass,
 }) => {
   if (activeTab === 'aba1') {
-    return <Topic113Aba1View getFontSizeClass={getFontSizeClass} onSelectTab={onSelectTab} />;
+    const topic113 = getIdeologiasTopicById(113);
+    return (
+      <div className="space-y-6 max-w-4xl mx-auto w-full box-border">
+        {topic113 && (
+          <ChapterThesisOpeningSection topic={topic113} getFontSizeClass={getFontSizeClass} />
+        )}
+        <Topic113Aba1View getFontSizeClass={getFontSizeClass} onSelectTab={onSelectTab} />
+      </div>
+    );
   }
   if (activeTab === 'aba2') {
     return <Topic113Aba2View getFontSizeClass={getFontSizeClass} onSelectTab={onSelectTab} />;
@@ -90,7 +134,12 @@ export const Topic113TabsView: React.FC<Topic113TabsViewProps> = ({
     return <Topic113Aba9View getFontSizeClass={getFontSizeClass} onSelectTab={onSelectTab} />;
   }
   if (activeTab === 'aba10') {
-    return <Topic113Aba10View getFontSizeClass={getFontSizeClass} onSelectTab={onSelectTab} />;
+    return (
+      <div className="space-y-6 max-w-4xl mx-auto w-full box-border">
+        <Topic113Aba10View getFontSizeClass={getFontSizeClass} onSelectTab={onSelectTab} />
+        <AdamSmithGeneralConclusion getFontSizeClass={getFontSizeClass} />
+      </div>
+    );
   }
 
   const currentIndex = ADAM_SMITH_TABS.findIndex((t) => t.id === activeTab);

@@ -22,6 +22,8 @@ A crise econômica, os conflitos entre dirigentes, a mobilização nacional nas 
 
 O capítulo examina esse processo entre 1985 e 1991, distinguindo a transformação do regime político da desintegração territorial do Estado. Também analisa a crise econômica, as reformas de Gorbachev, Chernobyl, os movimentos nacionais, a ascensão de Boris Yeltsin, o golpe de agosto, os acordos de Belavezha e os debates historiográficos sobre as causas do fim da União Soviética.
 
+**Tese examinada neste capítulo.** O mito a examinar é o de que a União Soviética teria desmoronado por uma causa única — Chernobyl, a queda do petróleo, a pressão ocidental ou uma decisão pessoal de Mikhail Gorbachev —, como se um Estado daquela dimensão pudesse ser derrubado por um só golpe. A tese sustentada pela historiografia é a de um esgotamento de longa duração que as reformas dos anos 1980 tornaram politicamente irreversível: a economia planejada já não entregava crescimento nem legitimidade, o Partido perdeu o monopólio da informação e da iniciativa, e as repúblicas passaram a disputar soberania com o centro. Yegor Gaidar enfatiza a vulnerabilidade financeira e energética do modelo (GAIDAR, 2007); Chris Miller reconstrói a tentativa de salvar a economia soviética e seus limites (MILLER, 2016); Serhii Plokhy mostra como Chernobyl corroeu a confiança na competência do regime (PLOKHY, 2018); e Mark Kramer interpreta a dissolução como mudança descontínua, na qual escolhas políticas de 1990–1991 foram decisivas (KRAMER, 2022). O episódio de Novocherkassk, em 1962, examinado em seção própria deste capítulo, pertence a essa trajetória longa: já ali, o regime respondeu a uma greve operária com tiros e silêncio oficial, revelando o custo de governar sem canais legítimos de contestação.
+
 ---
 
 ## 1. UMA SUPERPOTÊNCIA EM TRANSFORMAÇÃO
@@ -480,6 +482,23 @@ O enfraquecimento das instituições federais e a competição entre os centros 
 
 Essa perspectiva permite compreender que o colapso não foi apenas o desaparecimento de um modelo econômico ou ideológico. Foi também a desintegração de uma estrutura estatal multinacional cuja coordenação dependia de instituições que perderam progressivamente sua autoridade (KRAMER, 2022).
 
+## 12. NOVOCHERKASSK, 1962, E A TRAJETÓRIA LONGA DO ESGOTAMENTO
+
+A caixa de abertura deste capítulo começa a trajetória do esgotamento soviético em Novocherkassk, em 1962, quase um quarto de século antes da perestroika. Esta seção cumpre essa promessa e explica por que um episódio da era Khrushchev pertence a um capítulo sobre 1985–1991: não como causa direta da dissolução, mas como revelação precoce de um problema que o regime nunca resolveu — a ausência de canais legítimos para contestar decisões econômicas sem que a contestação fosse tratada como ameaça à ordem. A reconstrução de referência continua sendo a de Samuel Baron, baseada em testemunhos, imprensa local e documentos liberados após 1991 (BARON, 2001).
+
+### 12.1. Preços, salários e a greve da NEVZ
+
+Em 31 de maio de 1962, o governo de Nikita Khrushchev anunciou aumentos nacionais de preços de carne e manteiga, justificados pela necessidade de estimular a produção agropecuária. Na fábrica de locomotivas elétricas de Novocherkassk (NEVZ), no sul da Rússia, o anúncio coincidiu com cortes de remuneração por peça que reduziam os salários de parte dos operários. Em 1º de junho, trabalhadores da fundição pararam, a greve se espalhou pela planta e as reivindicações — inicialmente econômicas, contra preços e cortes — passaram a incluir críticas à direção da fábrica e às autoridades locais. A resposta inicial combinou negociação confusa, presença de dirigentes vindos de Moscou e prisões de ativistas, sem que se abrisse um canal reconhecido de representação dos grevistas (BARON, 2001). O episódio expôs uma contradição estrutural: um Estado que se legitimava como Estado dos trabalhadores não possuía sindicatos independentes nem imprensa livre capazes de processar um conflito trabalhista como conflito, e não como sedição.
+
+### 12.2. 2 de junho de 1962: tiros, mortos e silêncio oficial
+
+Na manhã de 2 de junho, milhares de operários e moradores marcharam em direção ao centro da cidade, ocuparam a praça diante da sede do Partido e exigiram a libertação dos presos. Tropas do Exército e do Ministério do Interior, com apoio de unidades do KGB, cercaram a multidão e abriram fogo. Os números permanecem objeto de cautela metodológica: registros oficiais posteriores confirmam entre 23 e 24 mortos, outras contagens baseadas em documentos do KGB chegam a 26 mortos e 87 feridos graves, e dezenas de pessoas sofreram ferimentos menores (BARON, 2001). Mais de cem participantes foram condenados em processos por desordens de massa, e sete foram sentenciados à morte e executados. Os corpos foram enterrados secretamente, fora da cidade e sem identificação pública, testemunhas assinaram compromissos de silêncio e a imprensa soviética nada publicou: oficialmente, Novocherkassk não aconteceu. A primeira reportagem soviética sobre o caso só apareceu em junho de 1988, já sob a glasnost, e as reabilitações dos condenados ocorreram nos anos 1990.
+
+### 12.3. Da repressão pontual ao esgotamento sistêmico
+
+Ligar 1962 a 1991 exige evitar tanto o determinismo quanto o esquecimento. Novocherkassk não tornou a dissolução inevitável: depois dele, o regime evitou aumentos abertos de preços de alimentos, subsidiou o consumo e trocou mobilização por estabilidade, a fórmula que sustentaria as décadas de Brejnev. Mas o preço dessa fórmula foi o adiamento permanente de ajustes, a dependência crescente de receitas de energia e o aprofundamento da distância entre discurso oficial e experiência cotidiana — exatamente o terreno que Yegor Gaidar descreve como vulnerabilidade financeira e que Chris Miller mostra Gorbachev tentando, tarde demais, reformar (GAIDAR, 2007; MILLER, 2016). Quando Chernobyl, em 1986, expôs a cultura do segredo diante de uma catástrofe impossível de esconder, o padrão de Novocherkassk — decidir sem ouvir, reprimir ou silenciar, e só reconhecer décadas depois — já não funcionava numa sociedade com informação circulando e repúblicas disputando soberania (PLOKHY, 2018; KRAMER, 2022). A trajetória longa, portanto, não é uma linha reta de 1962 ao colapso: é a história de um regime que aprendeu a evitar o confronto aberto ao custo de perder a capacidade de se corrigir.
+
+
 ---
 
 ## CONCLUSÃO
@@ -513,6 +532,8 @@ A dissolução da URSS encerrou uma das experiências políticas mais importante
 5. WORLD HEALTH ORGANIZATION. *Health Effects of the Chernobyl Accident and Special Health Care Programmes*. Geneva: WHO, 2006.
 6. NATIONAL SECURITY ARCHIVE. *Top Secret Chernobyl: The Nuclear Disaster through the Eyes of the Soviet Politburo, KGB, and U.S. Intelligence*. Washington, DC: George Washington University, 2019.
 7. NOTA METODOLÓGICA: Este capítulo distingue a crise e transformação do regime comunista da desintegração territorial do Estado soviético. A análise investiga os protocolos operacionais desclassificados do Politburo, dados epidemiológicos da OMS, o Memorando de Budapeste de 1994 e as teses historiográficas de Gaidar, Kramer, Miller e Plokhy.
+BARON, Samuel H. *Bloody Saturday in the Soviet Union: Novocherkassk, 1962*. Stanford: Stanford University Press, 2001.
+
 `;
 
 export const CHAPTER_07: AcademicChapter = {
@@ -530,7 +551,9 @@ Nesse processo, o acidente nuclear de Chernobyl, ocorrido em abril de 1986, adqu
 
 A crise econômica, os conflitos entre dirigentes, a mobilização nacional nas repúblicas, a perda do monopólio político do Partido Comunista e o fracasso da tentativa de golpe de agosto de 1991 foram igualmente importantes. A desintegração soviética resultou da interação entre essas transformações, e não de um acontecimento isolado.
 
-O capítulo examina esse processo entre 1985 e 1991, distinguindo a transformação do regime político da desintegração territorial do Estado. Também analisa a crise econômica, as reformas de Gorbachev, Chernobyl, os movimentos nacionais, a ascensão de Boris Yeltsin, o golpe de agosto, os acordos de Belavezha e os debates historiográficos sobre as causas do fim da União Soviética.`,
+O capítulo examina esse processo entre 1985 e 1991, distinguindo a transformação do regime político da desintegração territorial do Estado. Também analisa a crise econômica, as reformas de Gorbachev, Chernobyl, os movimentos nacionais, a ascensão de Boris Yeltsin, o golpe de agosto, os acordos de Belavezha e os debates historiográficos sobre as causas do fim da União Soviética.
+
+**Tese examinada neste capítulo.** O mito a examinar é o de que a União Soviética teria desmoronado por uma causa única — Chernobyl, a queda do petróleo, a pressão ocidental ou uma decisão pessoal de Mikhail Gorbachev —, como se um Estado daquela dimensão pudesse ser derrubado por um só golpe. A tese sustentada pela historiografia é a de um esgotamento de longa duração que as reformas dos anos 1980 tornaram politicamente irreversível: a economia planejada já não entregava crescimento nem legitimidade, o Partido perdeu o monopólio da informação e da iniciativa, e as repúblicas passaram a disputar soberania com o centro. Yegor Gaidar enfatiza a vulnerabilidade financeira e energética do modelo (GAIDAR, 2007); Chris Miller reconstrói a tentativa de salvar a economia soviética e seus limites (MILLER, 2016); Serhii Plokhy mostra como Chernobyl corroeu a confiança na competência do regime (PLOKHY, 2018); e Mark Kramer interpreta a dissolução como mudança descontínua, na qual escolhas políticas de 1990–1991 foram decisivas (KRAMER, 2022). O episódio de Novocherkassk, em 1962, examinado em seção própria deste capítulo, pertence a essa trajetória longa: já ali, o regime respondeu a uma greve operária com tiros e silêncio oficial, revelando o custo de governar sem canais legítimos de contestação.`,
   sections: [
     {
       number: '1',
@@ -1026,6 +1049,28 @@ O enfraquecimento das instituições federais e a competição entre os centros 
 Essa perspectiva permite compreender que o colapso não foi apenas o desaparecimento de um modelo econômico ou ideológico. Foi também a desintegração de uma estrutura estatal multinacional cuja coordenação dependia de instituições que perderam progressivamente sua autoridade (KRAMER, 2022).`
         }
       ]
+    },
+    {
+          "number": "12",
+          "title": "NOVOCHERKASSK, 1962, E A TRAJETÓRIA LONGA DO ESGOTAMENTO",
+          "content": "A caixa de abertura deste capítulo começa a trajetória do esgotamento soviético em Novocherkassk, em 1962, quase um quarto de século antes da perestroika. Esta seção cumpre essa promessa e explica por que um episódio da era Khrushchev pertence a um capítulo sobre 1985–1991: não como causa direta da dissolução, mas como revelação precoce de um problema que o regime nunca resolveu — a ausência de canais legítimos para contestar decisões econômicas sem que a contestação fosse tratada como ameaça à ordem. A reconstrução de referência continua sendo a de Samuel Baron, baseada em testemunhos, imprensa local e documentos liberados após 1991 (BARON, 2001).",
+          "subsections": [
+                {
+                      "number": "12.1",
+                      "title": "Preços, salários e a greve da NEVZ",
+                      "content": "Em 31 de maio de 1962, o governo de Nikita Khrushchev anunciou aumentos nacionais de preços de carne e manteiga, justificados pela necessidade de estimular a produção agropecuária. Na fábrica de locomotivas elétricas de Novocherkassk (NEVZ), no sul da Rússia, o anúncio coincidiu com cortes de remuneração por peça que reduziam os salários de parte dos operários. Em 1º de junho, trabalhadores da fundição pararam, a greve se espalhou pela planta e as reivindicações — inicialmente econômicas, contra preços e cortes — passaram a incluir críticas à direção da fábrica e às autoridades locais. A resposta inicial combinou negociação confusa, presença de dirigentes vindos de Moscou e prisões de ativistas, sem que se abrisse um canal reconhecido de representação dos grevistas (BARON, 2001). O episódio expôs uma contradição estrutural: um Estado que se legitimava como Estado dos trabalhadores não possuía sindicatos independentes nem imprensa livre capazes de processar um conflito trabalhista como conflito, e não como sedição."
+                },
+                {
+                      "number": "12.2",
+                      "title": "2 de junho de 1962: tiros, mortos e silêncio oficial",
+                      "content": "Na manhã de 2 de junho, milhares de operários e moradores marcharam em direção ao centro da cidade, ocuparam a praça diante da sede do Partido e exigiram a libertação dos presos. Tropas do Exército e do Ministério do Interior, com apoio de unidades do KGB, cercaram a multidão e abriram fogo. Os números permanecem objeto de cautela metodológica: registros oficiais posteriores confirmam entre 23 e 24 mortos, outras contagens baseadas em documentos do KGB chegam a 26 mortos e 87 feridos graves, e dezenas de pessoas sofreram ferimentos menores (BARON, 2001). Mais de cem participantes foram condenados em processos por desordens de massa, e sete foram sentenciados à morte e executados. Os corpos foram enterrados secretamente, fora da cidade e sem identificação pública, testemunhas assinaram compromissos de silêncio e a imprensa soviética nada publicou: oficialmente, Novocherkassk não aconteceu. A primeira reportagem soviética sobre o caso só apareceu em junho de 1988, já sob a glasnost, e as reabilitações dos condenados ocorreram nos anos 1990."
+                },
+                {
+                      "number": "12.3",
+                      "title": "Da repressão pontual ao esgotamento sistêmico",
+                      "content": "Ligar 1962 a 1991 exige evitar tanto o determinismo quanto o esquecimento. Novocherkassk não tornou a dissolução inevitável: depois dele, o regime evitou aumentos abertos de preços de alimentos, subsidiou o consumo e trocou mobilização por estabilidade, a fórmula que sustentaria as décadas de Brejnev. Mas o preço dessa fórmula foi o adiamento permanente de ajustes, a dependência crescente de receitas de energia e o aprofundamento da distância entre discurso oficial e experiência cotidiana — exatamente o terreno que Yegor Gaidar descreve como vulnerabilidade financeira e que Chris Miller mostra Gorbachev tentando, tarde demais, reformar (GAIDAR, 2007; MILLER, 2016). Quando Chernobyl, em 1986, expôs a cultura do segredo diante de uma catástrofe impossível de esconder, o padrão de Novocherkassk — decidir sem ouvir, reprimir ou silenciar, e só reconhecer décadas depois — já não funcionava numa sociedade com informação circulando e repúblicas disputando soberania (PLOKHY, 2018; KRAMER, 2022). A trajetória longa, portanto, não é uma linha reta de 1962 ao colapso: é a história de um regime que aprendeu a evitar o confronto aberto ao custo de perder a capacidade de se corrigir."
+                }
+          ]
     }
   ],
   conclusion: `A dissolução da União Soviética, em dezembro de 1991, foi resultado de uma crise sistêmica que envolveu fatores econômicos, políticos, institucionais, nacionais e internacionais.
@@ -1052,6 +1097,7 @@ A dissolução da URSS encerrou uma das experiências políticas mais importante
     'PLOKHY, Serhii. Chernobyl: History of a Tragedy. London: Allen Lane, 2018.',
     'WORLD HEALTH ORGANIZATION. Health Effects of the Chernobyl Accident and Special Health Care Programmes. Geneva: WHO, 2006.',
     'NATIONAL SECURITY ARCHIVE. Top Secret Chernobyl: The Nuclear Disaster through the Eyes of the Soviet Politburo, KGB, and U.S. Intelligence. Washington, DC: George Washington University, 2019.',
-    'NOTA METODOLÓGICA: Este capítulo distingue a crise e transformação do regime comunista da desintegração territorial do Estado soviético. A análise investiga os protocolos operacionais desclassificados do Politburo, dados epidemiológicos da OMS, o Memorando de Budapeste de 1994 e as teses historiográficas de Gaidar, Kramer, Miller e Plokhy.'
+    'NOTA METODOLÓGICA: Este capítulo distingue a crise e transformação do regime comunista da desintegração territorial do Estado soviético. A análise investiga os protocolos operacionais desclassificados do Politburo, dados epidemiológicos da OMS, o Memorando de Budapeste de 1994 e as teses historiográficas de Gaidar, Kramer, Miller e Plokhy.',
+    "BARON, Samuel H. *Bloody Saturday in the Soviet Union: Novocherkassk, 1962*. Stanford: Stanford University Press, 2001."
   ]
 };
