@@ -3691,9 +3691,355 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
       'Amartya Sen',
       'Samuel Fleischacker',
       'Istvan Hont',
-      'Donald Winch'
+      'Donald Winch',
+      'Nicholas Phillipson',
+      'Charles Griswold',
+      'Knud Haakonssen',
+      'Jennifer Pitts',
+      'Nancy Folbre'
     ],
-    primarySources: [],
+    primarySources: [
+          {
+                "title": "Documento 1: The Theory of Moral Sentiments, primeira edição (1759)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "A primeira edição, publicada em Londres por Andrew Millar, apresenta o sistema da simpatia e do espectador imparcial antes das revisões que Smith faria ao longo de trinta anos (SMITH, 1759). Seu valor documental está em mostrar o ponto de partida: uma teoria do juízo moral formada em sala de aula em Glasgow, em diálogo com Hutcheson e Hume, e não um tratado de benevolência ingênua (RAPHAEL, 2007). Comparar 1759 com as edições seguintes permite ver Smith respondendo a críticos, ajustando a relação entre utilidade, costume e aprovação, e preparando o terreno para a jurisprudência e a economia política (RAPHAEL; MACFIE, 1976). É também o texto que Wollstonecraft leria e corrigiria em 1792, o que faz dele documento de recepção feminista, e não apenas de origem (WOLLSTONECRAFT, 1792).",
+                "abntCitation": "The Theory of Moral Sentiments, primeira edição (1759). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "The Theory of Moral Sentiments, primeira edição (1759).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 2: The Theory of Moral Sentiments, sexta edição (1790)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "A sexta edição, publicada no ano da morte de Smith, é a última autorizada e incorpora acréscimos substanciais, sobretudo sobre o caráter do homem virtuoso, prudência, benevolência e autodomínio (SMITH, 1790). Editores modernos a tomam como texto-base, registrando variantes anteriores, porque ela representa a vontade final do autor sem apagar a história das revisões (RAPHAEL; MACFIE, 1976). Para o capítulo, ela importa porque desmente a ideia de um Smith que teria abandonado a moral pela economia: aos 67 anos, ele ainda revisava a obra moral (HANLEY, 2009). A advertência da edição, em que Smith reconhece ter cumprido só parte do plano anunciado de tratar de direito e governo, é documento primário do sistema incompleto (SMITH, 1790; FLEISCHACKER, 2025).",
+                "abntCitation": "The Theory of Moral Sentiments, sexta edição (1790). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "The Theory of Moral Sentiments, sexta edição (1790).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 3: An Inquiry into the Nature and Causes of the Wealth of Nations, primeira edição (1776)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "A primeira edição, em dois volumes, contém a arquitetura completa dos cinco livros e o ataque ao sistema mercantil, às companhias privilegiadas e às restrições coloniais (SMITH, 1776). Como documento, deve ser lida com atenção ao vocabulário: Smith fala de sociedade comercial, liberdade natural e economia política, não de capitalismo, termo posterior (WEINSTEIN, [s.d.]). Os exemplos — alfinetes, preços de grãos, salários de mineiros, rendas — têm estatuto misto de observação, relato e ilustração, e a edição de Cannan ajuda a rastrear fontes e limites (CANNAN, 1904). A data de 9 de março de 1776, ano também da independência americana, é coincidência cronológica útil para ensino, mas não prova de influência direta em nenhum dos dois sentidos (NORMAN, 2018).",
+                "abntCitation": "An Inquiry into the Nature and Causes of the Wealth of Nations, primeira edição (1776). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "An Inquiry into the Nature and Causes of the Wealth of Nations, primeira edição (1776).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 4: Edições de A riqueza das nações em vida (1778-1789)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Smith publicou cinco edições em vida, com correções, acréscimos e, na terceira, de 1784, adições relevantes, incluindo novo capítulo de conclusão do sistema mercantil e apêndice (CANNAN, 1904; SMITH, 1976). O estudo das variantes mostra um autor que respondia a acontecimentos — guerra americana, finanças públicas, debates comerciais — e a críticas, sem reescrever a estrutura da obra (ROSS, 1995). Para fins de citação, a Glasgow Edition e a edição Cannan permitem indicar livro, capítulo e parágrafo, evitando depender da paginação de uma edição comercial qualquer (SMITH, 1976). Traduções portuguesas integrais ou selecionadas devem ser conferidas contra esse texto-base, pois seleções antigas omitem digressões históricas e tabelas que fazem parte do argumento (CANNAN, 1904).",
+                "abntCitation": "Edições de A riqueza das nações em vida (1778-1789). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Edições de A riqueza das nações em vida (1778-1789).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 5: Lectures on Rhetoric and Belles Lettres, notas de alunos (1762-1763)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "As notas de aulas de retórica, descobertas em 1958 e editadas por J. C. Bryce, registram trinta lições sobre estilo, narrativa, descrição e persuasão, a partir de apontamentos de estudantes em Glasgow (SMITH, 1983). Não são texto autorizado por Smith, e toda citação deve declarar essa mediação: ouvimos o professor através da mão do aluno (BRYCE, 1983). Seu interesse é ligar linguagem e moral: propriedade de expressão, clareza e adequação ao caráter do orador espelham, no discurso, a propriedade de sentimento da Teoria (GRISWOLD, 1999). Incluem ainda a dissertação sobre a origem das línguas, publicada em vida como apêndice da Teoria, ponte entre retórica, história e filosofia da linguagem (SMITH, 1983).",
+                "abntCitation": "Lectures on Rhetoric and Belles Lettres, notas de alunos (1762-1763). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Lectures on Rhetoric and Belles Lettres, notas de alunos (1762-1763).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 6: Lectures on Jurisprudence, relatórios de 1762-1763 e 1766",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Os relatórios de aulas de jurisprudência, editados por Meek, Raphael e Stein, conservam o curso em que Smith tratava de justiça, polícia, receita e armas, além de um esboço inicial de A riqueza das nações (MEEK; RAPHAEL; STEIN, 1978). São a melhor aproximação do tratado de direito e governo que Smith anunciou e não publicou, e por isso exigem cautela redobrada: são notas, com lacunas, repetições e possível interferência do copista (FLEISCHACKER, 2025). Neles aparece a teoria dos estágios — caça, pastoreio, agricultura e comércio — como esquema histórico de formas de propriedade e governo, a ser lido como modelo conjectural, não como lei empírica universal (STEWART, 1795; PHILLIPSON, 2010). A edição Cannan de 1896, a partir de outro manuscrito, foi o primeiro acesso moderno a esse material (CANNAN, 1896).",
+                "abntCitation": "Lectures on Jurisprudence, relatórios de 1762-1763 e 1766. Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Lectures on Jurisprudence, relatórios de 1762-1763 e 1766.",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 7: History of Astronomy e Essays on Philosophical Subjects (1795)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Publicados postumamente em 1795, os ensaios filosóficos reúnem textos antigos sobre astronomia, lógica antiga, física antiga, sentidos externos e artes imitativas, precedidos pelo relato de Stewart (SMITH, 1980; STEWART, 1795). A História da astronomia, escrita provavelmente nas décadas de 1740-1750, apresenta a filosofia como construção de sistemas que conectam fenômenos e dissipam surpresa e admiração, com Newton como exemplo maior (SMITH, 1980). Fleischacker e outros leem esse ensaio como chave metodológica: Smith desconfia de sistemas que substituem o juízo comum, mas reconhece a necessidade humana de ordem explicativa (FLEISCHACKER, 2025). Como documento, exige datação cuidadosa, pois publicar em 1795 não significa pensar em 1795 (ROSS, 1995).",
+                "abntCitation": "History of Astronomy e Essays on Philosophical Subjects (1795). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "History of Astronomy e Essays on Philosophical Subjects (1795).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 8: Correspondência com David Hume",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "As cartas trocadas com Hume, reunidas na Glasgow Edition, documentam amizade, leitura mútua, notícias de publicação e divergências sobre religião, história e economia (MOSSNER; ROSS, 1977). Hume atuou como leitor, promotor e crítico de Smith em Londres e Paris, e Smith, por sua vez, foi executor literário encarregado de providências sobre os Diálogos de Hume, tarefa que cumpriu com cautela diante do escândalo religioso esperado (ROSS, 1995). A correspondência corrige a imagem de dois sistemas isolados: houve conversa contínua, empréstimos de argumentos e ajustes recíprocos (PHILLIPSON, 2010). Como toda correspondência preservada seletivamente, ela mostra o que sobreviveu a destruições e escolhas familiares, não o total do que foi escrito (MOSSNER; ROSS, 1977).",
+                "abntCitation": "Correspondência com David Hume. Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Correspondência com David Hume.",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 9: Carta a William Strahan sobre a morte de Hume (1776)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "A carta de Smith a Strahan, editor comum, narrando os últimos dias de Hume e seu bom humor diante da morte, foi publicada como apêndice à autobiografia póstuma de Hume e provocou escândalo entre leitores religiosos (MOSSNER; ROSS, 1977; RAE, 1895). Nela, Smith apresenta Hume como modelo de sabedoria e virtude sem fé cristã declarada, gesto de lealdade que lhe custou críticas e que ele próprio reconheceu como arriscado para sua reputação (PHILLIPSON, 2010). O documento é primário para a história da tolerância e da amizade intelectual, e também para entender por que Smith tratava religião pública com prudência estratégica (FLEISCHACKER, 2025). Deve ser lido como relato de amigo e executor, não como ata médica ou teológica neutra (ROSS, 1995).",
+                "abntCitation": "Carta a William Strahan sobre a morte de Hume (1776). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Carta a William Strahan sobre a morte de Hume (1776).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 10: Carta sobre a nomeação para a alfândega (1777-1778)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Cartas de dezembro de 1777 e fevereiro de 1778 registram a espera pela comissão de comissário da alfândega, a publicação na Gazette e o agradecimento pela nomeação, permitindo datar com precisão a passagem do autor ao funcionário do Estado fiscal (MOSSNER; ROSS, 1977; ROSS, 1995). O tom é prático — prazos, taxas, intermediários — e contrasta com a solenidade das obras, lembrando que clássicos também pagavam emolumentos (RAE, 1895). Para o capítulo, o documento sustenta a crônica de 1778 sem depender só de biografias posteriores (PHILLIPSON, 2010). Arquivos britânicos conservam descrições catalográficas de cartas desse período, úteis para localizar originais, embora nem todo item esteja digitalizado em acesso aberto.",
+                "abntCitation": "Carta sobre a nomeação para a alfândega (1777-1778). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Carta sobre a nomeação para a alfândega (1777-1778).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 11: Revisões e edições preparadas em Panmure House (1778-1790)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Em Panmure House, Smith preparou novas edições de suas obras, incluindo a terceira e a quinta de A riqueza das nações e a sexta da Teoria, com ajuda de copistas, editores e da sociabilidade doméstica mantida por Margaret e Janet Douglas (ROSS, 1995; PHILLIPSON, 2010). Variantes e acréscimos desse período mostram um autor idoso ainda corrigindo dados, respondendo a debates fiscais e refinando a moral das virtudes (SMITH, 1790; CANNAN, 1904). A casa, restaurada e reaberta em 2018, é hoje documento material dessa fase, mas sua interpretação museológica deve ser distinguida das fontes do século XVIII (NORMAN, 2018). O trabalho invisível de mulheres e servidores na manutenção da casa faz parte das condições de produção dessas revisões (WOLLSTONECRAFT, 1792).",
+                "abntCitation": "Revisões e edições preparadas em Panmure House (1778-1790). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Revisões e edições preparadas em Panmure House (1778-1790).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 12: Dugald Stewart, Account of the Life and Writings of Adam Smith (1795)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "O relato de Stewart é a primeira biografia intelectual autorizada e, ao mesmo tempo, documento de recepção: seleciona, ordena e defende Smith no clima pós-revolucionário (STEWART, 1795). Dele vêm informações sobre o plano sistemático, o método de história conjectural e episódios da vida que fontes posteriores repetem, às vezes sem conferir (PHILLIPSON, 2010). Usá-lo exige dupla leitura: fonte primária sobre como Edimburgo quis lembrar Smith e fonte secundária, mediada, sobre o próprio Smith (ROSS, 1995). A edição moderna nos Ensaios permite cotejar Stewart com a correspondência e com as notas de aulas (SMITH, 1980).",
+                "abntCitation": "Dugald Stewart, Account of the Life and Writings of Adam Smith (1795). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Dugald Stewart, Account of the Life and Writings of Adam Smith (1795).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 13: Biblioteca pessoal e marginalia de Smith",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Os livros que pertenceram a Smith, catalogados por Bonar em 1894 e por Mizuta em 2000, e hoje reconstruídos digitalmente pela Universidade de Glasgow, formam documento primário de leitura: edições possuídas, ex-libris, assinaturas e anotações marginais atribuíveis com graus variados de certeza (BONAR, 1894; MIZUTA, 2000; UNIVERSITY OF GLASGOW, 2025). Cerca de metade da biblioteca original, em ordem de grandeza de 850 obras em 1.600 volumes segundo a Universidade de Edimburgo, está nessa instituição, enquanto outros conjuntos estão em Glasgow, Tóquio, Kirkcaldy e demais repositórios, totalizando dezenas de coleções em vários países (UNIVERSITY OF EDINBURGH, 2024; UNIVERSITY OF GLASGOW, 2025). Marginalia exigem método paleográfico: nem toda marca é de Smith, e o projeto de Glasgow explicita critérios de autenticação comparando letras de cartas autógrafas (UNIVERSITY OF GLASGOW, 2025). O exemplar anotado dos Dois tratados de Locke, exibido em Kirkcaldy, ilustra como uma margem pode documentar formação intelectual (UNIVERSITY OF GLASGOW, 2024).",
+                "abntCitation": "Biblioteca pessoal e marginalia de Smith. Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Biblioteca pessoal e marginalia de Smith.",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 14: Manuscritos destruídos e inventário da ausência",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "A queima de manuscritos por instrução de Smith, relatada por executores e biógrafos, é documento negativo: sabemos que houve perda ampla, mas não dispomos de inventário confiável do conteúdo (RAE, 1895; WEINSTEIN, [s.d.]). Estimativas em volumes variam conforme a tradição, e o número de dezesseis deve ser citado como relato transmitido, não como contagem arquivística (ROSS, 1995). Essa ausência explica por que notas de alunos e ensaios póstumos têm peso desproporcional na reconstrução do sistema (MEEK; RAPHAEL; STEIN, 1978). Para o ensino, vale explicitar o método: onde o texto autorizado falta, a hipótese deve ser marcada como hipótese (FLEISCHACKER, 2025).",
+                "abntCitation": "Manuscritos destruídos e inventário da ausência. Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Manuscritos destruídos e inventário da ausência.",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 15: Resenhas e recepção contemporânea (1759-1790)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Resenhas em periódicos como Monthly Review e Critical Review, cartas de leitores e registros de vendas e reedições compõem o dossiê da recepção em vida (ROSS, 1995; NORMAN, 2018). A Teoria foi lida como filosofia moral; A riqueza das nações, como sistema de economia política útil a legisladores, embora sua influência prática imediata sobre tarifas e colônias tenha sido lenta e mediada (ROTHSCHILD, 2001). Números de tiragem e velocidade de esgotamento, quando citados por museus e biografias, devem ser tratados como ordens de grandeza de história do livro, pois registros editoriais completos nem sempre sobrevivem. A recepção feminina contemporânea, de leitoras e tradutoras a Wollstonecraft, faz parte desse dossiê e corrige a ideia de público exclusivamente masculino (WOLLSTONECRAFT, 1792).",
+                "abntCitation": "Resenhas e recepção contemporânea (1759-1790). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Resenhas e recepção contemporânea (1759-1790).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 16: Traduções europeias e circulação atlântica",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Traduções francesas, alemãs, espanholas e italianas de Smith, ainda no século XVIII e início do XIX, mostram como conceitos como simpatia, divisão do trabalho e liberdade natural mudavam ao passar de língua e de regime político (ROTHSCHILD, 2001). Sophie de Grouchy, na França revolucionária, e tradutores em contextos absolutistas ou coloniais, adaptavam prefácios e notas ao público local. No mundo atlântico, Smith foi lido por comerciantes, funcionários coloniais e críticos da escravidão, usos contraditórios que impedem uma linha única de influência (SMITH, 1776; NORMAN, 2018). Estudar tradução é estudar interpretação: cada versão é documento primário de recepção, não cópia transparente (PHILLIPSON, 2010).",
+                "abntCitation": "Traduções europeias e circulação atlântica. Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Traduções europeias e circulação atlântica.",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 17: Edição Cannan de A riqueza das nações (1904)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "A edição de Edwin Cannan colacionou a quinta edição com as anteriores, registrou variantes, identificou fontes e anotou referências, tornando-se instrumento de trabalho por um século (CANNAN, 1904). Sua introdução e notas são fonte secundária de alto valor, mas datadas: refletem a economia e a historiografia de 1904, incluindo juízos que hoje seriam reformulados. A versão eletrônica do EconLib reproduz texto e notas de Cannan em domínio público, com referências por livro, capítulo e parágrafo, útil para citação verificável (CANNAN, 1904). Para variantes finas, a Glasgow Edition supersede Cannan, sem apagar seu papel histórico (SMITH, 1976).",
+                "abntCitation": "Edição Cannan de A riqueza das nações (1904). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Edição Cannan de A riqueza das nações (1904).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 18: Glasgow Edition of the Works and Correspondence (1976-1983)",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "A Glasgow Edition reuniu, com aparato crítico, Teoria, Riqueza, ensaios, aulas de retórica, aulas de jurisprudência e correspondência, sob editores como Raphael, Macfie, Campbell, Skinner, Bryce, Meek, Stein, Mossner e Ross (SMITH, 1976; SMITH, 1978; SMITH, 1983; MOSSNER; ROSS, 1977). É a referência padrão para citação acadêmica, por indicar texto-base, variantes e contexto de cada peça (RAPHAEL; MACFIE, 1976). Reimpressões em brochura e disponibilização eletrônica parcial ampliaram o acesso, mas nem todo volume está em acesso aberto integral, limitação que deve ser declarada ao indicar links. O índice da obra completa, publicado posteriormente, ajuda a rastrear temas entre moral, direito e economia (HAKONSSEN; SKINNER, 2001).",
+                "abntCitation": "Glasgow Edition of the Works and Correspondence (1976-1983). Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Glasgow Edition of the Works and Correspondence (1976-1983).",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 19: Objetos de Kirkcaldy: primeira edição, tinteiro e caixa de rapé",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "Kirkcaldy Galleries conserva e exibe primeira edição de A riqueza das nações, livros da biblioteca de Smith, caixa de rapé, tinteiro e retrato de Margaret Douglas, objetos que materializam a ligação entre cidade natal, mãe e obra (ONFIFE, 2024). Como documentos, valem pela proveniência museológica e devem ser citados com a cautela própria de atribuições tradicionais, sobretudo em itens de uso pessoal. O museu informa preço e esgotamento da primeira edição em termos que devem ser lidos como síntese expositiva, não como contabilidade editorial completa (ONFIFE, 2024). A presença do retrato materno no conjunto corrige, visualmente, a biografia só de homens e livros.",
+                "abntCitation": "Objetos de Kirkcaldy: primeira edição, tinteiro e caixa de rapé. Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Objetos de Kirkcaldy: primeira edição, tinteiro e caixa de rapé.",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          },
+          {
+                "title": "Documento 20: Nota de 20 libras e estátua da Royal Mile como documentos de memória",
+                "institution": "Acervo/edição indicada no comentário e nos links verificados do tópico 113",
+                "documentType": "Fonte primária comentada — síntese atribuída",
+                "year": "",
+                "archiveReference": "Ver Citações e Documentos (tópico 113) e links verificados",
+                "transcriptionPt": "A cédula de 20 libras com Smith e a fábrica de alfinetes, emitida pelo Banco da Inglaterra em 2007 e retirada de curso legal em 2022, é documento primário da memória pública britânica, não do pensamento de Smith (BANK OF ENGLAND, 2007). A estátua inaugurada em 2008 na Royal Mile, com arado, colmeia e globo sob a mão coberta pela beca, condensa em bronze uma interpretação liberal e agrário-industrial de Smith, financiada por subscrição privada (ADAM SMITH INSTITUTE, 2008). Ambos mostram como Estados e institutos selecionam um Smith utilizável — divisão do trabalho, indústria, comércio — e deixam em segundo plano espectador imparcial, crítica a monopólios e deveres públicos (ROTHSCHILD, 2001; NORMAN, 2018). Para o capítulo, servem como fecho sobre legado, desde que distinguidos das obras (UNIVERSITY OF GLASGOW, 2023).",
+                "abntCitation": "Nota de 20 libras e estátua da Royal Mile como documentos de memória. Referência completa em Citações e Documentos (tópico 113).",
+                "chicagoCitation": "Nota de 20 libras e estátua da Royal Mile como documentos de memória.",
+                "relatedHistorians": [
+                      "Emma Rothschild",
+                      "Donald Winch",
+                      "Samuel Fleischacker",
+                      "Istvan Hont",
+                      "Amartya Sen"
+                ]
+          }
+    ],
     historicalImpact: 'Fundou a economia política clássica e permanece marco central nos debates teóricos sobre mercado, divisão do trabalho, papel do Estado e crítica marxista ao capitalismo.'
   },
   // =========================================================================
