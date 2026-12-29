@@ -174,7 +174,7 @@ export interface HistoricalCuriosity {
   id: number;
   shortLabel: string; // Rótulo compacto para o setor da roleta
   title: string;
-  category: 'Cotidiano Bizarro' | 'Diplomacia Secreta' | 'Repressão & KGB' | 'Propaganda & Culto' | 'Ciência & Espionagem' | 'Guerra & Fomes';
+  category: 'Cotidiano Bizarro' | 'Diplomacia Secreta' | 'Repressão & KGB' | 'Propaganda & Culto' | 'Ciência & Espionagem' | 'Guerra & Fomes' | 'Ideologias & Pensamento' | 'Guerras Mundiais';
   periodLabel: string;
   year: string;
   teaser: string;

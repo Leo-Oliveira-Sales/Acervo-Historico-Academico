@@ -32,7 +32,9 @@ const IDEOLOGIAS_TIMELINE_ERAS: TimelineEra[] = [
       '1748: Montesquieu formula a separação e contenção tripartite dos poderes em O Espírito das Leis',
       '1762: Jean-Jacques Rousseau formula a Vontade Geral e a soberania popular em Do Contrato Social',
       '1776: Adam Smith publica A Riqueza das Nações e funda a economia política clássica',
-      '1784: Immanuel Kant publica Resposta à Pergunta: O que é o Iluminismo? (Sapere aude!)'
+      '1784: Immanuel Kant publica Resposta à Pergunta: O que é o Iluminismo? (Sapere aude!)',
+      '1791: Olympe de Gouges publica a Declaração dos Direitos da Mulher e da Cidadã',
+      '1791–1804: Revolução Haitiana leva os direitos proclamados em 1789 à abolição da escravidão e à independência do Haiti'
     ],
     quote: {
       text: 'Ouse saber! Tenha a coragem de fazer uso do seu próprio entendimento.',
@@ -50,7 +52,9 @@ const IDEOLOGIAS_TIMELINE_ERAS: TimelineEra[] = [
       '1793-1794: O Terror jacobino liderado por Robespierre sob o Comitê de Salvação Pública',
       '1819: Benjamin Constant pronuncia o discurso sobre a Liberdade dos Antigos e dos Modernos',
       '1832: Relatório Sadler denuncia no Parlamento britânico a barbárie do trabalho fabril infantil',
-      '1840: Pierre-Joseph Proudhon publica O que é a Propriedade? e funda o mutualismo libertário'
+      '1840: Pierre-Joseph Proudhon publica O que é a Propriedade? e funda o mutualismo libertário',
+      '1832–1847: Factory Acts britânicos limitam jornada e trabalho de crianças e mulheres nas fábricas',
+      '1848: Primavera dos Povos e Manifesto Comunista de Marx e Engels'
     ],
     quote: {
       text: 'A liberdade dos modernos é o direito de não estar submetido senão às leis e usufruir da independência privada.',
@@ -68,7 +72,9 @@ const IDEOLOGIAS_TIMELINE_ERAS: TimelineEra[] = [
       '1864: Fundação da Associação Internacional dos Trabalhadores (AIT / Primeira Internacional)',
       '1867: Publicação do Livro I d’O Capital por Karl Marx em Hamburgo',
       '1871: Insurreição da Comuna de Paris e a primeira experiência de governo operário de massas',
-      '1889-1899: Fundação da Segunda Internacional e o debate revisionista liderado por Eduard Bernstein'
+      '1889-1899: Fundação da Segunda Internacional e o debate revisionista liderado por Eduard Bernstein',
+      '1883: Bismarck cria o seguro-doença obrigatório, início do seguro social moderno de Estado',
+      '1905–1911: Reformas liberais britânicas e National Insurance Act de 1911'
     ],
     quote: {
       text: 'Os proletários nada têm a perder além de seus grilhões. Têm um mundo a ganhar.',
@@ -86,7 +92,9 @@ const IDEOLOGIAS_TIMELINE_ERAS: TimelineEra[] = [
       'Out/1922: Benito Mussolini comanda a Marcha sobre Roma dos camisas-negras e assume o poder',
       'Abr/1927: Promulgação da Carta del Lavoro e fechamento dos sindicatos pelo Estado Corporativo',
       'Jan/1933: Adolf Hitler é nomeado chanceler e decreta o estado policial do Terceiro Reich',
-      'Jan/1942: Conferência de Wannsee coordena a execução industrial da Solução Final (Shoah)'
+      'Jan/1942: Conferência de Wannsee coordena a execução industrial da Solução Final (Shoah)',
+      '1932–1933: Fomes soviéticas matam entre 5 e 7 milhões, incluídos 3,3 a 3,9 milhões na Ucrânia, segundo estimativas demográficas em debate',
+      '1936–1939: Guerra Civil Espanhola e experiência anarquista na Catalunha e em Aragão'
     ],
     quote: {
       text: 'Tudo no Estado, nada contra o Estado, nada fora do Estado.',
@@ -104,11 +112,34 @@ const IDEOLOGIAS_TIMELINE_ERAS: TimelineEra[] = [
       'Dez/1948: Assembleia Geral da ONU aprova a Declaração Universal dos Direitos Humanos em Paris',
       'Nov/1959: Congresso de Bad Godesberg: o SPD alemão abandona formalmente o marxismo revolucionário',
       '1971: John Rawls publica Uma Teoria da Justiça e reabilita o contratualismo com justiça social',
-      '1989-1991: Queda do Muro de Berlim, dissolução da URSS e os desafios contemporâneos do pluralismo'
+      '1989-1991: Queda do Muro de Berlim, dissolução da URSS e os desafios contemporâneos do pluralismo',
+      '1988: Constituição brasileira institui a seguridade social universal',
+      '2003–2004: Unificação e expansão do Bolsa Família no Brasil, com base legal própria'
     ],
     quote: {
       text: 'O pluralismo político é o reconhecimento inegociável de que os valores humanos são múltiplos e conflitantes.',
       author: 'Isaiah Berlin (1958)'
+    }
+  },
+  {
+    periodKey: '1883-atual',
+    topicIds: [114, 109],
+    title: 'História do Assistencialismo: Caridade, Seguro Social e Estado de Bem-Estar',
+    dateRange: 'Antiguidade – Atual',
+    summary: 'Da caridade antiga e medieval ao seguro social de Bismarck, ao Estado de bem-estar do pós-guerra e às transferências de renda contemporâneas: a proteção social não nasceu com uma só ideologia, foi construída por conservadores, liberais e social-democratas, expandida e também mal utilizada em diferentes contextos, como mostram os casos de Argentina e Grécia examinados no capítulo.',
+    milestones: [
+      '1601: Leis dos Pobres inglesas organizam a assistência paroquial obrigatória',
+      '1883–1889: Bismarck institui seguros de doença, acidente e velhice na Alemanha conservadora',
+      '1911: National Insurance Act britânico, de governo liberal, cria seguro de saúde e desemprego',
+      '1932: Per Albin Hansson formula o Folkhemmet, a casa do povo sueca',
+      '1942–1948: Relatório Beveridge e NHS britânico universalizam a proteção',
+      '1988: Constituição brasileira institui a seguridade social; LOAS regulamenta o BPC em 1993',
+      '2003–2004: Bolsa Família unifica e expande programas federais anteriores no Brasil',
+      '2020: Auxílio Emergencial brasileiro alcança dezenas de milhões na pandemia, com debate sobre focalização e custo fiscal'
+    ],
+    quote: {
+      text: 'A proteção social moderna é obra acumulada de tradições políticas rivais, e não propriedade de uma só ideologia.',
+      author: 'Síntese do capítulo 12 — História do Assistencialismo'
     }
   }
 ];
@@ -331,7 +362,7 @@ export const TimelineView: React.FC<TimelineViewProps> = ({ topics, onSelectTopi
         </h2>
         <p className="text-xs sm:text-sm text-stone-300 font-serif mt-2 max-w-3xl leading-relaxed">
           {isIdeologias
-            ? 'Acompanhe as cinco grandes eras da evolução política contemporânea: do Iluminismo e liberalismo clássico à Primavera dos Povos, marxismo, guerras ideológicas, ascensão do fascismo e consolidação do Estado de Bem-Estar Social.'
+            ? 'Acompanhe as grandes eras da evolução política contemporânea: do Iluminismo e liberalismo clássico à Primavera dos Povos, marxismo, guerras ideológicas, fascismo, Estado de Bem-Estar Social e a história do assistencialismo até o presente.'
             : isGuerrasMundiais
             ? 'Em Produção! Estrutura organizada em quatro grandes blocos temáticos cobrindo os 20 capítulos da coleção História das Guerras Mundiais.'
             : 'Navegue pelas seis grandes eras do poder soviético, desde as revoluções do início do século XX até a dissolução em dezembro de 1991. Cada era contém marcos verificados e dossiês acadêmicos associados.'}

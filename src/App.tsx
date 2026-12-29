@@ -62,9 +62,9 @@ export default function App() {
   const [savedTopicIds, setSavedTopicIds] = useState<number[]>(() => {
     try {
       const stored = localStorage.getItem('dossier_saved_topics');
-      return stored ? JSON.parse(stored) : [8, 12, 101, 105]; // Highlighted topics from both collections
+      return stored ? JSON.parse(stored) : [8, 12, 101, 105, 114, 201]; // Destaques das três coleções
     } catch {
-      return [8, 12, 101, 105];
+      return [8, 12, 101, 105, 114, 201];
     }
   });
 
@@ -342,7 +342,7 @@ export default function App() {
         {currentTab === 'roulette' && (
           <div className="space-y-6">
             <RouletteWheel
-              topics={currentCollectionTopics}
+              topics={allKnownTopics}
               onSelectTopic={(topic) => setSelectedTopic(topic)}
               selectedTopic={selectedTopic}
             />
@@ -390,7 +390,7 @@ export default function App() {
         {/* VIEW 4: MONOGRAPHS, HISTORIANS & ARCHIVES */}
         {currentTab === 'sources' && (
           <AcademicLibraryView
-            topics={currentCollectionTopics}
+            topics={allKnownTopics}
             onSelectTopic={(topic) => setSelectedTopic(topic)}
             activeCollectionId={activeCollectionId}
           />
@@ -399,7 +399,7 @@ export default function App() {
         {/* VIEW 5: QUIZ */}
         {currentTab === 'quiz' && (
           <QuizModal
-            topics={currentCollectionTopics}
+            topics={allKnownTopics}
             onSelectTopic={(topic) => setSelectedTopic(topic)}
           />
         )}

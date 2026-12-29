@@ -3,7 +3,7 @@ import { MONOGRAPHS_DATABASE, AcademicMonograph } from '../data/monographsDataba
 import { ARCHIVES_DATABASE, HISTORIANS_DATABASE } from '../data/historiansAndArchives';
 import { DossierTopic } from '../types/dossier';
 import { CollectionId } from '../types/collection';
-import { IDEOLOGIAS_40_HISTORIANS, IdeologiaHistorian } from '../data/collections/ideologias_historians';
+import { IDEOLOGIAS_40_HISTORIANS, NOVOS_ESPECIALISTAS_ACERVO, IdeologiaHistorian } from '../data/collections/ideologias_historians';
 import { DOSSIER_TOPICS } from '../data/dossierDatabase';
 import { playTypewriterClack } from '../utils/audio';
 import { 
@@ -33,7 +33,7 @@ export const AcademicLibraryView: React.FC<AcademicLibraryViewProps> = ({
   onSelectTopic,
   activeCollectionId = 'colecao-1',
 }) => {
-  const [subTab, setSubTab] = useState<'ideologias40' | 'monographs' | 'archives' | 'historians'>(
+  const [subTab, setSubTab] = useState<'ideologias40' | 'novasColecoes' | 'monographs' | 'archives' | 'historians'>(
     activeCollectionId === 'colecao-2' ? 'ideologias40' : 'monographs'
   );
   const [selectedCategoryRoman, setSelectedCategoryRoman] = useState<string>('todos');
@@ -112,6 +112,103 @@ export const AcademicLibraryView: React.FC<AcademicLibraryViewProps> = ({
     });
   }, [selectedCategoryRoman, searchTerm]);
 
+  const filteredNovosEspecialistas = useMemo(() => {
+    if (!searchTerm.trim()) return NOVOS_ESPECIALISTAS_ACERVO;
+    const q = searchTerm.toLowerCase();
+    return NOVOS_ESPECIALISTAS_ACERVO.filter(
+      (h) =>
+        h.name.toLowerCase().includes(q) ||
+        h.expertise.toLowerCase().includes(q) ||
+        h.mainContribution.toLowerCase().includes(q) ||
+        h.referenceWorks.some((w) => w.toLowerCase().includes(q))
+    );
+  }, [searchTerm]);
+
+  const renderHistorianCard = (h: IdeologiaHistorian) => (
+            <div
+              key={h.id}
+              className="bg-[#17171b] border border-stone-800 rounded-xl p-5 flex flex-col justify-between space-y-4 shadow hover:border-stone-700 transition-colors"
+            >
+              <div>
+                <div className="flex items-center justify-between text-xs font-mono mb-2">
+                  <span className="text-amber-400 font-bold px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/30">
+                    Bloco {h.categoryRoman} · #{h.number}
+                  </span>
+                  <span className="text-stone-400">{h.lifespan}</span>
+                </div>
+
+                <h3 className="text-lg font-display font-bold text-stone-100 flex items-center gap-2">
+                  <span>{h.name}</span>
+                </h3>
+
+                <div className="mt-1 text-xs font-mono text-stone-400">
+                  <span className="text-stone-500">Área: </span>
+                  <span className="text-stone-300">{h.expertise}</span>
+                </div>
+
+                <div className="mt-3 text-xs bg-[#121215] p-2.5 rounded-lg border border-stone-800/80 space-y-1">
+                  <span className="text-stone-500 block text-[10px] font-mono uppercase tracking-wider font-semibold">
+                    Obras de Referência:
+                  </span>
+                  <ul className="list-disc list-inside space-y-0.5 text-stone-200 font-serif text-[12px]">
+                    {h.referenceWorks.map((work, wIdx) => (
+                      <li key={wIdx} className="italic">{work}</li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="mt-3">
+                  <span className="text-stone-500 block text-[10px] font-mono uppercase tracking-wider font-semibold mb-1">
+                    Contribuição Historiográfica:
+                  </span>
+                  <p className="text-xs font-serif text-stone-300 leading-relaxed">
+                    {h.mainContribution}
+                  </p>
+                </div>
+
+                <div className="mt-3 p-3 bg-stone-900/70 border-l-2 border-amber-500 rounded-r-lg text-xs text-stone-300 italic font-serif">
+                  {h.number >= 41 ? (
+                    <>
+                      <span className="text-stone-500 block not-italic text-[10px] font-mono uppercase tracking-wider font-semibold mb-1">
+                        Síntese Interpretativa:
+                      </span>
+                      <span>{h.keyQuote}</span>
+                    </>
+                  ) : (
+                    <>
+                      <Quote className="w-3.5 h-3.5 text-amber-500 inline-block mr-1.5 -mt-1 opacity-70" />
+                      "{h.keyQuote}"
+                    </>
+                  )}
+                </div>
+              </div>
+
+              {/* Bottom Related Chapters Links */}
+              <div className="pt-3 border-t border-stone-800 flex items-center justify-between text-xs">
+                <span className="text-[11px] font-mono text-stone-500">Capítulos Relacionados:</span>
+                <div className="flex flex-wrap gap-1">
+                  {h.relatedChapters.map((chNum) => {
+                    const ideologiasTopicByChapter: Record<number, number> = { 1: 101, 2: 112, 3: 103, 4: 104, 5: 105, 6: 106, 7: 107, 8: 108, 9: 109, 10: 111, 11: 113, 12: 114 };
+                    const topicId = h.number >= 41 && h.number <= 50 ? (chNum === 20 ? 19 : chNum) : (ideologiasTopicByChapter[chNum] ?? 100 + chNum);
+                    const topic = DOSSIER_TOPICS.find((t) => t.id === topicId) || topics.find((t) => t.id === topicId);
+                    return (
+                      <button
+                        key={chNum}
+                        onClick={() => {
+                          if (topic) onSelectTopic(topic);
+                        }}
+                        className="px-2 py-0.5 rounded bg-stone-800 hover:bg-amber-500 hover:text-stone-950 text-stone-300 font-mono text-[10px] transition-colors"
+                        title={topic ? topic.title : `Capítulo ${chNum}`}
+                      >
+                        Cap. {chNum.toString().padStart(2, '0')}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+  );
+
   return (
     <div className="space-y-6 w-full max-w-full overflow-hidden">
       {/* Header Banner */}
@@ -152,6 +249,21 @@ export const AcademicLibraryView: React.FC<AcademicLibraryViewProps> = ({
           >
             <GraduationCap className="w-3.5 h-3.5" />
             <span>60 Especialistas ({IDEOLOGIAS_40_HISTORIANS.length})</span>
+          </button>
+
+          <button
+            onClick={() => {
+              playTypewriterClack();
+              setSubTab('novasColecoes');
+            }}
+            className={`px-3.5 py-2 min-h-[40px] text-xs font-semibold rounded-lg transition-colors flex items-center gap-2 whitespace-nowrap shrink-0 ${
+              subTab === 'novasColecoes'
+                ? 'bg-amber-500 text-stone-950 font-bold shadow'
+                : 'bg-stone-800 text-stone-300 hover:bg-stone-700'
+            }`}
+          >
+            <GraduationCap className="w-3.5 h-3.5" />
+            <span>Novas Coleções ({NOVOS_ESPECIALISTAS_ACERVO.length})</span>
           </button>
 
           <button
@@ -261,89 +373,19 @@ export const AcademicLibraryView: React.FC<AcademicLibraryViewProps> = ({
 
           {/* Grid of the 40 Specialists */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {filteredIdeologiaHistorians.map((h) => (
-              <div
-                key={h.id}
-                className="bg-[#17171b] border border-stone-800 rounded-xl p-5 flex flex-col justify-between space-y-4 shadow hover:border-stone-700 transition-colors"
-              >
-                <div>
-                  <div className="flex items-center justify-between text-xs font-mono mb-2">
-                    <span className="text-amber-400 font-bold px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/30">
-                      Bloco {h.categoryRoman} · #{h.number}
-                    </span>
-                    <span className="text-stone-400">{h.lifespan}</span>
-                  </div>
+            {filteredIdeologiaHistorians.map(renderHistorianCard)}
+          </div>
+        </div>
+      )}
 
-                  <h3 className="text-lg font-display font-bold text-stone-100 flex items-center gap-2">
-                    <span>{h.name}</span>
-                  </h3>
-
-                  <div className="mt-1 text-xs font-mono text-stone-400">
-                    <span className="text-stone-500">Área: </span>
-                    <span className="text-stone-300">{h.expertise}</span>
-                  </div>
-
-                  <div className="mt-3 text-xs bg-[#121215] p-2.5 rounded-lg border border-stone-800/80 space-y-1">
-                    <span className="text-stone-500 block text-[10px] font-mono uppercase tracking-wider font-semibold">
-                      Obras de Referência:
-                    </span>
-                    <ul className="list-disc list-inside space-y-0.5 text-stone-200 font-serif text-[12px]">
-                      {h.referenceWorks.map((work, wIdx) => (
-                        <li key={wIdx} className="italic">{work}</li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="mt-3">
-                    <span className="text-stone-500 block text-[10px] font-mono uppercase tracking-wider font-semibold mb-1">
-                      Contribuição Historiográfica:
-                    </span>
-                    <p className="text-xs font-serif text-stone-300 leading-relaxed">
-                      {h.mainContribution}
-                    </p>
-                  </div>
-
-                  <div className="mt-3 p-3 bg-stone-900/70 border-l-2 border-amber-500 rounded-r-lg text-xs text-stone-300 italic font-serif">
-                    {h.number >= 41 ? (
-                      <>
-                        <span className="text-stone-500 block not-italic text-[10px] font-mono uppercase tracking-wider font-semibold mb-1">
-                          Síntese Interpretativa:
-                        </span>
-                        <span>{h.keyQuote}</span>
-                      </>
-                    ) : (
-                      <>
-                        <Quote className="w-3.5 h-3.5 text-amber-500 inline-block mr-1.5 -mt-1 opacity-70" />
-                        "{h.keyQuote}"
-                      </>
-                    )}
-                  </div>
-                </div>
-
-                {/* Bottom Related Chapters Links */}
-                <div className="pt-3 border-t border-stone-800 flex items-center justify-between text-xs">
-                  <span className="text-[11px] font-mono text-stone-500">Capítulos Relacionados:</span>
-                  <div className="flex flex-wrap gap-1">
-                    {h.relatedChapters.map((chNum) => {
-                      const topicId = h.number >= 41 && h.number <= 50 ? (chNum === 20 ? 19 : chNum) : 100 + chNum;
-                      const topic = DOSSIER_TOPICS.find((t) => t.id === topicId) || topics.find((t) => t.id === topicId);
-                      return (
-                        <button
-                          key={chNum}
-                          onClick={() => {
-                            if (topic) onSelectTopic(topic);
-                          }}
-                          className="px-2 py-0.5 rounded bg-stone-800 hover:bg-amber-500 hover:text-stone-950 text-stone-300 font-mono text-[10px] transition-colors"
-                          title={topic ? topic.title : `Capítulo ${chNum}`}
-                        >
-                          Cap. {chNum.toString().padStart(2, '0')}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              </div>
-            ))}
+      {/* SUB-TAB: ESPECIALISTAS DAS NOVAS COLEÇÕES E DO CONTEÚDO EXPANDIDO */}
+      {subTab === 'novasColecoes' && (
+        <div className="space-y-5">
+          <p className="text-xs sm:text-sm text-stone-300 font-serif leading-relaxed max-w-3xl">
+            Especialistas acrescentados com a expansão de Ideologias e a criação das outras coleções: mulheres historiadoras, Estado de bem-estar e assistencialismo e as Guerras Mundiais, ao lado dos 60 especialistas de referência.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {filteredNovosEspecialistas.map(renderHistorianCard)}
           </div>
         </div>
       )}

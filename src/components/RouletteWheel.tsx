@@ -256,7 +256,9 @@ export const RouletteWheel: React.FC<RouletteWheelProps> = ({
     'Repressão & KGB',
     'Propaganda & Culto',
     'Ciência & Espionagem',
-    'Guerra & Fomes'
+    'Guerra & Fomes',
+    'Ideologias & Pensamento',
+    'Guerras Mundiais'
   ] as const;
 
   return (

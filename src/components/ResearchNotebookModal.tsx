@@ -52,13 +52,15 @@ export const ResearchNotebookModal: React.FC<ResearchNotebookModalProps> = ({
 
   const generateReportText = () => {
     let report = `====================================================\n`;
-    report += `DOSSIÊ SOVIÉTICO - RELATÓRIO ACADÊMICO DE PESQUISA\n`;
+    report += `ACERVO HISTÓRICO ACADÊMICO - RELATÓRIO DE PESQUISA\n`;
+    report += `Coleções: I União Soviética · II Ideologias Políticas · III Guerras Mundiais\n`;
     report += `Data de Exportação: ${new Date().toLocaleDateString('pt-BR')}\n`;
     report += `Total de Dossiês Catalogados: ${savedTopics.length}\n`;
     report += `====================================================\n\n`;
 
     savedTopics.forEach((t, idx) => {
-      report += `[${idx + 1}] Nº ${t.categoryNumber} - ${t.title}\n`;
+      const colecao = t.id >= 201 ? 'Coleção III · Guerras Mundiais' : t.id >= 101 ? 'Coleção II · Ideologias Políticas' : 'Coleção I · União Soviética';
+      report += `[${idx + 1}] ${colecao} · Nº ${t.categoryNumber} - ${t.title}\n`;
       report += `Período: ${t.periodLabel}\n`;
       report += `Categoria: ${t.category}\n`;
       report += `Resumo Historiográfico:\n${t.summary}\n\n`;
@@ -160,7 +162,7 @@ export const ResearchNotebookModal: React.FC<ResearchNotebookModalProps> = ({
                 Seu caderno de pesquisa está vazio
               </h3>
               <p className="text-xs text-stone-500 font-serif max-w-sm mx-auto">
-                Ao explorar os 20 tópicos na grade ou pela roleta, clique no botão de salvar para compilar suas fontes, transcrições e anotações.
+                Ao explorar os capítulos das três coleções — União Soviética, Ideologias Políticas e Guerras Mundiais — na grade ou pela roleta, clique no botão de salvar para compilar suas fontes, transcrições e anotações.
               </p>
             </div>
           ) : (
@@ -172,7 +174,7 @@ export const ResearchNotebookModal: React.FC<ResearchNotebookModalProps> = ({
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <span className="text-[10px] font-mono text-amber-400 font-bold">
-                      Nº {topic.categoryNumber} · {topic.periodLabel}
+                      {topic.id >= 201 ? 'Coleção III · Guerras Mundiais' : topic.id >= 101 ? 'Coleção II · Ideologias Políticas' : 'Coleção I · União Soviética'} · Nº {topic.categoryNumber} · {topic.periodLabel}
                     </span>
                     <h3 className="text-base font-semibold text-stone-100 mt-0.5">
                       {topic.title}
