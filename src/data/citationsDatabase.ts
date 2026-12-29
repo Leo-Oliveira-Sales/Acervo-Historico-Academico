@@ -1698,6 +1698,206 @@ export const TOPIC_CITATIONS_DATABASE: Record<number, TopicCitationsData> = {
           "Eixo D — Leituras Prioritárias Recomendadas: ALLEN (2009), HOBSBAWM (1978), POLANYI (1944) e THOMPSON (1987).",
           "Eixo E — O Problema Central da Economia Política: Como reconciliar a produtividade alocativa do mercado concorrencial com a justiça distributiva e a preservação do meio ambiente sob o império da democracia."
         ]
+      },
+      {
+              "number": 101,
+              "author": "SMITH, Adam. *An Inquiry into the Nature and Causes of the Wealth of Nations*. London: W. Strahan; T. Cadell, 1776.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Divisão do trabalho, extensão do mercado, salários/lucros/renda e os deveres do soberano (defesa, justiça, obras e instituições públicas). Não é manifesto de laissez-faire absoluto: Smith desconfia de monopólios e de comerciantes conspirando contra o público, e reserva funções ao Estado. Edição de leitura: Cannan (1904), sobre a 5ª edição (1789). Links verificados: nº 21 (EconLib) e nº 22 (Gutenberg).",
+              "source": "SMITH, Adam. *An Inquiry into the Nature and Causes of the Wealth of Nations*. London: W. Strahan; T. Cadell, 1776.",
+              "analise": "Divisão do trabalho, extensão do mercado, salários/lucros/renda e os deveres do soberano (defesa, justiça, obras e instituições públicas). Não é manifesto de laissez-faire absoluto: Smith desconfia de monopólios e de comerciantes conspirando contra o público, e reserva funções ao Estado. Edição de leitura: Cannan (1904), sobre a 5ª edição (1789). Links verificados: nº 21 (EconLib) e nº 22 (Gutenberg)."
+      },
+      {
+              "number": 102,
+              "author": "MALTHUS, Thomas Robert. *An Essay on the Principle of Population*. London: J. Johnson, 1798.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): População pressionando os meios de subsistência; freios preventivos e positivos. Ler a 1ª edição (1798) separada das edições posteriores, muito ampliadas e empíricas; a caricatura “geométrico x aritmético” sem os freios distorce o argumento. Links verificados: nº 23 (EconLib, 1ª edição), nº 24 (Gutenberg) e nº 28 (nota sobre as leituras equivocadas).",
+              "source": "MALTHUS, Thomas Robert. *An Essay on the Principle of Population*. London: J. Johnson, 1798.",
+              "analise": "População pressionando os meios de subsistência; freios preventivos e positivos. Ler a 1ª edição (1798) separada das edições posteriores, muito ampliadas e empíricas; a caricatura “geométrico x aritmético” sem os freios distorce o argumento. Links verificados: nº 23 (EconLib, 1ª edição), nº 24 (Gutenberg) e nº 28 (nota sobre as leituras equivocadas)."
+      },
+      {
+              "number": 103,
+              "author": "RICARDO, David. *On the Principles of Political Economy and Taxation*. London: John Murray, 1817; 3. ed. 1821.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Distribuição entre renda da terra, lucro e salários como problema central; valor, vantagens comparativas e, na 3ª edição, o capítulo novo “On Machinery”, admitindo que a máquina pode prejudicar os trabalhadores no curto prazo. Citar sempre a edição usada (1817 ou 1821). Link verificado: nº 25 (EconLib, 3ª edição).",
+              "source": "RICARDO, David. *On the Principles of Political Economy and Taxation*. London: John Murray, 1817; 3. ed. 1821.",
+              "analise": "Distribuição entre renda da terra, lucro e salários como problema central; valor, vantagens comparativas e, na 3ª edição, o capítulo novo “On Machinery”, admitindo que a máquina pode prejudicar os trabalhadores no curto prazo. Citar sempre a edição usada (1817 ou 1821). Link verificado: nº 25 (EconLib, 3ª edição)."
+      },
+      {
+              "number": 104,
+              "author": "MILL, John Stuart. *Principles of Political Economy with Some of Their Applications to Social Philosophy*. London: John W. Parker, 1848.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Síntese clássica madura: produção regida por leis “naturais”, distribuição como instituição humana e, portanto, reformável; abre espaço teórico para regulação, cooperativas e limites à herança dentro da economia política liberal. Edição de leitura: Ashley (1909), sobre a 7ª (1870). Link verificado: nº 26.",
+              "source": "MILL, John Stuart. *Principles of Political Economy with Some of Their Applications to Social Philosophy*. London: John W. Parker, 1848.",
+              "analise": "Síntese clássica madura: produção regida por leis “naturais”, distribuição como instituição humana e, portanto, reformável; abre espaço teórico para regulação, cooperativas e limites à herança dentro da economia política liberal. Edição de leitura: Ashley (1909), sobre a 7ª (1870). Link verificado: nº 26."
+      },
+      {
+              "number": 105,
+              "author": "MILL, John Stuart. *The Subjection of Women*. London: Longmans, Green, Reader, and Dyer, 1869.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Subordinação legal das mulheres como obstáculo ao progresso; igualdade perfeita sem privilégio nem incapacidade. Documento-chave para não tratar as mulheres do capítulo só como “protegidas” pelos Factory Acts: trabalho têxtil e doméstico, salários menores e exclusão política são a outra face. Link verificado: nº 27.",
+              "source": "MILL, John Stuart. *The Subjection of Women*. London: Longmans, Green, Reader, and Dyer, 1869.",
+              "analise": "Subordinação legal das mulheres como obstáculo ao progresso; igualdade perfeita sem privilégio nem incapacidade. Documento-chave para não tratar as mulheres do capítulo só como “protegidas” pelos Factory Acts: trabalho têxtil e doméstico, salários menores e exclusão política são a outra face. Link verificado: nº 27."
+      },
+      {
+              "number": 106,
+              "author": "REINO UNIDO. Combination Acts de 1799 (39 Geo. 3 c. 81) e 1800 (39 & 40 Geo. 3 c. 106); revogação em 1824 e Combinations of Workmen Act 1825 (6 Geo. 4 c. 129).",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Proibição geral de combinações operárias e de negociação coletiva no contexto do medo da Revolução Francesa; revogação em 1824 (campanha de Francis Place e Joseph Hume) seguida de restrição renovada em 1825, que permitia combinar-se só sobre salários e horas dos presentes, mantendo o resto como conspiração. Sem link oficial aberto nesta leva; índice documental com procedência rotulada no link nº 32.",
+              "source": "REINO UNIDO. Combination Acts de 1799 (39 Geo. 3 c. 81) e 1800 (39 & 40 Geo. 3 c. 106); revogação em 1824 e Combinations of Workmen Act 1825 (6 Geo. 4 c. 129).",
+              "analise": "Proibição geral de combinações operárias e de negociação coletiva no contexto do medo da Revolução Francesa; revogação em 1824 (campanha de Francis Place e Joseph Hume) seguida de restrição renovada em 1825, que permitia combinar-se só sobre salários e horas dos presentes, mantendo o resto como conspiração. Sem link oficial aberto nesta leva; índice documental com procedência rotulada no link nº 32."
+      },
+      {
+              "number": 107,
+              "author": "REINO UNIDO. *An Act for the Abolition of the Slave Trade*. 47 Geo. 3 sess. 1 c. 36, 25 mar. 1807.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Proíbe, a partir de 1º maio 1807, o tráfico africano de escravizados por súditos britânicos, com multas, perda de navios e proibição de seguros do tráfico. Não emancipou os já escravizados nem acabou com a escravidão colonial. Link verificado: nº 33 (transcrição); página oficial legislation.gov.uk bloqueada nesta leva (ver lista de bloqueados).",
+              "source": "REINO UNIDO. *An Act for the Abolition of the Slave Trade*. 47 Geo. 3 sess. 1 c. 36, 25 mar. 1807.",
+              "analise": "Proíbe, a partir de 1º maio 1807, o tráfico africano de escravizados por súditos britânicos, com multas, perda de navios e proibição de seguros do tráfico. Não emancipou os já escravizados nem acabou com a escravidão colonial. Link verificado: nº 33 (transcrição); página oficial legislation.gov.uk bloqueada nesta leva (ver lista de bloqueados)."
+      },
+      {
+              "number": 108,
+              "author": "REINO UNIDO. *Slavery Abolition Act*. 3 & 4 Will. 4 c. 73, 1833.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Emancipação nas colônias britânicas a partir de 1º ago. 1834 (seção 12), com o regime transitório de *apprenticeship* e indenização aos proprietários a comentar a partir do texto completo antes de detalhar valores. Link verificado: nº 34 (índice oficial; não é texto integral).",
+              "source": "REINO UNIDO. *Slavery Abolition Act*. 3 & 4 Will. 4 c. 73, 1833.",
+              "analise": "Emancipação nas colônias britânicas a partir de 1º ago. 1834 (seção 12), com o regime transitório de *apprenticeship* e indenização aos proprietários a comentar a partir do texto completo antes de detalhar valores. Link verificado: nº 34 (índice oficial; não é texto integral)."
+      },
+      {
+              "number": 109,
+              "author": "REINO UNIDO. Parlamento. Petição dos operários de Leeds e debate sobre o trabalho infantil, apresentado por Michael Sadler, 1º fev. 1832; *Report from the Selec",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): A petição e os depoimentos (crianças desde os 6–8 anos, 14–16 horas, espancamentos, multas) são fonte primária parlamentar, mas com seleção e perguntas indutivas do campo reformista: cruzar com inspetores de fábrica, autobiografias operárias (Humphries) e a defesa dos fabricantes ouvida no próprio debate. Links verificados: nº 5 (Hansard) e nº 6 (depoimentos transcritos).",
+              "source": "REINO UNIDO. Parlamento. Petição dos operários de Leeds e debate sobre o trabalho infantil, apresentado por Michael Sadler, 1º fev. 1832; *Report from the Select Committee on the Bill to Regulate the Labour of Children in the Mills and Factories of the United Kingdom* (Sadler Report), 1832.",
+              "analise": "A petição e os depoimentos (crianças desde os 6–8 anos, 14–16 horas, espancamentos, multas) são fonte primária parlamentar, mas com seleção e perguntas indutivas do campo reformista: cruzar com inspetores de fábrica, autobiografias operárias (Humphries) e a defesa dos fabricantes ouvida no próprio debate. Links verificados: nº 5 (Hansard) e nº 6 (depoimentos transcritos)."
+      },
+      {
+              "number": 110,
+              "author": "REINO UNIDO. *Labour of Children, etc., in Factories Act* (Factory Act 1833). 3 & 4 Will. 4 c. 103, 29 ago. 1833.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Proíbe menores de 9 anos nas fábricas têxteis, limita 9–13 anos a 48 horas semanais (com transição por idade e exceções, como a seda — não resumir como “8 horas” sem a transição), 13–18 anos a 12 horas, exige escola e cria o inspetorado fabril profissional. Links verificados: nº 1 (Parliament) e nº 2 (texto integral transcrito).",
+              "source": "REINO UNIDO. *Labour of Children, etc., in Factories Act* (Factory Act 1833). 3 & 4 Will. 4 c. 103, 29 ago. 1833.",
+              "analise": "Proíbe menores de 9 anos nas fábricas têxteis, limita 9–13 anos a 48 horas semanais (com transição por idade e exceções, como a seda — não resumir como “8 horas” sem a transição), 13–18 anos a 12 horas, exige escola e cria o inspetorado fabril profissional. Links verificados: nº 1 (Parliament) e nº 2 (texto integral transcrito)."
+      },
+      {
+              "number": 111,
+              "author": "REINO UNIDO. *Poor Law Amendment Act* (New Poor Law). 4 & 5 Will. 4 c. 76, 14 ago. 1834.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Comissão central, uniões de paróquias, *workhouse test* e princípio da *less eligibility*: a ajuda deveria ser menos atraente que o pior trabalho independente. Na prática, a ajuda fora da workhouse não desapareceu por completo; a oposição popular está documentada no cartaz de 1837 (HO 44/27). Links verificados: nº 7 (texto integral transcrito) e nº 8 (National Archives).",
+              "source": "REINO UNIDO. *Poor Law Amendment Act* (New Poor Law). 4 & 5 Will. 4 c. 76, 14 ago. 1834.",
+              "analise": "Comissão central, uniões de paróquias, *workhouse test* e princípio da *less eligibility*: a ajuda deveria ser menos atraente que o pior trabalho independente. Na prática, a ajuda fora da workhouse não desapareceu por completo; a oposição popular está documentada no cartaz de 1837 (HO 44/27). Links verificados: nº 7 (texto integral transcrito) e nº 8 (National Archives)."
+      },
+      {
+              "number": 112,
+              "author": "LOVETT, William; PLACE, Francis. *The People’s Charter*. London: London Working Men’s Association, 1838; atas da Working Men’s Association, 1836–1849 (British L",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Seis pontos: sufrágio masculino universal, voto secreto, parlamentos anuais, distritos iguais, pagamento de deputados e fim do censo de propriedade para ser deputado. Trabalhadores como atores políticos, não só vítimas da fábrica. Links verificados: nº 12 (Parliament) e nº 13 (catálogo da British Library; acesso físico).",
+              "source": "LOVETT, William; PLACE, Francis. *The People’s Charter*. London: London Working Men’s Association, 1838; atas da Working Men’s Association, 1836–1849 (British Library, Add MS 37773-37776).",
+              "analise": "Seis pontos: sufrágio masculino universal, voto secreto, parlamentos anuais, distritos iguais, pagamento de deputados e fim do censo de propriedade para ser deputado. Trabalhadores como atores políticos, não só vítimas da fábrica. Links verificados: nº 12 (Parliament) e nº 13 (catálogo da British Library; acesso físico)."
+      },
+      {
+              "number": 113,
+              "author": "REINO UNIDO. *Mines Act*. 5 & 6 Vict. c. 99, 1842.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Proíbe mulheres e meninas em minas e carvoarias subterrâneas e regula meninos, após a comissão Ashley expor o trabalho subterrâneo infantil e feminino. Proteção e exclusão ao mesmo tempo: retira mulheres de um emprego e reforça a norma do provedor masculino. Link verificado: nº 9 (legislation.gov.uk, PDF).",
+              "source": "REINO UNIDO. *Mines Act*. 5 & 6 Vict. c. 99, 1842.",
+              "analise": "Proíbe mulheres e meninas em minas e carvoarias subterrâneas e regula meninos, após a comissão Ashley expor o trabalho subterrâneo infantil e feminino. Proteção e exclusão ao mesmo tempo: retira mulheres de um emprego e reforça a norma do provedor masculino. Link verificado: nº 9 (legislation.gov.uk, PDF)."
+      },
+      {
+              "number": 114,
+              "author": "CHADWICK, Edwin. *Report on an Inquiry into the Sanitary Condition of the Labouring Population of Great Britain*. London: HMSO, 1842.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Doença ligada a superlotação, drenagem, água e remoção de resíduos; a “questão social” vira questão de saúde pública e de engenharia sanitária, preparando o Public Health Act 1848. Chadwick digeriu evidências de médicos e autoridades locais — é síntese oficial com agenda reformista, não levantamento neutro. Link verificado: nº 11 (texto integral).",
+              "source": "CHADWICK, Edwin. *Report on an Inquiry into the Sanitary Condition of the Labouring Population of Great Britain*. London: HMSO, 1842.",
+              "analise": "Doença ligada a superlotação, drenagem, água e remoção de resíduos; a “questão social” vira questão de saúde pública e de engenharia sanitária, preparando o Public Health Act 1848. Chadwick digeriu evidências de médicos e autoridades locais — é síntese oficial com agenda reformista, não levantamento neutro. Link verificado: nº 11 (texto integral)."
+      },
+      {
+              "number": 115,
+              "author": "REINO UNIDO. *Factories Act*. 7 & 8 Vict. c. 15, 1844.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Mulheres adultas passam à proteção dos “young persons” (teto de 12 horas e proibição de trabalho noturno), crianças de 8–13 anos em meio período (cerca de 6,5 horas, com escola), cercamento obrigatório de máquinas perigosas e proibição de limpar máquina em movimento. Link verificado: nº 3 (Parliament). Texto integral em vLex está em paywall (bloqueados).",
+              "source": "REINO UNIDO. *Factories Act*. 7 & 8 Vict. c. 15, 1844.",
+              "analise": "Mulheres adultas passam à proteção dos “young persons” (teto de 12 horas e proibição de trabalho noturno), crianças de 8–13 anos em meio período (cerca de 6,5 horas, com escola), cercamento obrigatório de máquinas perigosas e proibição de limpar máquina em movimento. Link verificado: nº 3 (Parliament). Texto integral em vLex está em paywall (bloqueados)."
+      },
+      {
+              "number": 116,
+              "author": "ROCHDALE EQUITABLE PIONEERS SOCIETY. Abertura da loja cooperativa, 31 Toad Lane, Rochdale, 21 dez. 1844; princípios de Rochdale.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Resposta operária pelo consumo e pela autogestão: adesão aberta, controle democrático, dividendo sobre compras, juro limitado ao capital, neutralidade, comércio à vista e educação. O número tradicional de 28 pioneiros deve ser tratado com cautela se citado. Link verificado: nº 14.",
+              "source": "ROCHDALE EQUITABLE PIONEERS SOCIETY. Abertura da loja cooperativa, 31 Toad Lane, Rochdale, 21 dez. 1844; princípios de Rochdale.",
+              "analise": "Resposta operária pelo consumo e pela autogestão: adesão aberta, controle democrático, dividendo sobre compras, juro limitado ao capital, neutralidade, comércio à vista e educação. O número tradicional de 28 pioneiros deve ser tratado com cautela se citado. Link verificado: nº 14."
+      },
+      {
+              "number": 117,
+              "author": "ENGELS, Friedrich. *Die Lage der arbeitenden Klasse in England* [*A Situação da Classe Trabalhadora na Inglaterra*]. Leipzig, 1845.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Observação direta de Manchester e uso de relatórios oficiais: competição entre operários, salário familiar rebaixado pelo trabalho de mulheres e crianças, moradia e doença. Fonte primária engajada; confrontar com inspetores, Chadwick e a historiografia quantitativa, sem descartá-la por ser partidária nem tomá-la como censo. Link verificado: nº 29 (capítulo “Competition”).",
+              "source": "ENGELS, Friedrich. *Die Lage der arbeitenden Klasse in England* [*A Situação da Classe Trabalhadora na Inglaterra*]. Leipzig, 1845.",
+              "analise": "Observação direta de Manchester e uso de relatórios oficiais: competição entre operários, salário familiar rebaixado pelo trabalho de mulheres e crianças, moradia e doença. Fonte primária engajada; confrontar com inspetores, Chadwick e a historiografia quantitativa, sem descartá-la por ser partidária nem tomá-la como censo. Link verificado: nº 29 (capítulo “Competition”)."
+      },
+      {
+              "number": 118,
+              "author": "REINO UNIDO. *Factories Act* (Ten Hours Act). 10 & 11 Vict. c. 29, 1847; debate de correção, Hansard, 14 mar. 1850.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Teto de dez horas para mulheres e jovens nos têxteis (onze horas na transição, dez a partir de 1848), vitória da campanha Ten Hours; o defeito dos *relays* permitiu fracionar o dia e foi corrigido em 1850/1853. O debate de 1850 registra ainda o fracasso das previsões de ruína industrial. Links verificados: nº 3 e nº 4. Texto integral em vLex está em paywall (bloqueados).",
+              "source": "REINO UNIDO. *Factories Act* (Ten Hours Act). 10 & 11 Vict. c. 29, 1847; debate de correção, Hansard, 14 mar. 1850.",
+              "analise": "Teto de dez horas para mulheres e jovens nos têxteis (onze horas na transição, dez a partir de 1848), vitória da campanha Ten Hours; o defeito dos *relays* permitiu fracionar o dia e foi corrigido em 1850/1853. O debate de 1850 registra ainda o fracasso das previsões de ruína industrial. Links verificados: nº 3 e nº 4. Texto integral em vLex está em paywall (bloqueados)."
+      },
+      {
+              "number": 119,
+              "author": "MARX, Karl; ENGELS, Friedrich. *Manifest der Kommunistischen Partei* [*Manifesto do Partido Comunista*]. London, 1848.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Burguesia como classe revolucionária, mercado mundial, simplificação dos antagonismos e proletariado como produto da indústria moderna. Documento político de 1848, não descrição neutra: sua força e seu limite estão no mesmo gesto. Link verificado: nº 30 (capítulo I).",
+              "source": "MARX, Karl; ENGELS, Friedrich. *Manifest der Kommunistischen Partei* [*Manifesto do Partido Comunista*]. London, 1848.",
+              "analise": "Burguesia como classe revolucionária, mercado mundial, simplificação dos antagonismos e proletariado como produto da indústria moderna. Documento político de 1848, não descrição neutra: sua força e seu limite estão no mesmo gesto. Link verificado: nº 30 (capítulo I)."
+      },
+      {
+              "number": 120,
+              "author": "REINO UNIDO. *Public Health Act*. 11 & 12 Vict. c. 63, 1848.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Primeira estrutura nacional de saúde pública (conselho geral, conselhos locais, drenagem e abastecimento), resposta institucional ao relatório Chadwick e às epidemias urbanas. O Estado liberal legislando sobre a cidade industrial. Link verificado: nº 10 (recursos oficiais com PDF).",
+              "source": "REINO UNIDO. *Public Health Act*. 11 & 12 Vict. c. 63, 1848.",
+              "analise": "Primeira estrutura nacional de saúde pública (conselho geral, conselhos locais, drenagem e abastecimento), resposta institucional ao relatório Chadwick e às epidemias urbanas. O Estado liberal legislando sobre a cidade industrial. Link verificado: nº 10 (recursos oficiais com PDF)."
+      },
+      {
+              "number": 121,
+              "author": "GREAT EXHIBITION OF THE WORKS OF INDUSTRY OF ALL NATIONS. Crystal Palace, Hyde Park, London, 1 maio–15 out. 1851.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Mais de 100 mil objetos (matérias-primas, máquinas, manufaturas, belas-artes) e mais de seis milhões de visitantes: a indústria como espetáculo e como hierarquia colonial do progresso, a ler criticamente — inclusive a observação de época de que máquinas dispensavam artesãos bem pagos. Links verificados: nº 15 (LOC), nº 16 (V&A) e nº 17 (Royal Collection Trust).",
+              "source": "GREAT EXHIBITION OF THE WORKS OF INDUSTRY OF ALL NATIONS. Crystal Palace, Hyde Park, London, 1 maio–15 out. 1851.",
+              "analise": "Mais de 100 mil objetos (matérias-primas, máquinas, manufaturas, belas-artes) e mais de seis milhões de visitantes: a indústria como espetáculo e como hierarquia colonial do progresso, a ler criticamente — inclusive a observação de época de que máquinas dispensavam artesãos bem pagos. Links verificados: nº 15 (LOC), nº 16 (V&A) e nº 17 (Royal Collection Trust)."
+      },
+      {
+              "number": 122,
+              "author": "MARX, Karl. *Das Kapital*, Livro I. Hamburg, 1867.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Valor, mais-valia, jornada de trabalho, maquinaria e acumulação primitiva como expropriação dos produtores imediatos. Nesta leva só foi aberto um resumo do capítulo da tendência histórica da acumulação; citação literal exige edição completa com página. Link verificado (resumo, rotulado): nº 31.",
+              "source": "MARX, Karl. *Das Kapital*, Livro I. Hamburg, 1867.",
+              "analise": "Valor, mais-valia, jornada de trabalho, maquinaria e acumulação primitiva como expropriação dos produtores imediatos. Nesta leva só foi aberto um resumo do capítulo da tendência histórica da acumulação; citação literal exige edição completa com página. Link verificado (resumo, rotulado): nº 31."
+      },
+      {
+              "number": 123,
+              "author": "BOULTON & WATT. Rotative Steam Engine (“Lap engine”), Soho, 1788 (Science Museum Group, co50948); patente de James Watt, 1769.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Objeto-documento da ruptura energética: condensador separado e consumo de combustível inferior a um terço do Newcomen; 451 motores Boulton & Watt até 1800. Não confundir invenção com difusão instantânea: a máquina a vapor conviveu por décadas com água, animais e trabalho manual. Links verificados: nº 18 e nº 19.",
+              "source": "BOULTON & WATT. Rotative Steam Engine (“Lap engine”), Soho, 1788 (Science Museum Group, co50948); patente de James Watt, 1769.",
+              "analise": "Objeto-documento da ruptura energética: condensador separado e consumo de combustível inferior a um terço do Newcomen; 451 motores Boulton & Watt até 1800. Não confundir invenção com difusão instantânea: a máquina a vapor conviveu por décadas com água, animais e trabalho manual. Links verificados: nº 18 e nº 19."
+      },
+      {
+              "number": 124,
+              "author": "ALEMANHA. Censos empresariais de 1882, 1895 e 1907 (tabela de concentração de empresas), via GHDI.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Comparação da industrialização tardia: concentração crescente do emprego em grandes unidades, extrema em mineração e salinas. Usar só como contraste com o caso britânico, declarando território, período e método (unidade de produção, sem dupla contagem a partir de 1882). Link verificado: nº 39.",
+              "source": "ALEMANHA. Censos empresariais de 1882, 1895 e 1907 (tabela de concentração de empresas), via GHDI.",
+              "analise": "Comparação da industrialização tardia: concentração crescente do emprego em grandes unidades, extrema em mineração e salinas. Usar só como contraste com o caso britânico, declarando território, período e método (unidade de produção, sem dupla contagem a partir de 1882). Link verificado: nº 39."
+      },
+      {
+              "number": 125,
+              "author": "SLAVE VOYAGES. *Trans-Atlantic Slave Trade Database* — estimativas e ensaio metodológico.",
+              "category": "Documento primário comentado — expansão capítulo 3",
+              "quoteText": "Síntese atribuída (sem citação literal sem página conferida): Base de dados como documento historiográfico: 12.521.337 embarcados estimados (1501–1866), 3.259.441 em navios britânicos, a partir de mais de 36 mil viagens documentadas. Apresentar sempre como estimativa modelada com método e incerteza, ligando algodão, finanças e mercados coloniais à industrialização sem transformar correlação em peso causal único. Links verificados: nº 35 e nº 36.",
+              "source": "SLAVE VOYAGES. *Trans-Atlantic Slave Trade Database* — estimativas e ensaio metodológico.",
+              "analise": "Base de dados como documento historiográfico: 12.521.337 embarcados estimados (1501–1866), 3.259.441 em navios britânicos, a partir de mais de 36 mil viagens documentadas. Apresentar sempre como estimativa modelada com método e incerteza, ligando algodão, finanças e mercados coloniais à industrialização sem transformar correlação em peso causal único. Links verificados: nº 35 e nº 36."
       }
     ],
     controversiasELimitacoesDasFontes: "CRITÉRIOS DE AUDITORIA DOCUMENTAL DO REGISTRO Nº 03: 1. Todos os trechos de Adam Smith, David Ricardo, Karl Marx, Friedrich Engels e Karl Polanyi foram checados nas respectivas edições originais ou nas traduções canônicas de referência acadêmica. 2. Os depoimentos sobre o trabalho infantil foram transcritos fielmente a partir dos Blue Books oficiais do Parlamento britânico (Comitê Sadler de 1832). 3. As fontes primárias não foram adaptadas nem simplificadas."
