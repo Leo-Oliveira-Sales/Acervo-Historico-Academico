@@ -1,1413 +1,824 @@
 import { AcademicChapter } from "../academicChaptersDatabase";
 
 export const CHAPTER_IDEOLOGIAS_07: AcademicChapter = {
-  topicId: 107,
-  title: "ULTRANACIONALISMO AUTORITÁRIO E SACRALIZAÇÃO DA POLÍTICA",
-  subtitle: "FASCISMO ITALIANO: ULTRANACIONALISMO, TOTALITARISMO E CORPORATIVISMO (1919–1945)",
-  authorCatedra: "COLEÇÃO II — HISTÓRIA DAS IDEOLOGIAS POLÍTICAS · CAPÍTULO ACADÊMICO Nº 07 · CÁTEDRA: HISTÓRIA DAS IDEOLOGIAS, DOS REGIMES AUTORITÁRIOS E DO TOTALITARISMO",
-  introduction: `Cátedra: História das Ideologias, dos Regimes Autoritários e do Totalitarismo.
-
-Recorte cronológico: 1919–1945.
-
-Eixo de investigação: A crise do Estado liberal italiano, a emergência do movimento fascista, o esquadrismo, a conquista do poder, a construção da ditadura, o corporativismo, a sacralização da política e o colapso do regime.
-
-Problema histórico central: Como a crise política, social e institucional da Itália no pós-Primeira Guerra Mundial favoreceu a ascensão de um movimento ultranacionalista que, por meio da violência paramilitar, da mobilização de massas, da colaboração com elites tradicionais e da transformação das instituições liberais, construiu uma ditadura de partido único e desenvolveu um projeto de reorganização totalitária da sociedade?
-
-INTRODUÇÃO — O FASCISMO COMO FENÔMENO HISTÓRICO E POLÍTICO
-
-O fascismo italiano ocupa uma posição singular na história política do século XX. Surgido no contexto de crise que sucedeu à Primeira Guerra Mundial, tornou-se o primeiro movimento de sua natureza a conquistar o governo de um Estado europeu e a organizar uma experiência duradoura de ditadura nacionalista de massas. Sob a liderança de Benito Mussolini, o fascismo transformou profundamente as instituições políticas italianas, reorganizou as relações entre Estado e sociedade, suprimiu a competição partidária, destruiu a autonomia do sindicalismo livre e procurou subordinar a vida coletiva a uma concepção autoritária de unidade nacional.
-
-Sua importância histórica não decorre apenas de ter antecedido o nazismo alemão ou de ter influenciado movimentos nacionalistas autoritários em outros países. O caso italiano constituiu uma experiência política própria, dotada de uma trajetória ideológica, de organizações, de instituições e de contradições específicas. Foi na Itália que o fascismo adquiriu pela primeira vez uma forma concreta de movimento de massas, partido armado, regime político e projeto de transformação nacional.
-
-O fascismo não surgiu como uma doutrina inteiramente pronta. Sua formação ocorreu em meio a diferentes tradições políticas: nacionalismo, sindicalismo revolucionário, intervencionismo de guerra, antiliberalismo, antissocialismo, culto da violência, republicanismo radical, militarismo e concepções orgânicas de comunidade nacional. Essas influências não foram simplesmente somadas. Elas foram reorganizadas por uma cultura política que apresentava a nação como uma comunidade ameaçada de decadência e que prometia sua regeneração por meio da mobilização, da disciplina, da violência e da liderança.
-
-A experiência fascista precisa ser compreendida em diferentes níveis.
-
-Primeiramente, foi um movimento político que se desenvolveu em uma sociedade marcada pela crise do Estado liberal, pela insatisfação dos ex-combatentes, pela mobilização operária e camponesa e pela instabilidade econômica do pós-guerra.
-
-Em segundo lugar, foi uma organização paramilitar que utilizou sistematicamente a violência contra sindicatos, cooperativas, jornais, partidos socialistas, organizações católicas populares e administrações municipais adversárias.
-
-Em terceiro lugar, foi uma estratégia de conquista do poder que combinou insurreição, intimidação, negociação com as elites, pressão sobre a monarquia e aproveitamento das fragilidades do sistema parlamentar.
-
-Por fim, foi um regime que procurou construir uma nova ordem política, na qual o indivíduo deveria ser subordinado à nação e ao Estado, os conflitos sociais deveriam ser incorporados a instituições corporativas controladas pelo governo e a política deveria adquirir uma dimensão quase religiosa.
-
-A definição do fascismo permanece objeto de debates historiográficos. Não existe uma única fórmula universalmente aceita por todos os pesquisadores. Entretanto, algumas interpretações se tornaram referências fundamentais.
-
-Roger Griffin identifica o núcleo ideológico do fascismo no ultranacionalismo palingenético: a crença em uma regeneração nacional radical, após uma suposta decadência ou humilhação coletiva. A ideia de renascimento nacional permite compreender por que o fascismo não se limitava à conservação da ordem existente. Ele pretendia produzir uma nova sociedade e um novo tipo de cidadão.
-
-Emilio Gentile destaca a sacralização da política e a tentativa de transformar a nação, o Estado, o partido e o líder em objetos de devoção coletiva. Sua interpretação demonstra que o fascismo não utilizava apenas propaganda política convencional: procurava produzir uma experiência de pertencimento, fé, disciplina e identificação emocional.
-
-Robert O. Paxton, por sua vez, enfatiza o fascismo como processo histórico e prática política. Sua abordagem chama atenção para a colaboração entre movimentos nacionalistas radicais e elites tradicionais, para o uso da violência e para a progressiva destruição das liberdades democráticas.
-
-Stanley G. Payne desenvolve uma abordagem comparativa, identificando características ideológicas, organizacionais e políticas que permitem diferenciar o fascismo de outras formas de autoritarismo.
-
-Renzo De Felice, em sua monumental investigação sobre Mussolini e o fascismo italiano, contribuiu para distinguir o fascismo como movimento do fascismo como regime, chamando atenção para as mudanças internas, as bases sociais e os mecanismos de consenso.
-
-Essas interpretações não são perfeitamente equivalentes. Algumas enfatizam a ideologia; outras, as instituições; outras, o comportamento político, a violência ou a mobilização social. A investigação histórica precisa colocá-las em diálogo, evitando reduzir o fascismo a uma definição excessivamente estreita.
-
-Este capítulo parte de uma hipótese interpretativa: o fascismo italiano tornou-se possível pela interação entre a crise do Estado liberal, a radicalização nacionalista do pós-guerra, a mobilização antissocialista das classes proprietárias, a ação organizada dos esquadristas, a colaboração de setores das elites tradicionais e a incapacidade das instituições liberais de defender sua própria continuidade.
-
-A chegada de Mussolini ao governo, em outubro de 1922, não representou imediatamente a existência de um Estado totalitário plenamente constituído. A ditadura foi construída progressivamente, sobretudo entre 1925 e 1926. O regime continuou convivendo com a monarquia, a Igreja Católica, setores empresariais e estruturas administrativas herdadas do Estado liberal.
-
-Essa coexistência não elimina a natureza totalitária do projeto fascista. Exige, porém, distinguir a ambição ideológica de controle total da capacidade efetiva do regime de realizá-la.`,
-  sections: [
+  "topicId": 107,
+  "title": "ULTRANACIONALISMO AUTORITÁRIO E SACRALIZAÇÃO DA POLÍTICA",
+  "subtitle": "FASCISMO ITALIANO: ULTRANACIONALISMO, TOTALITARISMO E CORPORATIVISMO (1919–1945)",
+  "authorCatedra": "COLEÇÃO II — HISTÓRIA DAS IDEOLOGIAS POLÍTICAS · CAPÍTULO ACADÊMICO Nº 07 · CÁTEDRA: HISTÓRIA DAS IDEOLOGIAS, DOS REGIMES AUTORITÁRIOS E DO TOTALITARISMO",
+  "introduction": "Cátedra: História das Ideologias, dos Regimes Autoritários e do Totalitarismo.\n\nRecorte cronológico: 1919–1945.\n\nEixo de investigação: A crise do Estado liberal italiano, a emergência do movimento fascista, o esquadrismo, a conquista do poder, a construção da ditadura, o corporativismo, a sacralização da política e o colapso do regime.\n\nProblema histórico central: Como a crise política, social e institucional da Itália no pós-Primeira Guerra Mundial favoreceu a ascensão de um movimento ultranacionalista que, por meio da violência paramilitar, da mobilização de massas, da colaboração com elites tradicionais e da transformação das instituições liberais, construiu uma ditadura de partido único e desenvolveu um projeto de reorganização totalitária da sociedade?\n\nINTRODUÇÃO — O FASCISMO COMO FENÔMENO HISTÓRICO E POLÍTICO\n\nO fascismo italiano ocupa uma posição singular na história política do século XX. Surgido no contexto de crise que sucedeu à Primeira Guerra Mundial, tornou-se o primeiro movimento de sua natureza a conquistar o governo de um Estado europeu e a organizar uma experiência duradoura de ditadura nacionalista de massas. Sob a liderança de Benito Mussolini, o fascismo transformou profundamente as instituições políticas italianas, reorganizou as relações entre Estado e sociedade, suprimiu a competição partidária, destruiu a autonomia do sindicalismo livre e procurou subordinar a vida coletiva a uma concepção autoritária de unidade nacional.\n\nSua importância histórica não decorre apenas de ter antecedido o nazismo alemão ou de ter influenciado movimentos nacionalistas autoritários em outros países. O caso italiano constituiu uma experiência política própria, dotada de uma trajetória ideológica, de organizações, de instituições e de contradições específicas. Foi na Itália que o fascismo adquiriu pela primeira vez uma forma concreta de movimento de massas, partido armado, regime político e projeto de transformação nacional.\n\nO fascismo não surgiu como uma doutrina inteiramente pronta. Sua formação ocorreu em meio a diferentes tradições políticas: nacionalismo, sindicalismo revolucionário, intervencionismo de guerra, antiliberalismo, antissocialismo, culto da violência, republicanismo radical, militarismo e concepções orgânicas de comunidade nacional. Essas influências não foram simplesmente somadas. Elas foram reorganizadas por uma cultura política que apresentava a nação como uma comunidade ameaçada de decadência e que prometia sua regeneração por meio da mobilização, da disciplina, da violência e da liderança.\n\nA experiência fascista precisa ser compreendida em diferentes níveis.\n\nPrimeiramente, foi um movimento político que se desenvolveu em uma sociedade marcada pela crise do Estado liberal, pela insatisfação dos ex-combatentes, pela mobilização operária e camponesa e pela instabilidade econômica do pós-guerra.\n\nEm segundo lugar, foi uma organização paramilitar que utilizou sistematicamente a violência contra sindicatos, cooperativas, jornais, partidos socialistas, organizações católicas populares e administrações municipais adversárias.\n\nEm terceiro lugar, foi uma estratégia de conquista do poder que combinou insurreição, intimidação, negociação com as elites, pressão sobre a monarquia e aproveitamento das fragilidades do sistema parlamentar.\n\nPor fim, foi um regime que procurou construir uma nova ordem política, na qual o indivíduo deveria ser subordinado à nação e ao Estado, os conflitos sociais deveriam ser incorporados a instituições corporativas controladas pelo governo e a política deveria adquirir uma dimensão quase religiosa.\n\nA definição do fascismo permanece objeto de debates historiográficos. Não existe uma única fórmula universalmente aceita por todos os pesquisadores. Entretanto, algumas interpretações se tornaram referências fundamentais.\n\nRoger Griffin identifica o núcleo ideológico do fascismo no ultranacionalismo palingenético: a crença em uma regeneração nacional radical, após uma suposta decadência ou humilhação coletiva. A ideia de renascimento nacional permite compreender por que o fascismo não se limitava à conservação da ordem existente. Ele pretendia produzir uma nova sociedade e um novo tipo de cidadão.\n\nEmilio Gentile destaca a sacralização da política e a tentativa de transformar a nação, o Estado, o partido e o líder em objetos de devoção coletiva. Sua interpretação demonstra que o fascismo não utilizava apenas propaganda política convencional: procurava produzir uma experiência de pertencimento, fé, disciplina e identificação emocional.\n\nRobert O. Paxton, por sua vez, enfatiza o fascismo como processo histórico e prática política. Sua abordagem chama atenção para a colaboração entre movimentos nacionalistas radicais e elites tradicionais, para o uso da violência e para a progressiva destruição das liberdades democráticas.\n\nStanley G. Payne desenvolve uma abordagem comparativa, identificando características ideológicas, organizacionais e políticas que permitem diferenciar o fascismo de outras formas de autoritarismo.\n\nRenzo De Felice, em sua monumental investigação sobre Mussolini e o fascismo italiano, contribuiu para distinguir o fascismo como movimento do fascismo como regime, chamando atenção para as mudanças internas, as bases sociais e os mecanismos de consenso.\n\nEssas interpretações não são perfeitamente equivalentes. Algumas enfatizam a ideologia; outras, as instituições; outras, o comportamento político, a violência ou a mobilização social. A investigação histórica precisa colocá-las em diálogo, evitando reduzir o fascismo a uma definição excessivamente estreita.\n\nEste capítulo parte de uma hipótese interpretativa: o fascismo italiano tornou-se possível pela interação entre a crise do Estado liberal, a radicalização nacionalista do pós-guerra, a mobilização antissocialista das classes proprietárias, a ação organizada dos esquadristas, a colaboração de setores das elites tradicionais e a incapacidade das instituições liberais de defender sua própria continuidade.\n\nA chegada de Mussolini ao governo, em outubro de 1922, não representou imediatamente a existência de um Estado totalitário plenamente constituído. A ditadura foi construída progressivamente, sobretudo entre 1925 e 1926. O regime continuou convivendo com a monarquia, a Igreja Católica, setores empresariais e estruturas administrativas herdadas do Estado liberal.\n\nEssa coexistência não elimina a natureza totalitária do projeto fascista. Exige, porém, distinguir a ambição ideológica de controle total da capacidade efetiva do regime de realizá-la.",
+  "sections": [
     {
-      number: "1",
-      title: "CAPÍTULO 1 — A CONSTRUÇÃO DO ESTADO ITALIANO E A FRAGILIDADE DA UNIDADE NACIONAL",
-      content: "PARTE I — A ITÁLIA ANTES DO FASCISMO: UNIFICAÇÃO, ESTADO LIBERAL E CONTRADIÇÕES NACIONAIS",
-      subsections: [
+      "number": "1",
+      "title": "CAPÍTULO 1 — A CONSTRUÇÃO DO ESTADO ITALIANO E A FRAGILIDADE DA UNIDADE NACIONAL",
+      "content": "PARTE I — A ITÁLIA ANTES DO FASCISMO: UNIFICAÇÃO, ESTADO LIBERAL E CONTRADIÇÕES NACIONAIS",
+      "subsections": [
         {
-          number: "1.1.",
-          title: "A unificação italiana e o nascimento do Estado nacional",
-          content: `A compreensão do fascismo exige retornar ao processo de unificação italiana do século XIX.
-
-Antes da formação do Reino da Itália, proclamado em 1861, a península encontrava-se dividida em diferentes Estados e territórios. A unificação foi resultado de um processo político e militar complexo, associado ao movimento conhecido como Risorgimento.
-
-Entre os protagonistas desse processo destacaram-se Giuseppe Mazzini, Giuseppe Garibaldi, Camillo Benso di Cavour e a monarquia da Casa de Saboia.
-
-A unificação não produziu imediatamente uma sociedade nacional homogênea. O novo Estado reuniu regiões com trajetórias econômicas, culturais, linguísticas e institucionais diferentes.
-
-O Norte italiano apresentava maior desenvolvimento industrial e comercial, enquanto grande parte do Sul permanecia marcada por estruturas agrárias tradicionais, desigualdade fundiária e pobreza.
-
-A incorporação do Mezzogiorno ao novo Estado não eliminou as diferenças regionais. Ao contrário, a construção de uma administração nacional frequentemente produziu conflitos entre as autoridades centrais e as populações locais.
-
-A chamada questão meridional tornou-se um dos grandes problemas da política italiana.
-
-O Estado unificado também enfrentou dificuldades para construir uma identidade nacional compartilhada. A população identificava-se frequentemente com comunidades locais, regiões, tradições religiosas e relações sociais anteriores à unificação.
-
-A famosa preocupação com a necessidade de criar italianos, além de construir a Itália, expressava uma dificuldade histórica real: a unidade territorial havia avançado mais rapidamente do que a integração social e cultural.
-
-Esse problema seria posteriormente explorado pelo nacionalismo radical.
-
-Os fascistas apresentariam a Itália como uma nação incompleta, enfraquecida por divisões internas e incapaz de realizar plenamente seu destino histórico.
-
-A promessa fascista de regeneração nacional encontraria, portanto, um terreno histórico anterior à Primeira Guerra Mundial.`
+          "number": "1.1.",
+          "title": "A unificação italiana e o nascimento do Estado nacional",
+          "content": "A compreensão do fascismo exige retornar ao processo de unificação italiana do século XIX.\n\nAntes da formação do Reino da Itália, proclamado em 1861, a península encontrava-se dividida em diferentes Estados e territórios. A unificação foi resultado de um processo político e militar complexo, associado ao movimento conhecido como Risorgimento.\n\nEntre os protagonistas desse processo destacaram-se Giuseppe Mazzini, Giuseppe Garibaldi, Camillo Benso di Cavour e a monarquia da Casa de Saboia.\n\nA unificação não produziu imediatamente uma sociedade nacional homogênea. O novo Estado reuniu regiões com trajetórias econômicas, culturais, linguísticas e institucionais diferentes.\n\nO Norte italiano apresentava maior desenvolvimento industrial e comercial, enquanto grande parte do Sul permanecia marcada por estruturas agrárias tradicionais, desigualdade fundiária e pobreza.\n\nA incorporação do Mezzogiorno ao novo Estado não eliminou as diferenças regionais. Ao contrário, a construção de uma administração nacional frequentemente produziu conflitos entre as autoridades centrais e as populações locais.\n\nA chamada questão meridional tornou-se um dos grandes problemas da política italiana.\n\nO Estado unificado também enfrentou dificuldades para construir uma identidade nacional compartilhada. A população identificava-se frequentemente com comunidades locais, regiões, tradições religiosas e relações sociais anteriores à unificação.\n\nA famosa preocupação com a necessidade de criar italianos, além de construir a Itália, expressava uma dificuldade histórica real: a unidade territorial havia avançado mais rapidamente do que a integração social e cultural.\n\nEsse problema seria posteriormente explorado pelo nacionalismo radical.\n\nOs fascistas apresentariam a Itália como uma nação incompleta, enfraquecida por divisões internas e incapaz de realizar plenamente seu destino histórico.\n\nA promessa fascista de regeneração nacional encontraria, portanto, um terreno histórico anterior à Primeira Guerra Mundial."
         },
         {
-          number: "1.2.",
-          title: "O liberalismo italiano e o sistema parlamentar",
-          content: `Durante as primeiras décadas do Reino da Itália, o poder político permaneceu concentrado em setores relativamente restritos da sociedade.
-
-O sistema liberal italiano era constitucional e parlamentar, mas sua participação eleitoral foi inicialmente bastante limitada.
-
-A ampliação gradual do sufrágio ocorreu ao longo do tempo, especialmente com as reformas eleitorais de 1912 e 1918.
-
-Entretanto, a política nacional continuava marcada pela influência das elites parlamentares, das redes locais de poder e de acordos entre dirigentes políticos.
-
-O sistema conhecido como transformismo, associado à prática de construção de maiorias parlamentares mediante negociações e alianças entre grupos políticos, contribuiu para a estabilidade de determinados governos, mas também reforçou a percepção de que a política era dominada por uma classe dirigente distante da população.
-
-Durante a Primeira Guerra Mundial, essa fragilidade institucional seria agravada.`
+          "number": "1.2.",
+          "title": "O liberalismo italiano e o sistema parlamentar",
+          "content": "Durante as primeiras décadas do Reino da Itália, o poder político permaneceu concentrado em setores relativamente restritos da sociedade.\n\nO sistema liberal italiano era constitucional e parlamentar, mas sua participação eleitoral foi inicialmente bastante limitada.\n\nA ampliação gradual do sufrágio ocorreu ao longo do tempo, especialmente com as reformas eleitorais de 1912 e 1918.\n\nEntretanto, a política nacional continuava marcada pela influência das elites parlamentares, das redes locais de poder e de acordos entre dirigentes políticos.\n\nO sistema conhecido como transformismo, associado à prática de construção de maiorias parlamentares mediante negociações e alianças entre grupos políticos, contribuiu para a estabilidade de determinados governos, mas também reforçou a percepção de que a política era dominada por uma classe dirigente distante da população.\n\nDurante a Primeira Guerra Mundial, essa fragilidade institucional seria agravada."
         },
         {
-          number: "1.3.",
-          title: "Giolitti e a modernização incompleta",
-          content: `Giovanni Giolitti foi uma das principais figuras da política italiana anterior à ascensão fascista.
-
-Seu período de maior influência, conhecido como Era Giolittiana, foi marcado por modernização econômica, expansão industrial e reformas políticas.
-
-Giolitti procurou integrar setores da classe trabalhadora ao sistema parlamentar, tolerando determinadas formas de organização sindical e negociando com lideranças socialistas.
-
-Sua estratégia, contudo, era pragmática. Em vez de promover uma transformação radical da estrutura social, buscava administrar os conflitos existentes por meio de reformas, negociações e alianças.
-
-A política giolittiana contribuiu para a modernização do país, mas não resolveu suas contradições fundamentais.
-
-A industrialização concentrou-se em determinadas regiões e setores, enquanto as desigualdades sociais e territoriais permaneceram significativas.
-
-Os trabalhadores industriais passaram a organizar sindicatos e partidos de massas, e os conflitos agrários continuaram intensos.
-
-O crescimento das organizações populares modificou o equilíbrio político italiano.
-
-O Partido Socialista Italiano, fundado em 1892, tornou-se uma das principais forças políticas do país.
-
-Ao mesmo tempo, o movimento católico desenvolveu organizações sociais e políticas próprias, que posteriormente contribuiriam para a formação do Partido Popular Italiano.
-
-A sociedade italiana anterior à guerra, portanto, já possuía uma estrutura política marcada por conflitos entre liberalismo, socialismo, catolicismo político, nacionalismo e diferentes correntes republicanas.`
+          "number": "1.3.",
+          "title": "Giolitti e a modernização incompleta",
+          "content": "Giovanni Giolitti foi uma das principais figuras da política italiana anterior à ascensão fascista.\n\nSeu período de maior influência, conhecido como Era Giolittiana, foi marcado por modernização econômica, expansão industrial e reformas políticas.\n\nGiolitti procurou integrar setores da classe trabalhadora ao sistema parlamentar, tolerando determinadas formas de organização sindical e negociando com lideranças socialistas.\n\nSua estratégia, contudo, era pragmática. Em vez de promover uma transformação radical da estrutura social, buscava administrar os conflitos existentes por meio de reformas, negociações e alianças.\n\nA política giolittiana contribuiu para a modernização do país, mas não resolveu suas contradições fundamentais.\n\nA industrialização concentrou-se em determinadas regiões e setores, enquanto as desigualdades sociais e territoriais permaneceram significativas.\n\nOs trabalhadores industriais passaram a organizar sindicatos e partidos de massas, e os conflitos agrários continuaram intensos.\n\nO crescimento das organizações populares modificou o equilíbrio político italiano.\n\nO Partido Socialista Italiano, fundado em 1892, tornou-se uma das principais forças políticas do país.\n\nAo mesmo tempo, o movimento católico desenvolveu organizações sociais e políticas próprias, que posteriormente contribuiriam para a formação do Partido Popular Italiano.\n\nA sociedade italiana anterior à guerra, portanto, já possuía uma estrutura política marcada por conflitos entre liberalismo, socialismo, catolicismo político, nacionalismo e diferentes correntes republicanas.\n\nA fragilidade da unidade italiana, examinada na seção 1, não produziu apenas o fascismo: produziu também as culturas políticas que o combateriam e as instituições que com ele negociariam. Um Estado percebido como distante, uma Igreja que disputava a lealdade dos cidadãos e uma sociedade civil desigual entre Norte e Sul explicam tanto a sedução da promessa fascista de regeneração nacional quanto a pluralidade do antifascismo, dividido entre liberais, socialistas, comunistas e católicos formados em mundos separados. Do mesmo modo, a posição das mulheres — cidadãs sem voto, juridicamente subordinadas — era herança do Estado liberal que o fascismo herdou e endureceu. Ler as seções 18 a 20 a partir dessa fragilidade originária evita tratar oposição, gênero e Igreja como temas laterais: eles nasceram das mesmas fraturas que tornaram o fascismo possível Essa leitura integrada também impede que a oposição seja tratada como episódio moral isolado: ela disputou, desde o início, o próprio significado de ser italiano, de ser mulher e de ser católico num país cuja unidade política era recente e cuja unidade cultural permanecia incompleta e contestada por dentro. (GENTILE, 2002; DE GRAZIA, 1992; POLLARD, 2008)."
         }
       ]
     },
     {
-      number: "2",
-      title: "CAPÍTULO 2 — INTERVENCIONISMO, NACIONALISMO E A EXPERIÊNCIA DA GUERRA",
-      content: "PARTE II — A PRIMEIRA GUERRA MUNDIAL E A CRISE DO PÓS-GUERRA",
-      subsections: [
+      "number": "2",
+      "title": "CAPÍTULO 2 — INTERVENCIONISMO, NACIONALISMO E A EXPERIÊNCIA DA GUERRA",
+      "content": "PARTE II — A PRIMEIRA GUERRA MUNDIAL E A CRISE DO PÓS-GUERRA",
+      "subsections": [
         {
-          number: "2.1.",
-          title: "A Itália diante da Primeira Guerra Mundial",
-          content: `Quando a Primeira Guerra Mundial começou, em agosto de 1914, a Itália fazia parte da Tríplice Aliança, ao lado da Alemanha e do Império Austro-Húngaro.
-
-Entretanto, o governo italiano declarou neutralidade.
-
-A decisão refletia cálculos diplomáticos, interesses territoriais e divergências internas sobre a participação no conflito.
-
-A sociedade italiana dividiu-se entre neutralistas e intervencionistas.
-
-Os neutralistas incluíam diferentes setores políticos, entre eles socialistas, católicos, liberais e parte dos conservadores.
-
-Os intervencionistas defendiam a entrada da Itália na guerra, embora suas motivações fossem bastante diferentes.
-
-Alguns eram nacionalistas e desejavam conquistar territórios considerados italianos que ainda estavam sob domínio austro-húngaro.
-
-Outros viam a guerra como uma oportunidade de transformação política e regeneração nacional.
-
-Entre os intervencionistas encontravam-se nacionalistas conservadores, republicanos, sindicalistas revolucionários e antigos socialistas.
-
-Benito Mussolini, que inicialmente pertencia ao campo socialista e havia dirigido o jornal Avanti!, rompeu com o Partido Socialista Italiano por defender a intervenção na guerra.
-
-Sua posição provocou sua expulsão do partido.
-
-Em novembro de 1914, Mussolini fundou o jornal Il Popolo d'Italia, que se tornou um importante instrumento de propaganda intervencionista e posteriormente fascista.
-
-A mudança de Mussolini não foi apenas uma divergência circunstancial sobre política externa. Ela representou uma transformação em sua trajetória ideológica.
-
-A guerra passou a ser apresentada como experiência capaz de destruir a velha ordem liberal e produzir uma nova comunidade nacional.`
+          "number": "2.1.",
+          "title": "A Itália diante da Primeira Guerra Mundial",
+          "content": "Quando a Primeira Guerra Mundial começou, em agosto de 1914, a Itália fazia parte da Tríplice Aliança, ao lado da Alemanha e do Império Austro-Húngaro.\n\nEntretanto, o governo italiano declarou neutralidade.\n\nA decisão refletia cálculos diplomáticos, interesses territoriais e divergências internas sobre a participação no conflito.\n\nA sociedade italiana dividiu-se entre neutralistas e intervencionistas.\n\nOs neutralistas incluíam diferentes setores políticos, entre eles socialistas, católicos, liberais e parte dos conservadores.\n\nOs intervencionistas defendiam a entrada da Itália na guerra, embora suas motivações fossem bastante diferentes.\n\nAlguns eram nacionalistas e desejavam conquistar territórios considerados italianos que ainda estavam sob domínio austro-húngaro.\n\nOutros viam a guerra como uma oportunidade de transformação política e regeneração nacional.\n\nEntre os intervencionistas encontravam-se nacionalistas conservadores, republicanos, sindicalistas revolucionários e antigos socialistas.\n\nBenito Mussolini, que inicialmente pertencia ao campo socialista e havia dirigido o jornal Avanti!, rompeu com o Partido Socialista Italiano por defender a intervenção na guerra.\n\nSua posição provocou sua expulsão do partido.\n\nEm novembro de 1914, Mussolini fundou o jornal Il Popolo d'Italia, que se tornou um importante instrumento de propaganda intervencionista e posteriormente fascista.\n\nA mudança de Mussolini não foi apenas uma divergência circunstancial sobre política externa. Ela representou uma transformação em sua trajetória ideológica.\n\nA guerra passou a ser apresentada como experiência capaz de destruir a velha ordem liberal e produzir uma nova comunidade nacional."
         },
         {
-          number: "2.2.",
-          title: "A entrada na guerra e o Tratado de Londres",
-          content: `Em 1915, a Itália assinou secretamente o Tratado de Londres com Reino Unido, França e Rússia.
-
-O acordo previa compensações territoriais caso a Itália participasse da guerra ao lado da Entente.
-
-Em maio de 1915, a Itália declarou guerra ao Império Austro-Húngaro.
-
-A participação italiana produziu enormes sacrifícios humanos e econômicos.
-
-O exército combateu principalmente na frente alpina e no nordeste da península, enfrentando condições geográficas extremamente difíceis.
-
-A guerra exigiu mobilização de milhões de homens, expansão da produção industrial e crescente intervenção estatal na economia.
-
-A sociedade italiana foi profundamente militarizada.
-
-Os soldados foram submetidos a disciplina severa, e as autoridades militares utilizaram punições rigorosas para enfrentar deserções e insubordinação.
-
-A experiência de guerra contribuiu para ampliar a circulação de discursos nacionalistas e militaristas.
-
-Entretanto, também produziu desgaste social, perdas humanas, dificuldades econômicas e crescente desconfiança em relação às elites políticas.`
+          "number": "2.2.",
+          "title": "A entrada na guerra e o Tratado de Londres",
+          "content": "Em 1915, a Itália assinou secretamente o Tratado de Londres com Reino Unido, França e Rússia.\n\nO acordo previa compensações territoriais caso a Itália participasse da guerra ao lado da Entente.\n\nEm maio de 1915, a Itália declarou guerra ao Império Austro-Húngaro.\n\nA participação italiana produziu enormes sacrifícios humanos e econômicos.\n\nO exército combateu principalmente na frente alpina e no nordeste da península, enfrentando condições geográficas extremamente difíceis.\n\nA guerra exigiu mobilização de milhões de homens, expansão da produção industrial e crescente intervenção estatal na economia.\n\nA sociedade italiana foi profundamente militarizada.\n\nOs soldados foram submetidos a disciplina severa, e as autoridades militares utilizaram punições rigorosas para enfrentar deserções e insubordinação.\n\nA experiência de guerra contribuiu para ampliar a circulação de discursos nacionalistas e militaristas.\n\nEntretanto, também produziu desgaste social, perdas humanas, dificuldades econômicas e crescente desconfiança em relação às elites políticas."
         },
         {
-          number: "2.3.",
-          title: "Caporetto e a crise da confiança nacional",
-          content: `Em outubro de 1917, o exército italiano sofreu uma derrota devastadora na Batalha de Caporetto.
-
-As forças austro-alemãs romperam as linhas italianas e provocaram uma retirada desorganizada.
-
-O episódio produziu uma crise militar e política.
-
-A derrota foi frequentemente apresentada por setores nacionalistas como resultado de fraqueza moral, desorganização interna e falta de patriotismo.
-
-Essa interpretação seria utilizada posteriormente para defender a necessidade de uma nova disciplina nacional.
-
-A guerra, contudo, também havia demonstrado a capacidade do Estado italiano de mobilizar recursos humanos e industriais em escala extraordinária.
-
-Após Caporetto, o governo reorganizou as forças militares, e a resistência italiana foi retomada.
-
-Em novembro de 1918, a vitória italiana foi consolidada com o colapso militar austro-húngaro.
-
-A guerra havia terminado, mas as tensões sociais e políticas estavam longe de desaparecer.`
+          "number": "2.3.",
+          "title": "Caporetto e a crise da confiança nacional",
+          "content": "Em outubro de 1917, o exército italiano sofreu uma derrota devastadora na Batalha de Caporetto.\n\nAs forças austro-alemãs romperam as linhas italianas e provocaram uma retirada desorganizada.\n\nO episódio produziu uma crise militar e política.\n\nA derrota foi frequentemente apresentada por setores nacionalistas como resultado de fraqueza moral, desorganização interna e falta de patriotismo.\n\nEssa interpretação seria utilizada posteriormente para defender a necessidade de uma nova disciplina nacional.\n\nA guerra, contudo, também havia demonstrado a capacidade do Estado italiano de mobilizar recursos humanos e industriais em escala extraordinária.\n\nApós Caporetto, o governo reorganizou as forças militares, e a resistência italiana foi retomada.\n\nEm novembro de 1918, a vitória italiana foi consolidada com o colapso militar austro-húngaro.\n\nA guerra havia terminado, mas as tensões sociais e políticas estavam longe de desaparecer.\n\nO intervencionismo e a guerra de 1915-1918, tratados na seção 2, formaram a geração que se dividiria entre fascismo e antifascismo. Muitos futuros partigiani e muitos futuros esquadrista haviam sido, antes, voluntários ou soldados da Grande Guerra, e a experiência das trincheiras alimentou tanto o mito fascista do combatentismo quanto a convicção antifascista de que a violência política devia ser recusada. Para as mulheres, a guerra foi a primeira grande mobilização fora do lar, como enfermeiras, trabalhadoras e gestoras das famílias, experiência que o regime tentaria depois recolher para dentro de casa. E para a Igreja, a guerra expôs o dilema entre patriotismo e universalismo que marcaria toda a sua relação com o nacionalismo fascista A guerra deixou ainda viúvas, órfãos e inválidos em escala de massa, e a gestão fascista dessa dor — pensões, monumentos, culto aos caídos — foi um dos instrumentos com que o regime amarrou famílias inteiras à sua legitimidade, ao mesmo tempo em que os antifascistas denunciavam a exploração política do luto nacional. (PAVONE, 1991; DE GRAZIA, 1992; POLLARD, 2008)."
         }
       ]
     },
     {
-      number: "3",
-      title: "CAPÍTULO 3 — A VITÓRIA MUTILADA E A CRISE DE LEGITIMIDADE DO PÓS-GUERRA",
-      subsections: [
+      "number": "3",
+      "title": "CAPÍTULO 3 — A VITÓRIA MUTILADA E A CRISE DE LEGITIMIDADE DO PÓS-GUERRA",
+      "subsections": [
         {
-          number: "3.1.",
-          title: "A expressão vitória mutilada",
-          content: `A Itália terminou a Primeira Guerra Mundial entre as potências vencedoras.
-
-Entretanto, a expectativa de receber todas as compensações territoriais reivindicadas durante o conflito não foi plenamente atendida.
-
-A delegação italiana participou da Conferência de Paz de Paris em 1919, buscando assegurar as conquistas previstas no Tratado de Londres.
-
-As negociações foram marcadas por divergências entre os aliados.
-
-O presidente norte-americano Woodrow Wilson defendia princípios de autodeterminação nacional que entravam em conflito com algumas reivindicações italianas.
-
-A questão de Fiume tornou-se particularmente importante.
-
-A cidade possuía população de composição étnica diversificada e era reivindicada por diferentes projetos nacionais.
-
-O poeta e nacionalista Gabriele D'Annunzio transformou a disputa em uma causa política.
-
-Em setembro de 1919, liderou a ocupação de Fiume por voluntários armados.
-
-A ação constituiu um desafio direto à autoridade do governo italiano.
-
-A expressão vittoria mutilata, ou vitória mutilada, passou a representar a ideia de que a Itália havia sido traída pelos aliados e privada dos frutos de seu sacrifício militar.
-
-A narrativa nacionalista não correspondia simplesmente à totalidade dos resultados diplomáticos. Ela selecionava determinados acontecimentos e os transformava em símbolo de humilhação coletiva.
-
-O sentimento de frustração foi explorado por nacionalistas e fascistas.
-
-A ideia de uma Itália vencedora, porém injustiçada, tornou-se parte importante da mitologia política do movimento.`
+          "number": "3.1.",
+          "title": "A expressão vitória mutilada",
+          "content": "A Itália terminou a Primeira Guerra Mundial entre as potências vencedoras.\n\nEntretanto, a expectativa de receber todas as compensações territoriais reivindicadas durante o conflito não foi plenamente atendida.\n\nA delegação italiana participou da Conferência de Paz de Paris em 1919, buscando assegurar as conquistas previstas no Tratado de Londres.\n\nAs negociações foram marcadas por divergências entre os aliados.\n\nO presidente norte-americano Woodrow Wilson defendia princípios de autodeterminação nacional que entravam em conflito com algumas reivindicações italianas.\n\nA questão de Fiume tornou-se particularmente importante.\n\nA cidade possuía população de composição étnica diversificada e era reivindicada por diferentes projetos nacionais.\n\nO poeta e nacionalista Gabriele D'Annunzio transformou a disputa em uma causa política.\n\nEm setembro de 1919, liderou a ocupação de Fiume por voluntários armados.\n\nA ação constituiu um desafio direto à autoridade do governo italiano.\n\nA expressão vittoria mutilata, ou vitória mutilada, passou a representar a ideia de que a Itália havia sido traída pelos aliados e privada dos frutos de seu sacrifício militar.\n\nA narrativa nacionalista não correspondia simplesmente à totalidade dos resultados diplomáticos. Ela selecionava determinados acontecimentos e os transformava em símbolo de humilhação coletiva.\n\nO sentimento de frustração foi explorado por nacionalistas e fascistas.\n\nA ideia de uma Itália vencedora, porém injustiçada, tornou-se parte importante da mitologia política do movimento."
         },
         {
-          number: "3.2.",
-          title: "D'Annunzio e a política da mobilização simbólica",
-          content: `Gabriele D'Annunzio desempenhou papel importante na cultura política nacionalista do pós-guerra.
-
-Sua ocupação de Fiume combinou mobilização militar, teatralidade política, discursos públicos, símbolos nacionais e rituais de massa.
-
-A experiência apresentou elementos que posteriormente seriam associados à estética fascista.
-
-Uniformes, saudações, cerimônias, discursos grandiosos e culto à liderança foram empregados para produzir uma experiência de comunidade política.
-
-É importante, contudo, não confundir a ocupação de Fiume com o próprio fascismo.
-
-D'Annunzio não foi simplesmente o criador do movimento fascista. Sua experiência representou um antecedente político e simbólico que ajudou a popularizar formas de mobilização posteriormente utilizadas pelos fascistas.
-
-A ocupação terminou em dezembro de 1920, após a intervenção militar italiana.
-
-A aventura de Fiume demonstrou que grupos nacionalistas podiam desafiar as instituições liberais por meio da ação direta e da mobilização de voluntários armados.`
+          "number": "3.2.",
+          "title": "D'Annunzio e a política da mobilização simbólica",
+          "content": "Gabriele D'Annunzio desempenhou papel importante na cultura política nacionalista do pós-guerra.\n\nSua ocupação de Fiume combinou mobilização militar, teatralidade política, discursos públicos, símbolos nacionais e rituais de massa.\n\nA experiência apresentou elementos que posteriormente seriam associados à estética fascista.\n\nUniformes, saudações, cerimônias, discursos grandiosos e culto à liderança foram empregados para produzir uma experiência de comunidade política.\n\nÉ importante, contudo, não confundir a ocupação de Fiume com o próprio fascismo.\n\nD'Annunzio não foi simplesmente o criador do movimento fascista. Sua experiência representou um antecedente político e simbólico que ajudou a popularizar formas de mobilização posteriormente utilizadas pelos fascistas.\n\nA ocupação terminou em dezembro de 1920, após a intervenção militar italiana.\n\nA aventura de Fiume demonstrou que grupos nacionalistas podiam desafiar as instituições liberais por meio da ação direta e da mobilização de voluntários armados.\n\nA vitória mutilada, objeto da seção 3, foi um mito mobilizador do fascismo, mas também um teste para os seus opositores. Socialistas, católicos populares e liberais democráticos defenderam, contra o nacionalismo expansionista, uma política externa de cooperação e de respeito aos tratados, e pagaram por isso o preço de serem acusados de antinacionais. A memória de Matteotti e do Aventino nasceu nesse clima, no qual discordar do governo era apresentado como trair a pátria. Do mesmo modo, a exaltação imperial da vitória preparou o terreno para a batalha demográfica e para a ideia de que as mulheres deviam gerar filhos para o império, ligando política externa, gênero e reprodução num mesmo projeto A disputa pela memória da guerra atravessou, assim, todo o regime: quem controlava o significado do sacrifício de 1915-1918 controlava uma parte decisiva da legitimidade política, e foi por isso que antifascistas, Igreja e organizações femininas travaram também, cada um a seu modo, uma batalha pela interpretação patriótica do passado recente. (DE FELICE, 1966; IPSEN, 1996; GENTILE, 2002)."
         }
       ]
     },
     {
-      number: "4",
-      title: "CAPÍTULO 4 — GREVES, OCUPAÇÕES DE FÁBRICAS E CONFLITOS AGRÁRIOS (1919–1920)",
-      content: "PARTE III — O BIENNIO ROSSO E A RADICALIZAÇÃO DA SOCIEDADE ITALIANA",
-      subsections: [
+      "number": "4",
+      "title": "CAPÍTULO 4 — GREVES, OCUPAÇÕES DE FÁBRICAS E CONFLITOS AGRÁRIOS (1919–1920)",
+      "content": "PARTE III — O BIENNIO ROSSO E A RADICALIZAÇÃO DA SOCIEDADE ITALIANA",
+      "subsections": [
         {
-          number: "4.1.",
-          title: "A Itália no imediato pós-guerra",
-          content: `O fim da Primeira Guerra Mundial deixou a Itália diante de problemas econômicos e sociais profundos.
-
-A desmobilização de milhões de soldados ocorreu em uma economia submetida a dificuldades de reconversão industrial.
-
-A inflação reduziu o poder de compra dos salários, enquanto o desemprego e as dificuldades de abastecimento afetaram amplos setores da população.
-
-Os trabalhadores industriais exigiam melhores condições de trabalho, aumentos salariais e maior participação nas decisões das empresas.
-
-No campo, trabalhadores rurais e organizações camponesas intensificaram as mobilizações por melhores salários, contratos e acesso à terra.
-
-As tensões não se limitavam às grandes cidades industriais.
-
-Em regiões agrícolas, como Emilia-Romagna, Toscana e partes do Vale do Pó, sindicatos e ligas camponesas desenvolveram estruturas organizacionais importantes.
-
-O conflito social adquiriu dimensão nacional.`
+          "number": "4.1.",
+          "title": "A Itália no imediato pós-guerra",
+          "content": "O fim da Primeira Guerra Mundial deixou a Itália diante de problemas econômicos e sociais profundos.\n\nA desmobilização de milhões de soldados ocorreu em uma economia submetida a dificuldades de reconversão industrial.\n\nA inflação reduziu o poder de compra dos salários, enquanto o desemprego e as dificuldades de abastecimento afetaram amplos setores da população.\n\nOs trabalhadores industriais exigiam melhores condições de trabalho, aumentos salariais e maior participação nas decisões das empresas.\n\nNo campo, trabalhadores rurais e organizações camponesas intensificaram as mobilizações por melhores salários, contratos e acesso à terra.\n\nAs tensões não se limitavam às grandes cidades industriais.\n\nEm regiões agrícolas, como Emilia-Romagna, Toscana e partes do Vale do Pó, sindicatos e ligas camponesas desenvolveram estruturas organizacionais importantes.\n\nO conflito social adquiriu dimensão nacional."
         },
         {
-          number: "4.2.",
-          title: "O Partido Socialista Italiano e as expectativas revolucionárias",
-          content: `O Partido Socialista Italiano experimentou crescimento eleitoral e organizacional.
-
-A Revolução Russa de 1917 exerceu influência sobre setores do movimento socialista europeu.
-
-Para muitos trabalhadores e militantes, a experiência bolchevique demonstrava que uma transformação revolucionária era possível.
-
-Entretanto, o socialismo italiano estava dividido.
-
-Havia reformistas, maximalistas e correntes revolucionárias que discordavam sobre os objetivos e os métodos da transformação política.
-
-Os maximalistas defendiam uma perspectiva revolucionária, mas nem sempre possuíam uma estratégia operacional coerente para a conquista do poder.
-
-Os reformistas, por sua vez, procuravam ampliar conquistas sociais e políticas por meio da organização sindical e parlamentar.
-
-A divisão dificultou a construção de uma direção unificada diante da radicalização social.`
+          "number": "4.2.",
+          "title": "O Partido Socialista Italiano e as expectativas revolucionárias",
+          "content": "O Partido Socialista Italiano experimentou crescimento eleitoral e organizacional.\n\nA Revolução Russa de 1917 exerceu influência sobre setores do movimento socialista europeu.\n\nPara muitos trabalhadores e militantes, a experiência bolchevique demonstrava que uma transformação revolucionária era possível.\n\nEntretanto, o socialismo italiano estava dividido.\n\nHavia reformistas, maximalistas e correntes revolucionárias que discordavam sobre os objetivos e os métodos da transformação política.\n\nOs maximalistas defendiam uma perspectiva revolucionária, mas nem sempre possuíam uma estratégia operacional coerente para a conquista do poder.\n\nOs reformistas, por sua vez, procuravam ampliar conquistas sociais e políticas por meio da organização sindical e parlamentar.\n\nA divisão dificultou a construção de uma direção unificada diante da radicalização social."
         },
         {
-          number: "4.3.",
-          title: "A ocupação das fábricas",
-          content: `Em setembro de 1920, o conflito entre trabalhadores e empresários atingiu um momento decisivo.
-
-Após disputas trabalhistas, greves e ameaças de fechamento de fábricas, trabalhadores de diferentes regiões ocuparam estabelecimentos industriais.
-
-A ocupação das fábricas atingiu especialmente os centros industriais do Norte.
-
-Os trabalhadores organizaram vigilância, manutenção da produção e formas de administração coletiva.
-
-A experiência produziu grande preocupação entre empresários e proprietários.
-
-Parte das elites econômicas passou a considerar o movimento operário uma ameaça à propriedade privada e à ordem social.
-
-Entretanto, as ocupações não produziram uma insurreição nacional coordenada.
-
-A Confederação Geral do Trabalho e os dirigentes socialistas negociaram o encerramento do conflito, obtendo determinadas concessões trabalhistas.
-
-O movimento foi desmobilizado sem uma transformação revolucionária do Estado.`
+          "number": "4.3.",
+          "title": "A ocupação das fábricas",
+          "content": "Em setembro de 1920, o conflito entre trabalhadores e empresários atingiu um momento decisivo.\n\nApós disputas trabalhistas, greves e ameaças de fechamento de fábricas, trabalhadores de diferentes regiões ocuparam estabelecimentos industriais.\n\nA ocupação das fábricas atingiu especialmente os centros industriais do Norte.\n\nOs trabalhadores organizaram vigilância, manutenção da produção e formas de administração coletiva.\n\nA experiência produziu grande preocupação entre empresários e proprietários.\n\nParte das elites econômicas passou a considerar o movimento operário uma ameaça à propriedade privada e à ordem social.\n\nEntretanto, as ocupações não produziram uma insurreição nacional coordenada.\n\nA Confederação Geral do Trabalho e os dirigentes socialistas negociaram o encerramento do conflito, obtendo determinadas concessões trabalhistas.\n\nO movimento foi desmobilizado sem uma transformação revolucionária do Estado."
         },
         {
-          number: "4.4.",
-          title: "O medo da revolução e a reação das elites",
-          content: `A radicalização do Biennio Rosso produziu um ambiente de insegurança entre setores das classes proprietárias.
-
-Empresários, proprietários rurais e grupos conservadores passaram a financiar ou apoiar organizações que prometiam combater o socialismo.
-
-O medo da revolução bolchevique teve grande importância na política italiana.
-
-Não era necessário que uma revolução comunista estivesse efetivamente prestes a ocorrer para que sua possibilidade fosse utilizada como argumento político.
-
-A percepção de ameaça foi suficiente para estimular alianças antissocialistas.
-
-Nesse contexto, o fascismo encontrou condições favoráveis para ampliar sua presença.
-
-A violência dos esquadristas seria apresentada por seus apoiadores como instrumento de defesa da propriedade, da ordem e da nação.
-
-Entretanto, a repressão fascista não foi apenas uma reação espontânea ao conflito social.
-
-Ela constituiu uma estratégia organizada de destruição das instituições locais do movimento operário e de eliminação de adversários políticos.`
+          "number": "4.4.",
+          "title": "O medo da revolução e a reação das elites",
+          "content": "A radicalização do Biennio Rosso produziu um ambiente de insegurança entre setores das classes proprietárias.\n\nEmpresários, proprietários rurais e grupos conservadores passaram a financiar ou apoiar organizações que prometiam combater o socialismo.\n\nO medo da revolução bolchevique teve grande importância na política italiana.\n\nNão era necessário que uma revolução comunista estivesse efetivamente prestes a ocorrer para que sua possibilidade fosse utilizada como argumento político.\n\nA percepção de ameaça foi suficiente para estimular alianças antissocialistas.\n\nNesse contexto, o fascismo encontrou condições favoráveis para ampliar sua presença.\n\nA violência dos esquadristas seria apresentada por seus apoiadores como instrumento de defesa da propriedade, da ordem e da nação.\n\nEntretanto, a repressão fascista não foi apenas uma reação espontânea ao conflito social.\n\nEla constituiu uma estratégia organizada de destruição das instituições locais do movimento operário e de eliminação de adversários políticos.\n\nAs greves e ocupações de 1919-1920, examinadas na seção 4, são a matriz social tanto do medo que alimentou o fascismo quanto da organização operária que o resistiu. Nas fábricas ocupadas, mulheres têxteis e metalúrgicos aprenderam formas de ação coletiva que reapareceriam na clandestinidade dos anos 1930 e nas greves de 1943-1944. Gramsci pensou os conselhos de fábrica turinenses como embrião de uma nova hegemonia, e essa experiência está na origem dos Cadernos do cárcere. A Igreja, por sua vez, observou o biênio vermelho com terror do comunismo, e esse medo pesou, uma década depois, na decisão de negociar com Mussolini em Latrão. Sem 1919-1920, nem o antifascismo operário nem a colaboração católica se compreendem O biênio vermelho deixou também uma memória operária de poder possível — conselhos, ocupações, greves gerais — que o regime tentou apagar com a propaganda corporativa e que reapareceu, transformada, nas greves de 1943 e na insurreição de 1945, ligando duas gerações de trabalhadores e trabalhadoras italianos. (GRAMSCI, 1975; CORNER, 2002; POLLARD, 2008)."
         }
       ]
     },
     {
-      number: "5",
-      title: "CAPÍTULO 5 — MUSSOLINI E OS FASCI ITALIANI DI COMBATTIMENTO (1919)",
-      content: "PARTE IV — A FORMAÇÃO DO MOVIMENTO FASCISTA",
-      subsections: [
+      "number": "5",
+      "title": "CAPÍTULO 5 — MUSSOLINI E OS FASCI ITALIANI DI COMBATTIMENTO (1919)",
+      "content": "PARTE IV — A FORMAÇÃO DO MOVIMENTO FASCISTA",
+      "subsections": [
         {
-          number: "5.1.",
-          title: "A trajetória política de Benito Mussolini",
-          content: `Benito Mussolini nasceu em 1883, em Predappio, na região da Romanha.
-
-Sua formação política inicial ocorreu no ambiente do socialismo revolucionário.
-
-Durante sua trajetória como militante socialista, aproximou-se de correntes radicais e tornou-se conhecido por sua atuação jornalística.
-
-Em 1912, assumiu a direção do jornal socialista Avanti!, uma das principais publicações do Partido Socialista Italiano.
-
-Sua posição favorável à intervenção italiana na Primeira Guerra Mundial provocou um conflito com a direção partidária.
-
-Expulso do partido, Mussolini passou a construir uma nova identidade política.
-
-O nacionalismo, a experiência militar, a crítica ao parlamentarismo e a valorização da ação direta tornaram-se elementos centrais de sua trajetória.
-
-A transformação de Mussolini não pode ser explicada apenas como uma mudança oportunista de opinião.
-
-Sua trajetória revela a passagem de um socialismo revolucionário de orientação internacionalista para uma política nacionalista que procurava combinar mobilização de massas, autoridade e violência.`
+          "number": "5.1.",
+          "title": "A trajetória política de Benito Mussolini",
+          "content": "Benito Mussolini nasceu em 1883, em Predappio, na região da Romanha.\n\nSua formação política inicial ocorreu no ambiente do socialismo revolucionário.\n\nDurante sua trajetória como militante socialista, aproximou-se de correntes radicais e tornou-se conhecido por sua atuação jornalística.\n\nEm 1912, assumiu a direção do jornal socialista Avanti!, uma das principais publicações do Partido Socialista Italiano.\n\nSua posição favorável à intervenção italiana na Primeira Guerra Mundial provocou um conflito com a direção partidária.\n\nExpulso do partido, Mussolini passou a construir uma nova identidade política.\n\nO nacionalismo, a experiência militar, a crítica ao parlamentarismo e a valorização da ação direta tornaram-se elementos centrais de sua trajetória.\n\nA transformação de Mussolini não pode ser explicada apenas como uma mudança oportunista de opinião.\n\nSua trajetória revela a passagem de um socialismo revolucionário de orientação internacionalista para uma política nacionalista que procurava combinar mobilização de massas, autoridade e violência."
         },
         {
-          number: "5.2.",
-          title: "A fundação dos Fasci Italiani di Combattimento",
-          content: `Em 23 de março de 1919, Mussolini reuniu um grupo de antigos intervencionistas, ex-combatentes, nacionalistas e militantes radicais em Milão.
-
-Desse encontro surgiu o movimento dos Fasci Italiani di Combattimento.
-
-O movimento não possuía inicialmente a força eleitoral ou organizacional que alcançaria posteriormente.
-
-Seu programa, conhecido como Programa de San Sepolcro, apresentava propostas heterogêneas.
-
-Entre elas estavam reivindicações republicanas, reformas políticas, ampliação da participação eleitoral, medidas sociais e propostas econômicas de caráter radical.
-
-O documento também valorizava a experiência da guerra e a mobilização nacional.
-
-Essa heterogeneidade revela que o fascismo inicial não possuía ainda uma doutrina completamente estabilizada.
-
-O movimento reunia antigos socialistas, sindicalistas revolucionários, nacionalistas, futuristas, ex-combatentes e setores que rejeitavam a política parlamentar tradicional.
-
-A identidade fascista foi construída durante os anos seguintes, por meio de disputas internas e transformações estratégicas.`
+          "number": "5.2.",
+          "title": "A fundação dos Fasci Italiani di Combattimento",
+          "content": "Em 23 de março de 1919, Mussolini reuniu um grupo de antigos intervencionistas, ex-combatentes, nacionalistas e militantes radicais em Milão.\n\nDesse encontro surgiu o movimento dos Fasci Italiani di Combattimento.\n\nO movimento não possuía inicialmente a força eleitoral ou organizacional que alcançaria posteriormente.\n\nSeu programa, conhecido como Programa de San Sepolcro, apresentava propostas heterogêneas.\n\nEntre elas estavam reivindicações republicanas, reformas políticas, ampliação da participação eleitoral, medidas sociais e propostas econômicas de caráter radical.\n\nO documento também valorizava a experiência da guerra e a mobilização nacional.\n\nEssa heterogeneidade revela que o fascismo inicial não possuía ainda uma doutrina completamente estabilizada.\n\nO movimento reunia antigos socialistas, sindicalistas revolucionários, nacionalistas, futuristas, ex-combatentes e setores que rejeitavam a política parlamentar tradicional.\n\nA identidade fascista foi construída durante os anos seguintes, por meio de disputas internas e transformações estratégicas."
         },
         {
-          number: "5.3.",
-          title: "O fracasso eleitoral de 1919",
-          content: `Nas eleições parlamentares de novembro de 1919, os fascistas tiveram desempenho eleitoral extremamente limitado.
-
-O Partido Socialista Italiano obteve resultados expressivos, assim como outras forças políticas de massas.
-
-O fracasso demonstrou que o fascismo ainda não possuía uma base eleitoral suficientemente ampla.
-
-A situação mudou progressivamente entre 1920 e 1922.
-
-A expansão do esquadrismo, a aproximação com setores proprietários e a crise das instituições liberais permitiram ao movimento crescer por meios que ultrapassavam a competição eleitoral convencional.
-
-A ascensão fascista não pode ser explicada como uma vitória eleitoral espontânea.
-
-O movimento conquistou influência por uma combinação de violência, alianças políticas, apoio econômico, propaganda e participação nas estruturas do Estado.`
+          "number": "5.3.",
+          "title": "O fracasso eleitoral de 1919",
+          "content": "Nas eleições parlamentares de novembro de 1919, os fascistas tiveram desempenho eleitoral extremamente limitado.\n\nO Partido Socialista Italiano obteve resultados expressivos, assim como outras forças políticas de massas.\n\nO fracasso demonstrou que o fascismo ainda não possuía uma base eleitoral suficientemente ampla.\n\nA situação mudou progressivamente entre 1920 e 1922.\n\nA expansão do esquadrismo, a aproximação com setores proprietários e a crise das instituições liberais permitiram ao movimento crescer por meios que ultrapassavam a competição eleitoral convencional.\n\nA ascensão fascista não pode ser explicada como uma vitória eleitoral espontânea.\n\nO movimento conquistou influência por uma combinação de violência, alianças políticas, apoio econômico, propaganda e participação nas estruturas do Estado.\n\nMussolini e os Fasci de 1919, tema da seção 5, nasceram de um campo político no qual também se formavam os seus futuros adversários. O programa de San Sepolcro, com as suas promessas sociais e anticlericais, atraiu ex-socialistas e sindicalistas que depois se dividiriam; Gobetti e Gramsci observavam, de Turim, o mesmo pós-guerra e tiravam conclusões opostas sobre a revolução necessária. A presença de mulheres nos primeiros Fasci, depois apagada pela virada conservadora do regime, lembra que o fascismo das origens foi mais heterogêneo do que a sua imagem oficial posterior. As seções 18 a 20 mostram o que aconteceu com essas possibilidades alternativas: oposição, exílio, prisão ou acomodação Essa heterogeneidade inicial importa porque mostra que o fascismo não nasceu pronto: ele se fez eliminando alternativas internas e externas, e a história dos que foram eliminados — dissidentes fascistas, antifascistas, mulheres afastadas da vida pública — é parte constitutiva da história do regime que se consolidou. (GOBETTI, 1924; DE FELICE, 1965; WILLSON, 2010)."
         }
       ]
     },
     {
-      number: "6",
-      title: "CAPÍTULO 6 — OS CAMISAS-NEGRAS E A VIOLÊNCIA COMO INSTRUMENTO POLÍTICO",
-      content: "PARTE V — O ESQUADRISMO E A DESTRUIÇÃO DA ORGANIZAÇÃO SOCIALISTA",
-      subsections: [
+      "number": "6",
+      "title": "CAPÍTULO 6 — OS CAMISAS-NEGRAS E A VIOLÊNCIA COMO INSTRUMENTO POLÍTICO",
+      "content": "PARTE V — O ESQUADRISMO E A DESTRUIÇÃO DA ORGANIZAÇÃO SOCIALISTA",
+      "subsections": [
         {
-          number: "6.1.",
-          title: "O nascimento do esquadrismo",
-          content: `O esquadrismo constituiu uma das características mais importantes do fascismo italiano.
-
-As squadre fasciste eram grupos paramilitares que utilizavam violência organizada contra adversários políticos.
-
-Seus integrantes ficaram conhecidos como camisas-negras, em referência aos uniformes que se tornaram um dos símbolos do movimento.
-
-As formações esquadristas eram compostas por diferentes grupos sociais.
-
-Entre seus integrantes estavam ex-combatentes, jovens nacionalistas, estudantes, trabalhadores, pequenos proprietários e indivíduos vinculados a redes políticas locais.
-
-A composição variava conforme a região.
-
-Em determinadas áreas, os esquadristas estavam estreitamente associados aos interesses dos proprietários rurais.
-
-Em outras, o movimento possuía vínculos mais amplos com setores urbanos, associações de veteranos e grupos nacionalistas.
-
-A violência fascista não se limitava a confrontos ocasionais.
-
-As squadre organizavam expedições punitivas contra sindicatos, sedes partidárias, cooperativas, jornais e administrações municipais adversárias.`
+          "number": "6.1.",
+          "title": "O nascimento do esquadrismo",
+          "content": "O esquadrismo constituiu uma das características mais importantes do fascismo italiano.\n\nAs squadre fasciste eram grupos paramilitares que utilizavam violência organizada contra adversários políticos.\n\nSeus integrantes ficaram conhecidos como camisas-negras, em referência aos uniformes que se tornaram um dos símbolos do movimento.\n\nAs formações esquadristas eram compostas por diferentes grupos sociais.\n\nEntre seus integrantes estavam ex-combatentes, jovens nacionalistas, estudantes, trabalhadores, pequenos proprietários e indivíduos vinculados a redes políticas locais.\n\nA composição variava conforme a região.\n\nEm determinadas áreas, os esquadristas estavam estreitamente associados aos interesses dos proprietários rurais.\n\nEm outras, o movimento possuía vínculos mais amplos com setores urbanos, associações de veteranos e grupos nacionalistas.\n\nA violência fascista não se limitava a confrontos ocasionais.\n\nAs squadre organizavam expedições punitivas contra sindicatos, sedes partidárias, cooperativas, jornais e administrações municipais adversárias."
         },
         {
-          number: "6.2.",
-          title: "O ataque às organizações dos trabalhadores",
-          content: `O alvo principal da violência esquadrista era frequentemente a infraestrutura organizacional do movimento operário e camponês.
-
-As organizações socialistas possuíam sindicatos, cooperativas, associações culturais, jornais e administrações municipais.
-
-Essas instituições representavam formas concretas de poder social.
-
-Destruí-las significava enfraquecer a capacidade de organização dos trabalhadores e eliminar espaços de resistência política.
-
-Os ataques incluíam invasões de sedes sindicais, destruição de equipamentos, agressões físicas, incêndios e assassinatos.
-
-Em determinadas regiões, a violência era acompanhada por humilhações públicas e coerção destinada a produzir submissão.
-
-O óleo de rícino tornou-se um dos instrumentos simbólicos da violência fascista.
-
-As vítimas eram obrigadas a ingerir a substância, frequentemente como forma de humilhação pública.
-
-A prática demonstrava que a violência fascista possuía dimensões físicas, psicológicas e simbólicas.`
+          "number": "6.2.",
+          "title": "O ataque às organizações dos trabalhadores",
+          "content": "O alvo principal da violência esquadrista era frequentemente a infraestrutura organizacional do movimento operário e camponês.\n\nAs organizações socialistas possuíam sindicatos, cooperativas, associações culturais, jornais e administrações municipais.\n\nEssas instituições representavam formas concretas de poder social.\n\nDestruí-las significava enfraquecer a capacidade de organização dos trabalhadores e eliminar espaços de resistência política.\n\nOs ataques incluíam invasões de sedes sindicais, destruição de equipamentos, agressões físicas, incêndios e assassinatos.\n\nEm determinadas regiões, a violência era acompanhada por humilhações públicas e coerção destinada a produzir submissão.\n\nO óleo de rícino tornou-se um dos instrumentos simbólicos da violência fascista.\n\nAs vítimas eram obrigadas a ingerir a substância, frequentemente como forma de humilhação pública.\n\nA prática demonstrava que a violência fascista possuía dimensões físicas, psicológicas e simbólicas."
         },
         {
-          number: "6.3.",
-          title: "A colaboração de setores proprietários",
-          content: `O crescimento do esquadrismo esteve relacionado à reação de proprietários rurais e empresários diante do movimento operário.
-
-Em diferentes regiões, proprietários financiaram expedições punitivas, forneceram transporte, armas ou recursos materiais aos grupos fascistas.
-
-A relação entre fascismo e elites econômicas, entretanto, não deve ser reduzida à ideia de que Mussolini era simplesmente um instrumento passivo dos empresários.
-
-O movimento possuía dinâmica política própria e apresentava objetivos que nem sempre coincidiam com os interesses dos setores conservadores.
-
-Os proprietários apoiavam a repressão ao socialismo, mas também temiam a instabilidade produzida por um movimento paramilitar que poderia escapar ao controle.
-
-Essa relação entre fascismo e elites tradicionais foi marcada por colaboração e tensão.
-
-Robert Paxton enfatiza justamente a importância dessas alianças para compreender como movimentos fascistas conseguiram abandonar a marginalidade e alcançar o poder.`
+          "number": "6.3.",
+          "title": "A colaboração de setores proprietários",
+          "content": "O crescimento do esquadrismo esteve relacionado à reação de proprietários rurais e empresários diante do movimento operário.\n\nEm diferentes regiões, proprietários financiaram expedições punitivas, forneceram transporte, armas ou recursos materiais aos grupos fascistas.\n\nA relação entre fascismo e elites econômicas, entretanto, não deve ser reduzida à ideia de que Mussolini era simplesmente um instrumento passivo dos empresários.\n\nO movimento possuía dinâmica política própria e apresentava objetivos que nem sempre coincidiam com os interesses dos setores conservadores.\n\nOs proprietários apoiavam a repressão ao socialismo, mas também temiam a instabilidade produzida por um movimento paramilitar que poderia escapar ao controle.\n\nEssa relação entre fascismo e elites tradicionais foi marcada por colaboração e tensão.\n\nRobert Paxton enfatiza justamente a importância dessas alianças para compreender como movimentos fascistas conseguiram abandonar a marginalidade e alcançar o poder."
         },
         {
-          number: "6.4.",
-          title: "A passividade das autoridades",
-          content: `Um elemento fundamental da expansão fascista foi a resposta insuficiente das autoridades públicas.
-
-Em diferentes localidades, policiais, prefeitos, autoridades administrativas e representantes do Estado toleraram ou facilitaram as atividades dos esquadristas.
-
-A repressão estatal contra a violência fascista foi frequentemente seletiva.
-
-Organizações socialistas eram tratadas como ameaças à ordem pública, enquanto grupos fascistas podiam atuar com maior liberdade.
-
-Essa desigualdade de tratamento contribuiu para enfraquecer a confiança nas instituições liberais.
-
-A violência fascista não substituiu imediatamente o Estado. Ela se desenvolveu em relação com setores de suas instituições.
-
-O esquadrismo tornou-se especialmente perigoso porque combinava ação privada armada e tolerância ou colaboração de autoridades públicas.`
+          "number": "6.4.",
+          "title": "A passividade das autoridades",
+          "content": "Um elemento fundamental da expansão fascista foi a resposta insuficiente das autoridades públicas.\n\nEm diferentes localidades, policiais, prefeitos, autoridades administrativas e representantes do Estado toleraram ou facilitaram as atividades dos esquadristas.\n\nA repressão estatal contra a violência fascista foi frequentemente seletiva.\n\nOrganizações socialistas eram tratadas como ameaças à ordem pública, enquanto grupos fascistas podiam atuar com maior liberdade.\n\nEssa desigualdade de tratamento contribuiu para enfraquecer a confiança nas instituições liberais.\n\nA violência fascista não substituiu imediatamente o Estado. Ela se desenvolveu em relação com setores de suas instituições.\n\nO esquadrismo tornou-se especialmente perigoso porque combinava ação privada armada e tolerância ou colaboração de autoridades públicas."
         },
         {
-          number: "6.5.",
-          title: "O fascismo como movimento contrarrevolucionário e revolucionário nacionalista",
-          content: `A classificação do fascismo como movimento contrarrevolucionário é importante, mas insuficiente.
-
-O fascismo combateu violentamente o socialismo e o movimento operário.
-
-Entretanto, também defendia a criação de uma nova ordem nacional e a transformação das instituições existentes.
-
-Seu discurso não era simplesmente restaurador.
-
-O movimento prometia superar a fragmentação política, reorganizar a economia e produzir uma nova comunidade nacional.
-
-Essa combinação de destruição das organizações adversárias e promessa de regeneração nacional constitui uma das características fundamentais do fascismo.`
+          "number": "6.5.",
+          "title": "O fascismo como movimento contrarrevolucionário e revolucionário nacionalista",
+          "content": "A classificação do fascismo como movimento contrarrevolucionário é importante, mas insuficiente.\n\nO fascismo combateu violentamente o socialismo e o movimento operário.\n\nEntretanto, também defendia a criação de uma nova ordem nacional e a transformação das instituições existentes.\n\nSeu discurso não era simplesmente restaurador.\n\nO movimento prometia superar a fragmentação política, reorganizar a economia e produzir uma nova comunidade nacional.\n\nEssa combinação de destruição das organizações adversárias e promessa de regeneração nacional constitui uma das características fundamentais do fascismo.\n\nOs camisas-negras e o esquadrismo, tratados na seção 6, foram a primeira escola de violência política da Itália fascista e a primeira experiência de perseguição para os antifascistas. As squadre queimaram sedes de sindicatos, cooperativas e círculos católicos, agrediram militantes e mulheres de famílias socialistas e impuseram, aldeia a aldeia, o terror que o Estado liberal não conteve. A memória dessa violência fundou identidades antifascistas duradouras e explica por que, em 1943-1945, a guerra civil foi também acerto de contas com vinte anos de impunidade esquadrista. Para a Igreja, as agressões a padres e organizações católicas foram o primeiro sinal de que o fascismo não seria um simples aliado da ordem A violência esquadrista teve também uma dimensão de gênero frequentemente esquecida: mulheres de famílias socialistas e católicas foram agredidas, humilhadas e usadas como instrumento de intimidação dos maridos e filhos, prática que antecipou a disciplina dos corpos que o regime institucionalizaria nos anos seguintes. (PAVONE, 1991; CANALI, 2004; POLLARD, 2008)."
         }
       ]
     },
     {
-      number: "7",
-      title: "CAPÍTULO 7 — A MARCHA SOBRE ROMA E A CAPITULAÇÃO DA MONARQUIA (1922)",
-      content: "PARTE VI — A CONQUISTA DO PODER",
-      subsections: [
+      "number": "7",
+      "title": "CAPÍTULO 7 — A MARCHA SOBRE ROMA E A CAPITULAÇÃO DA MONARQUIA (1922)",
+      "content": "PARTE VI — A CONQUISTA DO PODER",
+      "subsections": [
         {
-          number: "7.1.",
-          title: "A crise política de 1922",
-          content: `Em 1922, a Itália encontrava-se em uma situação de instabilidade política.
-
-Os governos liberais enfrentavam dificuldades para construir maiorias parlamentares duradouras.
-
-A violência fascista havia se expandido por diferentes regiões, e os esquadristas controlavam ou intimidavam autoridades locais.
-
-Mussolini procurava transformar o crescimento do movimento em acesso ao governo nacional.
-
-A estratégia fascista combinava negociação política e ameaça de insurreição.
-
-O movimento não possuía capacidade militar para derrotar sozinho todo o exército italiano.
-
-Entretanto, a ameaça de uma marcha armada sobre Roma produziu forte pressão sobre as instituições.`
+          "number": "7.1.",
+          "title": "A crise política de 1922",
+          "content": "Em 1922, a Itália encontrava-se em uma situação de instabilidade política.\n\nOs governos liberais enfrentavam dificuldades para construir maiorias parlamentares duradouras.\n\nA violência fascista havia se expandido por diferentes regiões, e os esquadristas controlavam ou intimidavam autoridades locais.\n\nMussolini procurava transformar o crescimento do movimento em acesso ao governo nacional.\n\nA estratégia fascista combinava negociação política e ameaça de insurreição.\n\nO movimento não possuía capacidade militar para derrotar sozinho todo o exército italiano.\n\nEntretanto, a ameaça de uma marcha armada sobre Roma produziu forte pressão sobre as instituições."
         },
         {
-          number: "7.2.",
-          title: "O contexto da Marcha sobre Roma",
-          content: `Em outubro de 1922, dirigentes fascistas organizaram uma mobilização de forças paramilitares em direção à capital.
-
-A operação foi coordenada por dirigentes como Italo Balbo, Emilio De Bono, Cesare Maria De Vecchi e Michele Bianchi, conhecidos como quadrunviros.
-
-A Marcha sobre Roma ocorreu entre 27 e 29 de outubro, com a concentração de esquadristas em diferentes pontos do país.
-
-As condições materiais das forças fascistas eram precárias.
-
-Os participantes enfrentavam problemas de abastecimento, organização e coordenação.
-
-O exército regular possuía capacidade militar superior.
-
-A possibilidade de resistência efetiva ao movimento dependia fundamentalmente da decisão das autoridades estatais.`
+          "number": "7.2.",
+          "title": "O contexto da Marcha sobre Roma",
+          "content": "Em outubro de 1922, dirigentes fascistas organizaram uma mobilização de forças paramilitares em direção à capital.\n\nA operação foi coordenada por dirigentes como Italo Balbo, Emilio De Bono, Cesare Maria De Vecchi e Michele Bianchi, conhecidos como quadrunviros.\n\nA Marcha sobre Roma ocorreu entre 27 e 29 de outubro, com a concentração de esquadristas em diferentes pontos do país.\n\nAs condições materiais das forças fascistas eram precárias.\n\nOs participantes enfrentavam problemas de abastecimento, organização e coordenação.\n\nO exército regular possuía capacidade militar superior.\n\nA possibilidade de resistência efetiva ao movimento dependia fundamentalmente da decisão das autoridades estatais."
         },
         {
-          number: "7.3.",
-          title: "A decisão de Vitor Emanuel III",
-          content: `O primeiro-ministro Luigi Facta e outros representantes do governo defenderam a decretação do estado de sítio.
-
-A medida permitiria mobilizar o exército e reprimir a insurreição.
-
-Entretanto, o rei Vitor Emanuel III recusou-se a assinar o decreto.
-
-Essa decisão foi decisiva para a vitória política de Mussolini.
-
-O monarca temia as consequências de uma guerra civil, a divisão das forças armadas e a possibilidade de uma crise ainda maior da monarquia.
-
-Também havia pressões políticas e institucionais favoráveis à formação de um governo que incorporasse os fascistas.
-
-O rei optou por convidar Mussolini para formar um governo.
-
-A decisão não foi uma consequência inevitável dos acontecimentos militares. Foi uma escolha política da monarquia.`
+          "number": "7.3.",
+          "title": "A decisão de Vitor Emanuel III",
+          "content": "O primeiro-ministro Luigi Facta e outros representantes do governo defenderam a decretação do estado de sítio.\n\nA medida permitiria mobilizar o exército e reprimir a insurreição.\n\nEntretanto, o rei Vitor Emanuel III recusou-se a assinar o decreto.\n\nEssa decisão foi decisiva para a vitória política de Mussolini.\n\nO monarca temia as consequências de uma guerra civil, a divisão das forças armadas e a possibilidade de uma crise ainda maior da monarquia.\n\nTambém havia pressões políticas e institucionais favoráveis à formação de um governo que incorporasse os fascistas.\n\nO rei optou por convidar Mussolini para formar um governo.\n\nA decisão não foi uma consequência inevitável dos acontecimentos militares. Foi uma escolha política da monarquia."
         },
         {
-          number: "7.4.",
-          title: "A entrada de Mussolini no governo",
-          content: `Mussolini foi nomeado primeiro-ministro em 30 de outubro de 1922.
-
-A conquista do governo ocorreu por uma combinação de ameaça paramilitar e decisão constitucional do monarca.
-
-Esse aspecto é fundamental para compreender a especificidade da ascensão fascista.
-
-Mussolini não tomou o poder por meio de uma vitória militar convencional, nem conquistou o governo mediante uma maioria eleitoral.
-
-Ele utilizou a ameaça de violência para pressionar as instituições e conseguiu ser incorporado ao governo pela autoridade monárquica.
-
-O novo gabinete incluiu fascistas, nacionalistas, liberais e representantes de outras forças políticas.
-
-A ditadura ainda não estava plenamente estabelecida.
-
-A monarquia, o Parlamento, os partidos e as instituições liberais continuavam formalmente existentes.
-
-A conquista do governo representou o início de uma nova fase, na qual Mussolini procuraria transformar o acesso ao poder em domínio político permanente.`
+          "number": "7.4.",
+          "title": "A entrada de Mussolini no governo",
+          "content": "Mussolini foi nomeado primeiro-ministro em 30 de outubro de 1922.\n\nA conquista do governo ocorreu por uma combinação de ameaça paramilitar e decisão constitucional do monarca.\n\nEsse aspecto é fundamental para compreender a especificidade da ascensão fascista.\n\nMussolini não tomou o poder por meio de uma vitória militar convencional, nem conquistou o governo mediante uma maioria eleitoral.\n\nEle utilizou a ameaça de violência para pressionar as instituições e conseguiu ser incorporado ao governo pela autoridade monárquica.\n\nO novo gabinete incluiu fascistas, nacionalistas, liberais e representantes de outras forças políticas.\n\nA ditadura ainda não estava plenamente estabelecida.\n\nA monarquia, o Parlamento, os partidos e as instituições liberais continuavam formalmente existentes.\n\nA conquista do governo representou o início de uma nova fase, na qual Mussolini procuraria transformar o acesso ao poder em domínio político permanente."
         },
         {
-          number: "7.5.",
-          title: "A Marcha sobre Roma como mito fundador",
-          content: `Posteriormente, o regime transformou a Marcha sobre Roma em um mito fundador.
-
-O acontecimento foi apresentado como demonstração da vontade nacional e da capacidade revolucionária do fascismo.
-
-A narrativa oficial enfatizava a coragem dos camisas-negras e a suposta inevitabilidade da vitória fascista.
-
-Entretanto, a investigação histórica demonstra a importância da decisão monárquica, da colaboração de setores conservadores e da fragilidade das instituições liberais.
-
-A Marcha foi simultaneamente uma mobilização insurrecional, uma operação de intimidação e uma crise institucional resolvida por meio da capitulação política da monarquia.`
+          "number": "7.5.",
+          "title": "A Marcha sobre Roma como mito fundador",
+          "content": "Posteriormente, o regime transformou a Marcha sobre Roma em um mito fundador.\n\nO acontecimento foi apresentado como demonstração da vontade nacional e da capacidade revolucionária do fascismo.\n\nA narrativa oficial enfatizava a coragem dos camisas-negras e a suposta inevitabilidade da vitória fascista.\n\nEntretanto, a investigação histórica demonstra a importância da decisão monárquica, da colaboração de setores conservadores e da fragilidade das instituições liberais.\n\nA Marcha foi simultaneamente uma mobilização insurrecional, uma operação de intimidação e uma crise institucional resolvida por meio da capitulação política da monarquia.\n\nA Marcha sobre Roma, examinada na seção 7, foi um golpe tolerado pelas instituições, e essa origem condicionou todas as oposições posteriores. O rei que não assinou o estado de sítio em 1922 seria o mesmo que recusou demitir Mussolini após o crime Matteotti e que só o afastou em 1943, quando a guerra estava perdida. Os antifascistas aprenderam, assim, a não confiar numa solução vinda da Coroa, enquanto os católicos populares viram o seu partido ser sacrificado nas negociações entre Vaticano e regime. Para as mulheres, a marcha consagrou um imaginário de virilidade guerreira que definiria, por duas décadas, o lugar subordinado que o regime lhes reservava A tolerância institucional diante da marcha ensinou ainda uma lição duradoura à Igreja e às organizações católicas: negociar com o poder de fato parecia mais seguro do que defender a ordem constitucional, cálculo que reapareceria em Latrão e, mais tarde, nas cautelas de Pio XII durante a guerra mundial. (LYTTELTON, 1973; DE FELICE, 1966; DE GRAZIA, 1992)."
         }
       ]
     },
     {
-      number: "8",
-      title: "CAPÍTULO 8 — O GOVERNO MUSSOLINI E A DESTRUIÇÃO PROGRESSIVA DO PLURALISMO",
-      content: "PARTE VII — A TRANSFORMAÇÃO DO GOVERNO EM DITADURA",
-      subsections: [
+      "number": "8",
+      "title": "CAPÍTULO 8 — O GOVERNO MUSSOLINI E A DESTRUIÇÃO PROGRESSIVA DO PLURALISMO",
+      "content": "PARTE VII — A TRANSFORMAÇÃO DO GOVERNO EM DITADURA",
+      "subsections": [
         {
-          number: "8.1.",
-          title: "Os primeiros anos do governo",
-          content: `Entre 1922 e 1924, Mussolini governou em um contexto ainda formalmente parlamentar.
-
-O governo possuía apoio de diferentes forças políticas, e a estrutura constitucional da monarquia continuava funcionando.
-
-Entretanto, o fascismo procurava ampliar seu controle sobre as instituições.
-
-A Milícia Voluntária para a Segurança Nacional foi criada em janeiro de 1923, institucionalizando parte das forças paramilitares fascistas.
-
-A criação da milícia representou uma transformação importante.
-
-Grupos que anteriormente atuavam como organizações armadas do movimento passaram a adquirir reconhecimento estatal.
-
-A violência fascista começou a ser incorporada às estruturas oficiais de poder.`
+          "number": "8.1.",
+          "title": "Os primeiros anos do governo",
+          "content": "Entre 1922 e 1924, Mussolini governou em um contexto ainda formalmente parlamentar.\n\nO governo possuía apoio de diferentes forças políticas, e a estrutura constitucional da monarquia continuava funcionando.\n\nEntretanto, o fascismo procurava ampliar seu controle sobre as instituições.\n\nA Milícia Voluntária para a Segurança Nacional foi criada em janeiro de 1923, institucionalizando parte das forças paramilitares fascistas.\n\nA criação da milícia representou uma transformação importante.\n\nGrupos que anteriormente atuavam como organizações armadas do movimento passaram a adquirir reconhecimento estatal.\n\nA violência fascista começou a ser incorporada às estruturas oficiais de poder."
         },
         {
-          number: "8.2.",
-          title: "A Lei Acerbo",
-          content: `Em 1923, foi aprovada a Lei Acerbo, que alterou o sistema eleitoral.
-
-A legislação estabelecia que a lista mais votada, desde que alcançasse determinado percentual mínimo de votos, receberia dois terços das cadeiras parlamentares.
-
-A mudança favorecia enormemente a lista governamental.
-
-Nas eleições de abril de 1924, a coalizão liderada pelos fascistas conquistou ampla maioria.
-
-O processo eleitoral ocorreu em um ambiente marcado por intimidação, violência e desigualdade política.
-
-A vitória eleitoral não pode ser interpretada como demonstração de competição democrática em condições normais.`
+          "number": "8.2.",
+          "title": "A Lei Acerbo",
+          "content": "Em 1923, foi aprovada a Lei Acerbo, que alterou o sistema eleitoral.\n\nA legislação estabelecia que a lista mais votada, desde que alcançasse determinado percentual mínimo de votos, receberia dois terços das cadeiras parlamentares.\n\nA mudança favorecia enormemente a lista governamental.\n\nNas eleições de abril de 1924, a coalizão liderada pelos fascistas conquistou ampla maioria.\n\nO processo eleitoral ocorreu em um ambiente marcado por intimidação, violência e desigualdade política.\n\nA vitória eleitoral não pode ser interpretada como demonstração de competição democrática em condições normais."
         },
         {
-          number: "8.3.",
-          title: "O assassinato de Giacomo Matteotti",
-          content: `Giacomo Matteotti era deputado socialista e uma das principais figuras da oposição ao fascismo.
-
-Em 30 de maio de 1924, pronunciou um discurso parlamentar denunciando irregularidades, intimidação e violência nas eleições.
-
-Em 10 de junho, foi sequestrado por um grupo de fascistas.
-
-Seu corpo foi encontrado posteriormente.
-
-O assassinato provocou uma crise política profunda.
-
-Matteotti tornou-se símbolo da oposição democrática ao regime.
-
-A responsabilidade política de Mussolini e a relação entre o crime e o ambiente de violência fascista tornaram-se questões centrais da crise.
-
-A investigação histórica demonstrou a participação de integrantes do aparato fascista no assassinato.
-
-A oposição parlamentar reagiu retirando-se da Câmara, em uma estratégia conhecida como Aventino.
-
-Os deputados esperavam que a pressão política e moral levasse o rei a intervir contra Mussolini.
-
-Entretanto, Vitor Emanuel III não tomou essa decisão.`
+          "number": "8.3.",
+          "title": "O assassinato de Giacomo Matteotti",
+          "content": "Giacomo Matteotti era deputado socialista e uma das principais figuras da oposição ao fascismo.\n\nEm 30 de maio de 1924, pronunciou um discurso parlamentar denunciando irregularidades, intimidação e violência nas eleições.\n\nEm 10 de junho, foi sequestrado por um grupo de fascistas.\n\nSeu corpo foi encontrado posteriormente.\n\nO assassinato provocou uma crise política profunda.\n\nMatteotti tornou-se símbolo da oposição democrática ao regime.\n\nA responsabilidade política de Mussolini e a relação entre o crime e o ambiente de violência fascista tornaram-se questões centrais da crise.\n\nA investigação histórica demonstrou a participação de integrantes do aparato fascista no assassinato.\n\nA oposição parlamentar reagiu retirando-se da Câmara, em uma estratégia conhecida como Aventino.\n\nOs deputados esperavam que a pressão política e moral levasse o rei a intervir contra Mussolini.\n\nEntretanto, Vitor Emanuel III não tomou essa decisão."
         },
         {
-          number: "8.4.",
-          title: "O discurso de 3 de janeiro de 1925",
-          content: `Em 3 de janeiro de 1925, Mussolini pronunciou um discurso decisivo no Parlamento.
-
-Assumiu a responsabilidade política pelo ambiente de violência produzido pelo fascismo e anunciou uma ofensiva contra seus adversários.
-
-O discurso é frequentemente considerado um marco da transformação do governo em ditadura aberta.
-
-A partir desse momento, a oposição política foi progressivamente eliminada.
-
-A liberdade de imprensa foi restringida, organizações foram dissolvidas e dirigentes oposicionistas passaram a enfrentar perseguição.
-
-A crise Matteotti não destruiu o fascismo.
-
-Ao contrário, foi utilizada como oportunidade para consolidar a ditadura.`
+          "number": "8.4.",
+          "title": "O discurso de 3 de janeiro de 1925",
+          "content": "Em 3 de janeiro de 1925, Mussolini pronunciou um discurso decisivo no Parlamento.\n\nAssumiu a responsabilidade política pelo ambiente de violência produzido pelo fascismo e anunciou uma ofensiva contra seus adversários.\n\nO discurso é frequentemente considerado um marco da transformação do governo em ditadura aberta.\n\nA partir desse momento, a oposição política foi progressivamente eliminada.\n\nA liberdade de imprensa foi restringida, organizações foram dissolvidas e dirigentes oposicionistas passaram a enfrentar perseguição.\n\nA crise Matteotti não destruiu o fascismo.\n\nAo contrário, foi utilizada como oportunidade para consolidar a ditadura.\n\nO governo Mussolini, a destruição do pluralismo e a crise Matteotti, temas da seção 8, são o ponto de partida direto da seção 18. Foi ali que a oposição parlamentar tentou a sua última cartada no Aventino, que Gramsci e Gobetti formularam as suas leituras do fascismo e que a memória do deputado assassinado se tornou símbolo democrático. Foi também nesse período que o regime começou a desenhar a sua política para as mulheres, afastando-as da vida pública que algumas haviam ensaiado no pós-guerra, e que o Vaticano iniciou a aproximação que levaria a Latrão. A destruição do pluralismo não foi, portanto, um episódio apenas institucional: ela redefiniu quem podia falar, organizar-se e ser reconhecido como cidadão na Itália fascista A crise Matteotti mostrou também que a opinião pública italiana, mesmo sob censura crescente, podia reagir com indignação diante do crime político, fato que o regime registrou e do qual tirou a lição de controlar a imprensa, a memória e os rituais públicos com mão cada vez mais pesada e sistemática. (DE FELICE, 1966; BOBBIO, 1986; KERTZER, 2014)."
         }
       ]
     },
     {
-      number: "9",
-      title: "CAPÍTULO 9 — A DESTRUIÇÃO JURÍDICA DO ESTADO LIBERAL (1925–1926)",
-      content: "PARTE VIII — AS LEIS FASCISTÍSSIMAS E A CONSTRUÇÃO DO ESTADO DE PARTIDO ÚNICO",
-      subsections: [
+      "number": "9",
+      "title": "CAPÍTULO 9 — A DESTRUIÇÃO JURÍDICA DO ESTADO LIBERAL (1925–1926)",
+      "content": "PARTE VIII — AS LEIS FASCISTÍSSIMAS E A CONSTRUÇÃO DO ESTADO DE PARTIDO ÚNICO",
+      "subsections": [
         {
-          number: "9.1.",
-          title: "A transformação institucional",
-          content: `Entre 1925 e 1926, o regime aprovou um conjunto de medidas legislativas que transformou profundamente a estrutura política italiana.
-
-Essas medidas ficaram conhecidas como Leis Fascistíssimas.
-
-A legislação fortaleceu o chefe de governo, restringiu a liberdade de associação, limitou a imprensa, reorganizou a administração local e eliminou progressivamente a competição partidária.
-
-O objetivo não era apenas impedir a oposição parlamentar.
-
-Tratava-se de transformar a própria natureza do Estado.`
+          "number": "9.1.",
+          "title": "A transformação institucional",
+          "content": "Entre 1925 e 1926, o regime aprovou um conjunto de medidas legislativas que transformou profundamente a estrutura política italiana.\n\nEssas medidas ficaram conhecidas como Leis Fascistíssimas.\n\nA legislação fortaleceu o chefe de governo, restringiu a liberdade de associação, limitou a imprensa, reorganizou a administração local e eliminou progressivamente a competição partidária.\n\nO objetivo não era apenas impedir a oposição parlamentar.\n\nTratava-se de transformar a própria natureza do Estado."
         },
         {
-          number: "9.2.",
-          title: "A Lei de 24 de dezembro de 1925",
-          content: `A Lei nº 2263, de 24 de dezembro de 1925, estabeleceu as atribuições e prerrogativas do chefe do governo.
-
-A legislação reforçou a posição de Mussolini na estrutura executiva e subordinou a organização ministerial à sua autoridade.
-
-O chefe do governo passou a ocupar uma posição institucional muito mais poderosa.
-
-O Parlamento perdeu capacidade de controlar politicamente o Executivo.
-
-A mudança contribuiu para a formação de uma estrutura autoritária na qual o governo dependia cada vez menos da confiança parlamentar.`
+          "number": "9.2.",
+          "title": "A Lei de 24 de dezembro de 1925",
+          "content": "A Lei nº 2263, de 24 de dezembro de 1925, estabeleceu as atribuições e prerrogativas do chefe do governo.\n\nA legislação reforçou a posição de Mussolini na estrutura executiva e subordinou a organização ministerial à sua autoridade.\n\nO chefe do governo passou a ocupar uma posição institucional muito mais poderosa.\n\nO Parlamento perdeu capacidade de controlar politicamente o Executivo.\n\nA mudança contribuiu para a formação de uma estrutura autoritária na qual o governo dependia cada vez menos da confiança parlamentar."
         },
         {
-          number: "9.3.",
-          title: "A legislação sobre associações e imprensa",
-          content: `A legislação de novembro de 1925 ampliou o controle estatal sobre associações e organizações políticas.
-
-Em 1925 e 1926, a liberdade de imprensa também sofreu restrições crescentes.
-
-Os jornais oposicionistas foram submetidos a censura, suspensão ou fechamento.
-
-A imprensa deixou de funcionar como espaço independente de crítica política.
-
-O regime procurou estabelecer um sistema de comunicação subordinado às prioridades do Estado fascista.`
+          "number": "9.3.",
+          "title": "A legislação sobre associações e imprensa",
+          "content": "A legislação de novembro de 1925 ampliou o controle estatal sobre associações e organizações políticas.\n\nEm 1925 e 1926, a liberdade de imprensa também sofreu restrições crescentes.\n\nOs jornais oposicionistas foram submetidos a censura, suspensão ou fechamento.\n\nA imprensa deixou de funcionar como espaço independente de crítica política.\n\nO regime procurou estabelecer um sistema de comunicação subordinado às prioridades do Estado fascista."
         },
         {
-          number: "9.4.",
-          title: "A dissolução dos partidos adversários",
-          content: `Em novembro de 1926, novas medidas foram adotadas contra os partidos políticos.
-
-As organizações consideradas contrárias ao regime foram dissolvidas.
-
-A oposição parlamentar perdeu seus espaços institucionais.
-
-O Partido Nacional Fascista tornou-se a única organização partidária legal com capacidade efetiva de atuação política nacional.
-
-A ditadura de partido único estava consolidada.`
+          "number": "9.4.",
+          "title": "A dissolução dos partidos adversários",
+          "content": "Em novembro de 1926, novas medidas foram adotadas contra os partidos políticos.\n\nAs organizações consideradas contrárias ao regime foram dissolvidas.\n\nA oposição parlamentar perdeu seus espaços institucionais.\n\nO Partido Nacional Fascista tornou-se a única organização partidária legal com capacidade efetiva de atuação política nacional.\n\nA ditadura de partido único estava consolidada."
         },
         {
-          number: "9.5.",
-          title: "O Tribunal Especial e a repressão política",
-          content: `O regime criou mecanismos judiciais e policiais destinados a reprimir adversários políticos.
-
-O Tribunal Especial para a Defesa do Estado foi estabelecido em 1926.
-
-A polícia política, conhecida como OVRA, desenvolveu posteriormente uma estrutura de vigilância e repressão.
-
-A repressão fascista incluiu prisão, confinamento interno, exílio, vigilância e perseguição de opositores.
-
-O sistema não atingiu a escala industrial de extermínio posteriormente associada ao nazismo e ao stalinismo, mas foi fundamental para a manutenção da ditadura.
-
-A violência deixou de ser apenas uma atividade de milícias de movimento e passou a integrar de maneira institucionalizada o funcionamento do Estado.`
+          "number": "9.5.",
+          "title": "O Tribunal Especial e a repressão política",
+          "content": "O regime criou mecanismos judiciais e policiais destinados a reprimir adversários políticos.\n\nO Tribunal Especial para a Defesa do Estado foi estabelecido em 1926.\n\nA polícia política, conhecida como OVRA, desenvolveu posteriormente uma estrutura de vigilância e repressão.\n\nA repressão fascista incluiu prisão, confinamento interno, exílio, vigilância e perseguição de opositores.\n\nO sistema não atingiu a escala industrial de extermínio posteriormente associada ao nazismo e ao stalinismo, mas foi fundamental para a manutenção da ditadura.\n\nA violência deixou de ser apenas uma atividade de milícias de movimento e passou a integrar de maneira institucionalizada o funcionamento do Estado.\n\nA destruição jurídica de 1925-1926, tratada na seção 9, criou o quadro legal dentro do qual antifascistas, mulheres e Igreja viveriam por quase vinte anos. As leis excepcionais, o Tribunal Especial e o confino definiram o custo da oposição; a legislação sobre o trabalho e a família definiu o estatuto subordinado das mulheres; e a expectativa de uma concordata definiu a estratégia vaticana de preservar espaços institucionais. Compreender a repressão legal é indispensável para não romantizar nem o consenso nem a resistência: quem aderiu às organizações do regime fê-lo num país onde a alternativa organizada era ilegal, e quem resistiu fê-lo sabendo o preço fixado por essas leis O quadro jurídico da ditadura atingiu ainda a vida íntima: casamento, filiação, trabalho e reprodução passaram a ser regulados em função do Estado, de modo que a fronteira entre público e privado, que o liberalismo tentara proteger, foi deliberadamente apagada pelo projeto totalitário fascista. (AQUARONE, 1965; CANALI, 2004; CORNER, 2002)."
         }
       ]
     },
     {
-      number: "10",
-      title: "CAPÍTULO 10 — A DOUTRINA DO FASCISMO: NAÇÃO, ESTADO E SUBORDINAÇÃO DO INDIVÍDUO",
-      content: "PARTE IX — A DOUTRINA FASCISTA E A CONCEPÇÃO TOTALITÁRIA DO ESTADO",
-      subsections: [
+      "number": "10",
+      "title": "CAPÍTULO 10 — A DOUTRINA DO FASCISMO: NAÇÃO, ESTADO E SUBORDINAÇÃO DO INDIVÍDUO",
+      "content": "PARTE IX — A DOUTRINA FASCISTA E A CONCEPÇÃO TOTALITÁRIA DO ESTADO",
+      "subsections": [
         {
-          number: "10.1.",
-          title: "A construção de uma doutrina oficial",
-          content: `Durante os primeiros anos do movimento, o fascismo apresentou um conjunto heterogêneo de propostas.
-
-Com a consolidação do regime, tornou-se necessário elaborar uma doutrina capaz de conferir unidade intelectual e legitimidade histórica ao novo sistema político.
-
-Em 1932, foi publicada na Enciclopedia Italiana a entrada conhecida como La Dottrina del Fascismo.
-
-O texto foi associado a Benito Mussolini e Giovanni Gentile.
-
-A contribuição de Gentile foi especialmente importante para a formulação filosófica do Estado fascista.
-
-Giovanni Gentile era um filósofo idealista que defendia uma concepção do Estado como expressão superior da vida ética coletiva.
-
-Sua filosofia foi utilizada para sustentar uma visão na qual o indivíduo não poderia ser compreendido independentemente da comunidade política.
-
-A nação e o Estado eram apresentados como realidades superiores aos interesses particulares.`
+          "number": "10.1.",
+          "title": "A construção de uma doutrina oficial",
+          "content": "Durante os primeiros anos do movimento, o fascismo apresentou um conjunto heterogêneo de propostas.\n\nCom a consolidação do regime, tornou-se necessário elaborar uma doutrina capaz de conferir unidade intelectual e legitimidade histórica ao novo sistema político.\n\nEm 1932, foi publicada na Enciclopedia Italiana a entrada conhecida como La Dottrina del Fascismo.\n\nO texto foi associado a Benito Mussolini e Giovanni Gentile.\n\nA contribuição de Gentile foi especialmente importante para a formulação filosófica do Estado fascista.\n\nGiovanni Gentile era um filósofo idealista que defendia uma concepção do Estado como expressão superior da vida ética coletiva.\n\nSua filosofia foi utilizada para sustentar uma visão na qual o indivíduo não poderia ser compreendido independentemente da comunidade política.\n\nA nação e o Estado eram apresentados como realidades superiores aos interesses particulares."
         },
         {
-          number: "10.2.",
-          title: "O Estado como princípio de organização total",
-          content: `A doutrina fascista rejeitava a concepção liberal de Estado limitado.
-
-Para o liberalismo político, a existência de direitos individuais, instituições representativas e limites constitucionais deveria impedir a concentração absoluta do poder.
-
-O fascismo considerava essa concepção uma expressão da fragmentação individualista da sociedade.
-
-A política deveria reorganizar a vida coletiva em torno de uma unidade nacional.
-
-O Estado não seria apenas um árbitro entre interesses particulares.
-
-Ele deveria constituir o princípio organizador da sociedade.
-
-A célebre formulação segundo a qual, para o fascismo, tudo está no Estado expressa essa concepção.
-
-Entretanto, é necessário observar que a prática institucional do regime não alcançou controle absoluto sobre todas as dimensões da sociedade.
-
-A monarquia, a Igreja Católica, as elites econômicas e determinadas estruturas tradicionais conservaram espaços próprios.
-
-O projeto totalitário deve ser analisado em relação à sua ambição de controle, e não confundido automaticamente com a realização completa desse controle.`
+          "number": "10.2.",
+          "title": "O Estado como princípio de organização total",
+          "content": "A doutrina fascista rejeitava a concepção liberal de Estado limitado.\n\nPara o liberalismo político, a existência de direitos individuais, instituições representativas e limites constitucionais deveria impedir a concentração absoluta do poder.\n\nO fascismo considerava essa concepção uma expressão da fragmentação individualista da sociedade.\n\nA política deveria reorganizar a vida coletiva em torno de uma unidade nacional.\n\nO Estado não seria apenas um árbitro entre interesses particulares.\n\nEle deveria constituir o princípio organizador da sociedade.\n\nA célebre formulação segundo a qual, para o fascismo, tudo está no Estado expressa essa concepção.\n\nEntretanto, é necessário observar que a prática institucional do regime não alcançou controle absoluto sobre todas as dimensões da sociedade.\n\nA monarquia, a Igreja Católica, as elites econômicas e determinadas estruturas tradicionais conservaram espaços próprios.\n\nO projeto totalitário deve ser analisado em relação à sua ambição de controle, e não confundido automaticamente com a realização completa desse controle."
         },
         {
-          number: "10.3.",
-          title: "A rejeição do liberalismo e do socialismo",
-          content: `O fascismo rejeitava tanto o liberalismo quanto o marxismo.
-
-Do liberalismo, criticava o individualismo, o parlamentarismo e a limitação constitucional da autoridade estatal.
-
-Do socialismo marxista, rejeitava a luta de classes, o internacionalismo proletário e a concepção materialista da história.
-
-A alternativa fascista era a organização da sociedade como comunidade nacional hierárquica.
-
-Os conflitos de classe deveriam ser subordinados à unidade nacional.
-
-Os trabalhadores e empresários não deveriam atuar como forças políticas independentes.
-
-Ambos seriam incorporados a instituições controladas pelo Estado.
-
-Essa concepção seria desenvolvida por meio do corporativismo.`
+          "number": "10.3.",
+          "title": "A rejeição do liberalismo e do socialismo",
+          "content": "O fascismo rejeitava tanto o liberalismo quanto o marxismo.\n\nDo liberalismo, criticava o individualismo, o parlamentarismo e a limitação constitucional da autoridade estatal.\n\nDo socialismo marxista, rejeitava a luta de classes, o internacionalismo proletário e a concepção materialista da história.\n\nA alternativa fascista era a organização da sociedade como comunidade nacional hierárquica.\n\nOs conflitos de classe deveriam ser subordinados à unidade nacional.\n\nOs trabalhadores e empresários não deveriam atuar como forças políticas independentes.\n\nAmbos seriam incorporados a instituições controladas pelo Estado.\n\nEssa concepção seria desenvolvida por meio do corporativismo.\n\nA doutrina fascista, examinada na seção 10, pretendia ser uma fé total, e é contra essa pretensão que se medem as três histórias aqui acrescentadas. O antifascismo de Gramsci, Gobetti e Rosselli foi, também, uma disputa de doutrinas sobre o que a Itália devia ser; a política de gênero foi a tradução doméstica da doutrina, com a mãe prolífica como figura da nação regenerada; e o conflito com a Igreja nasceu de duas doutrinas incompatíveis sobre a origem da autoridade e o destino do homem. Emilio Gentile mostrou que o fascismo se apresentou como religião política: as seções 18 a 20 mostram quem recusou essa religião, quem foi mobilizado por ela e quem, como a Igreja, lhe disputou os fiéis A doutrina, contudo, nunca foi um bloco coerente: ela mudou com as alianças, com a guerra e com as necessidades da propaganda, e os opositores souberam explorar essas contradições, da promessa social das origens ao racismo tardio, para mostrar a distância entre o fascismo proclamado e o praticado. (GENTILE, 2002; GENTILE, 2008; FATTORINI, 2007)."
         }
       ]
     },
     {
-      number: "11",
-      title: "CAPÍTULO 11 — A CARTA DEL LAVORO E O ESTADO CORPORATIVO",
-      content: "PARTE X — O CORPORATIVISMO E A DESTRUIÇÃO DO SINDICALISMO LIVRE",
-      subsections: [
+      "number": "11",
+      "title": "CAPÍTULO 11 — A CARTA DEL LAVORO E O ESTADO CORPORATIVO",
+      "content": "PARTE X — O CORPORATIVISMO E A DESTRUIÇÃO DO SINDICALISMO LIVRE",
+      "subsections": [
         {
-          number: "11.1.",
-          title: "A origem do corporativismo fascista",
-          content: `O corporativismo foi apresentado pelo regime como alternativa ao liberalismo econômico e ao socialismo.
-
-A doutrina sustentava que os conflitos entre trabalhadores e empresários deveriam ser resolvidos por instituições que representassem os diferentes setores da produção.
-
-O Estado ocuparia a posição de autoridade superior, responsável por coordenar os interesses econômicos e garantir a unidade nacional.
-
-Na prática, o corporativismo fascista eliminou a autonomia das organizações de trabalhadores e subordinou a representação sindical ao regime.
-
-A promessa de harmonia social foi acompanhada pela destruição das formas independentes de organização operária.`
+          "number": "11.1.",
+          "title": "A origem do corporativismo fascista",
+          "content": "O corporativismo foi apresentado pelo regime como alternativa ao liberalismo econômico e ao socialismo.\n\nA doutrina sustentava que os conflitos entre trabalhadores e empresários deveriam ser resolvidos por instituições que representassem os diferentes setores da produção.\n\nO Estado ocuparia a posição de autoridade superior, responsável por coordenar os interesses econômicos e garantir a unidade nacional.\n\nNa prática, o corporativismo fascista eliminou a autonomia das organizações de trabalhadores e subordinou a representação sindical ao regime.\n\nA promessa de harmonia social foi acompanhada pela destruição das formas independentes de organização operária."
         },
         {
-          number: "11.2.",
-          title: "A Lei Rocco de 1926",
-          content: `A legislação sindical de 1926, associada ao ministro Alfredo Rocco, estabeleceu um sistema de reconhecimento jurídico de organizações sindicais controladas pelo Estado.
-
-A legislação reconhecia determinadas organizações como representantes oficiais das categorias profissionais.
-
-A greve e o locaute foram proibidos.
-
-Os conflitos trabalhistas passaram a ser submetidos a mecanismos institucionais de arbitragem e controle.
-
-O resultado foi a eliminação da liberdade sindical independente.
-
-Os trabalhadores perderam a possibilidade de organizar livremente sindicatos capazes de disputar condições de trabalho sem subordinação ao regime.`
+          "number": "11.2.",
+          "title": "A Lei Rocco de 1926",
+          "content": "A legislação sindical de 1926, associada ao ministro Alfredo Rocco, estabeleceu um sistema de reconhecimento jurídico de organizações sindicais controladas pelo Estado.\n\nA legislação reconhecia determinadas organizações como representantes oficiais das categorias profissionais.\n\nA greve e o locaute foram proibidos.\n\nOs conflitos trabalhistas passaram a ser submetidos a mecanismos institucionais de arbitragem e controle.\n\nO resultado foi a eliminação da liberdade sindical independente.\n\nOs trabalhadores perderam a possibilidade de organizar livremente sindicatos capazes de disputar condições de trabalho sem subordinação ao regime."
         },
         {
-          number: "11.3.",
-          title: "A Carta del Lavoro de 1927",
-          content: `Em 21 de abril de 1927, o Grande Conselho do Fascismo aprovou a Carta del Lavoro.
-
-O documento estabelecia princípios fundamentais do Estado corporativo.
-
-A Carta apresentava o trabalho como dever social e subordinava sua proteção aos interesses da nação.
-
-O indivíduo deveria participar da economia por meio de organizações reconhecidas pelo Estado.
-
-A concepção corporativa procurava substituir o conflito entre classes por uma estrutura hierárquica de colaboração.
-
-Entretanto, essa colaboração não ocorria em condições de igualdade.
-
-O Estado fascista controlava as organizações sindicais e definia os limites da representação.`
+          "number": "11.3.",
+          "title": "A Carta del Lavoro de 1927",
+          "content": "Em 21 de abril de 1927, o Grande Conselho do Fascismo aprovou a Carta del Lavoro.\n\nO documento estabelecia princípios fundamentais do Estado corporativo.\n\nA Carta apresentava o trabalho como dever social e subordinava sua proteção aos interesses da nação.\n\nO indivíduo deveria participar da economia por meio de organizações reconhecidas pelo Estado.\n\nA concepção corporativa procurava substituir o conflito entre classes por uma estrutura hierárquica de colaboração.\n\nEntretanto, essa colaboração não ocorria em condições de igualdade.\n\nO Estado fascista controlava as organizações sindicais e definia os limites da representação."
         },
         {
-          number: "11.4.",
-          title: "A criação das corporações",
-          content: `A estrutura corporativa foi desenvolvida progressivamente.
-
-Em 1934, as corporações foram organizadas como instituições destinadas a reunir representantes de diferentes setores da produção.
-
-Em 1939, a Câmara dos Deputados foi substituída pela Câmara dos Fasci e das Corporações.
-
-A mudança expressava o projeto de substituir a representação parlamentar territorial por uma representação corporativa vinculada à organização econômica e política do regime.
-
-Entretanto, a influência efetiva das corporações sobre a economia foi limitada.
-
-As decisões fundamentais continuaram concentradas no governo, nos ministérios, nas grandes empresas e nas estruturas partidárias.
-
-O corporativismo possuía enorme importância ideológica e simbólica, mas sua realização prática foi desigual.`
+          "number": "11.4.",
+          "title": "A criação das corporações",
+          "content": "A estrutura corporativa foi desenvolvida progressivamente.\n\nEm 1934, as corporações foram organizadas como instituições destinadas a reunir representantes de diferentes setores da produção.\n\nEm 1939, a Câmara dos Deputados foi substituída pela Câmara dos Fasci e das Corporações.\n\nA mudança expressava o projeto de substituir a representação parlamentar territorial por uma representação corporativa vinculada à organização econômica e política do regime.\n\nEntretanto, a influência efetiva das corporações sobre a economia foi limitada.\n\nAs decisões fundamentais continuaram concentradas no governo, nos ministérios, nas grandes empresas e nas estruturas partidárias.\n\nO corporativismo possuía enorme importância ideológica e simbólica, mas sua realização prática foi desigual."
         },
         {
-          number: "11.5.",
-          title: "O corporativismo como instrumento de controle social",
-          content: `A função histórica do corporativismo fascista não deve ser avaliada apenas pela quantidade de instituições criadas.
-
-É necessário analisar sua relação com o poder.
-
-O sistema destruiu a autonomia sindical e eliminou a possibilidade de conflito trabalhista independente.
-
-A organização econômica passou a funcionar sob tutela estatal.
-
-O discurso da harmonia nacional serviu para justificar a subordinação dos trabalhadores e a preservação de hierarquias sociais.
-
-O corporativismo não eliminou as desigualdades entre empresários e trabalhadores.
-
-Ele eliminou ou restringiu os mecanismos independentes pelos quais os trabalhadores poderiam contestá-las.`
+          "number": "11.5.",
+          "title": "O corporativismo como instrumento de controle social",
+          "content": "A função histórica do corporativismo fascista não deve ser avaliada apenas pela quantidade de instituições criadas.\n\nÉ necessário analisar sua relação com o poder.\n\nO sistema destruiu a autonomia sindical e eliminou a possibilidade de conflito trabalhista independente.\n\nA organização econômica passou a funcionar sob tutela estatal.\n\nO discurso da harmonia nacional serviu para justificar a subordinação dos trabalhadores e a preservação de hierarquias sociais.\n\nO corporativismo não eliminou as desigualdades entre empresários e trabalhadores.\n\nEle eliminou ou restringiu os mecanismos independentes pelos quais os trabalhadores poderiam contestá-las.\n\nA Carta del Lavoro e o corporativismo, temas da seção 11, prometeram superar a luta de classes integrando trabalhadores e patrões no Estado. Para os antifascistas operários, o corporativismo significou a destruição dos sindicatos livres e a vigilância sobre as fábricas, contra a qual a clandestinidade comunista e socialista se organizou. Para as mulheres trabalhadoras, ele significou salários inferiores legitimados e organizações que as enquadravam sem lhes dar poder. E para a Igreja, a doutrina social católica — da Rerum Novarum à Quadragesimo Anno — ofereceu uma linguagem corporativa própria, que ora convergiu com a fascista, ora lhe disputou a representação dos trabalhadores católicos O corporativismo foi também uma escola de enquadramento para milhões de italianos comuns, que aprenderam nas organizações do regime a linguagem da colaboração entre classes; desfazer esse aprendizado, depois de 1945, foi uma das tarefas mais lentas da reconstrução democrática e sindical italiana. (DE GRAZIA, 1992; CORNER, 2002; POLLARD, 2008)."
         }
       ]
     },
     {
-      number: "12",
-      title: "CAPÍTULO 12 — A RELIGIÃO POLÍTICA FASCISTA",
-      content: "PARTE XI — A SACRALIZAÇÃO DA POLÍTICA E O CULTO AO DUCE",
-      subsections: [
+      "number": "12",
+      "title": "CAPÍTULO 12 — A RELIGIÃO POLÍTICA FASCISTA",
+      "content": "PARTE XI — A SACRALIZAÇÃO DA POLÍTICA E O CULTO AO DUCE",
+      "subsections": [
         {
-          number: "12.1.",
-          title: "A política como experiência de fé coletiva",
-          content: `Uma das contribuições mais importantes de Emilio Gentile para a historiografia do fascismo consiste na análise da sacralização da política.
-
-Segundo sua interpretação, o fascismo procurou transformar a política em uma experiência de devoção coletiva.
-
-A nação, o Estado, o partido e o líder passaram a ser representados por símbolos, rituais e narrativas de caráter sagrado.
-
-A comunidade fascista deveria desenvolver uma identidade emocional que ultrapassasse a adesão racional a um programa político.
-
-O pertencimento ao movimento deveria representar uma forma de compromisso existencial.
-
-O fascismo procurava construir uma nova civilização política.`
+          "number": "12.1.",
+          "title": "A política como experiência de fé coletiva",
+          "content": "Uma das contribuições mais importantes de Emilio Gentile para a historiografia do fascismo consiste na análise da sacralização da política.\n\nSegundo sua interpretação, o fascismo procurou transformar a política em uma experiência de devoção coletiva.\n\nA nação, o Estado, o partido e o líder passaram a ser representados por símbolos, rituais e narrativas de caráter sagrado.\n\nA comunidade fascista deveria desenvolver uma identidade emocional que ultrapassasse a adesão racional a um programa político.\n\nO pertencimento ao movimento deveria representar uma forma de compromisso existencial.\n\nO fascismo procurava construir uma nova civilização política."
         },
         {
-          number: "12.2.",
-          title: "Os rituais fascistas",
-          content: `As cerimônias públicas desempenharam papel importante na construção dessa identidade.
-
-Uniformes, bandeiras, hinos, desfiles, juramentos e comemorações históricas foram utilizados para produzir unidade simbólica.
-
-As organizações juvenis e as instituições do partido procuravam formar indivíduos identificados com os valores do regime.
-
-A política passou a ocupar espaços da vida cotidiana.
-
-O calendário fascista, as comemorações oficiais e os rituais de homenagem aos mortos procuravam construir uma memória coletiva.
-
-A experiência política deveria ser vivida como participação em uma comunidade histórica destinada à grandeza nacional.`
+          "number": "12.2.",
+          "title": "Os rituais fascistas",
+          "content": "As cerimônias públicas desempenharam papel importante na construção dessa identidade.\n\nUniformes, bandeiras, hinos, desfiles, juramentos e comemorações históricas foram utilizados para produzir unidade simbólica.\n\nAs organizações juvenis e as instituições do partido procuravam formar indivíduos identificados com os valores do regime.\n\nA política passou a ocupar espaços da vida cotidiana.\n\nO calendário fascista, as comemorações oficiais e os rituais de homenagem aos mortos procuravam construir uma memória coletiva.\n\nA experiência política deveria ser vivida como participação em uma comunidade histórica destinada à grandeza nacional."
         },
         {
-          number: "12.3.",
-          title: "O culto ao líder",
-          content: `Mussolini tornou-se o centro simbólico do regime.
-
-O título Duce foi associado à ideia de comando, liderança e unidade nacional.
-
-A propaganda apresentava Mussolini como dirigente incansável, capaz de compreender as necessidades da nação e conduzi-la à grandeza.
-
-Sua imagem foi difundida em jornais, cartazes, fotografias, monumentos e cerimônias públicas.
-
-O culto ao líder possuía uma função política concreta.
-
-Ao identificar a nação com Mussolini, o regime procurava transformar a crítica ao governante em uma forma de oposição à própria comunidade nacional.
-
-A personalização da autoridade reduzia a possibilidade de distinguir o interesse público das decisões do dirigente.`
+          "number": "12.3.",
+          "title": "O culto ao líder",
+          "content": "Mussolini tornou-se o centro simbólico do regime.\n\nO título Duce foi associado à ideia de comando, liderança e unidade nacional.\n\nA propaganda apresentava Mussolini como dirigente incansável, capaz de compreender as necessidades da nação e conduzi-la à grandeza.\n\nSua imagem foi difundida em jornais, cartazes, fotografias, monumentos e cerimônias públicas.\n\nO culto ao líder possuía uma função política concreta.\n\nAo identificar a nação com Mussolini, o regime procurava transformar a crítica ao governante em uma forma de oposição à própria comunidade nacional.\n\nA personalização da autoridade reduzia a possibilidade de distinguir o interesse público das decisões do dirigente."
         },
         {
-          number: "12.4.",
-          title: "Juventude, educação e formação do novo cidadão",
-          content: `O fascismo compreendia a educação como instrumento de transformação política.
-
-As organizações juvenis procuravam formar indivíduos disciplinados, militarizados e identificados com o regime.
-
-A escola, as associações esportivas e as organizações do partido passaram a participar da socialização política.
-
-A juventude era apresentada como elemento central da renovação nacional.
-
-A ideia de um novo homem fascista expressava o objetivo de transformar hábitos, comportamentos e valores.
-
-O cidadão ideal deveria ser disciplinado, obediente, patriótico e disposto ao sacrifício pela nação.
-
-Entretanto, a capacidade do regime de controlar completamente a educação e a socialização juvenil encontrou limites.
-
-A família, a Igreja e outras instituições continuaram exercendo influência sobre a formação das novas gerações.`
+          "number": "12.4.",
+          "title": "Juventude, educação e formação do novo cidadão",
+          "content": "O fascismo compreendia a educação como instrumento de transformação política.\n\nAs organizações juvenis procuravam formar indivíduos disciplinados, militarizados e identificados com o regime.\n\nA escola, as associações esportivas e as organizações do partido passaram a participar da socialização política.\n\nA juventude era apresentada como elemento central da renovação nacional.\n\nA ideia de um novo homem fascista expressava o objetivo de transformar hábitos, comportamentos e valores.\n\nO cidadão ideal deveria ser disciplinado, obediente, patriótico e disposto ao sacrifício pela nação.\n\nEntretanto, a capacidade do regime de controlar completamente a educação e a socialização juvenil encontrou limites.\n\nA família, a Igreja e outras instituições continuaram exercendo influência sobre a formação das novas gerações.\n\nA religião política fascista, tratada na seção 12, com os seus rituais, mártires e culto do Duce, é a chave que liga antifascismo, gênero e Igreja. Os antifascistas criaram uma contramemória, com os seus próprios mártires — Matteotti, Gobetti, Gramsci, os irmãos Rosselli —, que disputou com o regime o significado do sacrifício. As mulheres foram chamadas a ser sacerdotisas domésticas dessa religião, gerando e educando os futuros legionários. E a Igreja reconheceu, com crescente clareza, um concorrente que pretendia ocupar o espaço do sagrado, o que explica tanto a encíclica de 1931 contra a idolatria do Estado quanto a cautela de não romper com um regime que a maioria dos fiéis apoiava Como religião política, o fascismo precisava de inimigos internos para renovar a fé dos fiéis: antifascistas, judeus, mulheres emancipadas e católicos desobedientes cumpriram, em momentos distintos, esse papel, o que liga a perseguição política, a racial e a disciplina de gênero num mesmo mecanismo de mobilização. (GENTILE, 2002; PIO XI, 1931; PAVONE, 1991)."
         }
       ]
     },
     {
-      number: "13",
-      title: "CAPÍTULO 13 — A CONCILIAÇÃO ENTRE O FASCISMO E A IGREJA",
-      content: "PARTE XII — A IGREJA CATÓLICA E OS PACTOS DE LATRÃO",
-      subsections: [
+      "number": "13",
+      "title": "CAPÍTULO 13 — A CONCILIAÇÃO ENTRE O FASCISMO E A IGREJA",
+      "content": "PARTE XII — A IGREJA CATÓLICA E OS PACTOS DE LATRÃO",
+      "subsections": [
         {
-          number: "13.1.",
-          title: "A questão romana",
-          content: `Desde a unificação italiana, a relação entre o Estado e a Igreja Católica era marcada por conflitos.
-
-A incorporação de Roma ao Reino da Itália, em 1870, encerrou o poder temporal dos papas sobre os Estados Pontifícios.
-
-A Santa Sé não reconheceu imediatamente a legitimidade da nova situação.
-
-O conflito ficou conhecido como Questão Romana.
-
-Durante décadas, a relação entre o Estado italiano e o Vaticano permaneceu marcada por tensões.
-
-Mussolini percebeu que uma aproximação com a Igreja poderia ampliar sua legitimidade.`
+          "number": "13.1.",
+          "title": "A questão romana",
+          "content": "Desde a unificação italiana, a relação entre o Estado e a Igreja Católica era marcada por conflitos.\n\nA incorporação de Roma ao Reino da Itália, em 1870, encerrou o poder temporal dos papas sobre os Estados Pontifícios.\n\nA Santa Sé não reconheceu imediatamente a legitimidade da nova situação.\n\nO conflito ficou conhecido como Questão Romana.\n\nDurante décadas, a relação entre o Estado italiano e o Vaticano permaneceu marcada por tensões.\n\nMussolini percebeu que uma aproximação com a Igreja poderia ampliar sua legitimidade."
         },
         {
-          number: "13.2.",
-          title: "Os Pactos de Latrão de 1929",
-          content: `Em 11 de fevereiro de 1929, foram assinados os Pactos de Latrão.
-
-O acordo encerrou formalmente a Questão Romana.
-
-A Santa Sé reconheceu o Reino da Itália, enquanto o Estado italiano reconheceu a soberania da Cidade do Vaticano.
-
-Também foram estabelecidos acordos financeiros e disposições relacionadas à posição da Igreja Católica na sociedade italiana.
-
-Os pactos representaram uma vitória diplomática para Mussolini.
-
-O regime passou a apresentar-se como responsável pela reconciliação nacional entre Estado e Igreja.`
+          "number": "13.2.",
+          "title": "Os Pactos de Latrão de 1929",
+          "content": "Em 11 de fevereiro de 1929, foram assinados os Pactos de Latrão.\n\nO acordo encerrou formalmente a Questão Romana.\n\nA Santa Sé reconheceu o Reino da Itália, enquanto o Estado italiano reconheceu a soberania da Cidade do Vaticano.\n\nTambém foram estabelecidos acordos financeiros e disposições relacionadas à posição da Igreja Católica na sociedade italiana.\n\nOs pactos representaram uma vitória diplomática para Mussolini.\n\nO regime passou a apresentar-se como responsável pela reconciliação nacional entre Estado e Igreja."
         },
         {
-          number: "13.3.",
-          title: "Cooperação e conflito",
-          content: `A relação entre o fascismo e a Igreja não foi de submissão completa.
-
-Embora os Pactos de Latrão tenham criado uma aproximação institucional, existiam divergências sobre educação, juventude, associações católicas e autonomia religiosa.
-
-A Igreja possuía instituições próprias e uma autoridade espiritual que o fascismo não conseguia absorver completamente.
-
-Em 1931, conflitos relacionados à Ação Católica demonstraram os limites da conciliação.
-
-O episódio revelou que a tentativa fascista de monopolizar a formação política e moral dos italianos encontrava resistência.
-
-A Igreja não foi simplesmente uma vítima passiva do regime, nem pode ser apresentada como uma instituição inteiramente subordinada a Mussolini.
-
-A relação foi marcada por negociações, cooperação, conflitos e concessões recíprocas.`
+          "number": "13.3.",
+          "title": "Cooperação e conflito",
+          "content": "A relação entre o fascismo e a Igreja não foi de submissão completa.\n\nEmbora os Pactos de Latrão tenham criado uma aproximação institucional, existiam divergências sobre educação, juventude, associações católicas e autonomia religiosa.\n\nA Igreja possuía instituições próprias e uma autoridade espiritual que o fascismo não conseguia absorver completamente.\n\nEm 1931, conflitos relacionados à Ação Católica demonstraram os limites da conciliação.\n\nO episódio revelou que a tentativa fascista de monopolizar a formação política e moral dos italianos encontrava resistência.\n\nA Igreja não foi simplesmente uma vítima passiva do regime, nem pode ser apresentada como uma instituição inteiramente subordinada a Mussolini.\n\nA relação foi marcada por negociações, cooperação, conflitos e concessões recíprocas.\n\nA conciliação com a Igreja e os Pactos de Latrão, examinados na seção 13, são aprofundados na seção 20, que mostra o seu preço e os seus conflitos posteriores. Latrão sacrificou o catolicismo democrático, deu legitimidade ao regime e inseriu a Igreja na engrenagem do Estado fascista, mas também preservou uma rede católica autônoma que formaria os quadros da Democracia Cristã. Para os antifascistas laicos, o acordo foi uma traição; para muitas mulheres católicas, foi a garantia de um espaço de ação nas organizações religiosas; para o regime, foi a prova de que podia governar com o consenso da maioria católica. Nenhum outro ato de Mussolini teve consequências institucionais tão longas Latrão redefiniu também o calendário e o espaço público italianos, com o ensino religioso, as festas católicas e a presença do clero nas cerimônias do Estado, de modo que a conciliação foi vivida cotidianamente, e não apenas assinada num tratado entre diplomatas e cardeais em Roma. (POLLARD, 2008; KERTZER, 2014; VENTRESCA, 2013)."
         }
       ]
     },
     {
-      number: "14",
-      title: "CAPÍTULO 14 — A CONQUISTA DA ETIÓPIA E A POLÍTICA IMPERIAL FASCISTA",
-      content: "PARTE XIII — IMPERIALISMO, RACISMO E A RADICALIZAÇÃO DO REGIME",
-      subsections: [
+      "number": "14",
+      "title": "CAPÍTULO 14 — A CONQUISTA DA ETIÓPIA E A POLÍTICA IMPERIAL FASCISTA",
+      "content": "PARTE XIII — IMPERIALISMO, RACISMO E A RADICALIZAÇÃO DO REGIME",
+      "subsections": [
         {
-          number: "14.1.",
-          title: "O projeto de grandeza imperial",
-          content: `O fascismo associava a regeneração nacional à expansão internacional.
-
-A Itália deveria recuperar uma posição de grande potência e construir um império.
-
-O projeto imperialista possuía raízes anteriores ao fascismo, mas o regime transformou a expansão colonial em elemento central de sua identidade política.
-
-A conquista territorial era apresentada como demonstração de vitalidade nacional.`
+          "number": "14.1.",
+          "title": "O projeto de grandeza imperial",
+          "content": "O fascismo associava a regeneração nacional à expansão internacional.\n\nA Itália deveria recuperar uma posição de grande potência e construir um império.\n\nO projeto imperialista possuía raízes anteriores ao fascismo, mas o regime transformou a expansão colonial em elemento central de sua identidade política.\n\nA conquista territorial era apresentada como demonstração de vitalidade nacional."
         },
         {
-          number: "14.2.",
-          title: "A invasão da Etiópia",
-          content: `Em outubro de 1935, a Itália invadiu a Etiópia.
-
-A campanha militar foi marcada por enorme desigualdade tecnológica e pelo uso de armas químicas pelas forças italianas.
-
-A resistência etíope foi derrotada, e em maio de 1936 Mussolini proclamou a criação do Império Italiano.
-
-A conquista foi apresentada pela propaganda como uma vitória histórica.
-
-Entretanto, a ocupação colonial foi acompanhada por violência sistemática contra a população local.
-
-O regime procurou reorganizar os territórios conquistados segundo uma política imperial autoritária.`
+          "number": "14.2.",
+          "title": "A invasão da Etiópia",
+          "content": "Em outubro de 1935, a Itália invadiu a Etiópia.\n\nA campanha militar foi marcada por enorme desigualdade tecnológica e pelo uso de armas químicas pelas forças italianas.\n\nA resistência etíope foi derrotada, e em maio de 1936 Mussolini proclamou a criação do Império Italiano.\n\nA conquista foi apresentada pela propaganda como uma vitória histórica.\n\nEntretanto, a ocupação colonial foi acompanhada por violência sistemática contra a população local.\n\nO regime procurou reorganizar os territórios conquistados segundo uma política imperial autoritária."
         },
         {
-          number: "14.3.",
-          title: "Racismo colonial",
-          content: `A política colonial italiana já possuía práticas de segregação e hierarquização racial antes da invasão da Etiópia.
-
-Durante o fascismo, essas práticas foram aprofundadas.
-
-O regime desenvolveu políticas destinadas a preservar a separação entre colonizadores italianos e populações africanas.
-
-A partir de 1935, o racismo tornou-se progressivamente mais importante na propaganda e na legislação imperial.
-
-O projeto imperial fascista passou a apresentar a expansão territorial como uma missão civilizadora italiana.
-
-Essa linguagem legitimava a dominação colonial e a violência contra as populações submetidas ao domínio italiano.`
+          "number": "14.3.",
+          "title": "Racismo colonial",
+          "content": "A política colonial italiana já possuía práticas de segregação e hierarquização racial antes da invasão da Etiópia.\n\nDurante o fascismo, essas práticas foram aprofundadas.\n\nO regime desenvolveu políticas destinadas a preservar a separação entre colonizadores italianos e populações africanas.\n\nA partir de 1935, o racismo tornou-se progressivamente mais importante na propaganda e na legislação imperial.\n\nO projeto imperial fascista passou a apresentar a expansão territorial como uma missão civilizadora italiana.\n\nEssa linguagem legitimava a dominação colonial e a violência contra as populações submetidas ao domínio italiano.\n\nA guerra da Etiópia e o projeto imperial, temas da seção 14, ligam diretamente as três novas seções. Foi contra a guerra colonial que parte do antifascismo exilado se mobilizou internacionalmente, e foi na Espanha, logo depois, que os voluntários italianos combateram o fascismo de armas na mão. O império exigia colonos e soldados, e por isso a batalha demográfica e a exaltação da mãe prolífica se intensificaram nos anos 1930. E foi diante da Etiópia que grande parte do episcopado italiano abençoou a expansão fascista como missão civilizadora, episódio central para julgar a colaboração católica com o regime. Império, gênero e Igreja formaram, nesses anos, um único feixe A aventura imperial cobrou ainda um preço interno: autarquia, racionamento e mobilização das mulheres para substituir os homens enviados à África e à Espanha, experiências que, somadas à guerra mundial, transformaram de forma irreversível a relação feminina com o trabalho e com o Estado. (IPSEN, 1996; KERTZER, 2014; TRANFAGLIA, 1968)."
         }
       ]
     },
     {
-      number: "15",
-      title: "CAPÍTULO 15 — A INSTITUCIONALIZAÇÃO DO ANTISSEMITISMO",
-      content: "PARTE XIV — AS LEIS RACIAIS DE 1938",
-      subsections: [
+      "number": "15",
+      "title": "CAPÍTULO 15 — A INSTITUCIONALIZAÇÃO DO ANTISSEMITISMO",
+      "content": "PARTE XIV — AS LEIS RACIAIS DE 1938",
+      "subsections": [
         {
-          number: "15.1.",
-          title: "A aproximação com a Alemanha nazista",
-          content: `Durante a década de 1930, a relação entre Itália e Alemanha tornou-se progressivamente mais estreita.
-
-A aproximação foi influenciada pela política internacional, pela intervenção na Guerra Civil Espanhola e pela formação do Eixo Roma-Berlim.
-
-A radicalização racial do regime italiano também ocorreu nesse contexto.
-
-Entretanto, é importante reconhecer que o racismo colonial italiano não começou em 1938 e que a adoção de medidas antissemitas não pode ser explicada exclusivamente por pressão alemã.
-
-O fascismo italiano desenvolveu políticas raciais próprias, associadas ao imperialismo e à concepção de comunidade nacional homogênea.`
+          "number": "15.1.",
+          "title": "A aproximação com a Alemanha nazista",
+          "content": "Durante a década de 1930, a relação entre Itália e Alemanha tornou-se progressivamente mais estreita.\n\nA aproximação foi influenciada pela política internacional, pela intervenção na Guerra Civil Espanhola e pela formação do Eixo Roma-Berlim.\n\nA radicalização racial do regime italiano também ocorreu nesse contexto.\n\nEntretanto, é importante reconhecer que o racismo colonial italiano não começou em 1938 e que a adoção de medidas antissemitas não pode ser explicada exclusivamente por pressão alemã.\n\nO fascismo italiano desenvolveu políticas raciais próprias, associadas ao imperialismo e à concepção de comunidade nacional homogênea."
         },
         {
-          number: "15.2.",
-          title: "A legislação antissemita",
-          content: `Em 1938, o regime adotou uma série de medidas discriminatórias contra os judeus italianos.
-
-As leis raciais restringiram sua participação na educação, no serviço público, em instituições culturais e em diferentes setores da sociedade.
-
-O Real Decreto-Lei nº 1728, de 17 de novembro de 1938, estabeleceu medidas de defesa da chamada raça italiana.
-
-A legislação proibiu determinados casamentos e criou disposições discriminatórias contra pessoas classificadas como pertencentes à população judaica.
-
-O regime também promoveu a exclusão de estudantes e professores judeus de instituições educacionais.
-
-A adoção dessas medidas representou uma transformação profunda da política fascista.
-
-A cidadania passou a ser condicionada por classificações raciais impostas pelo Estado.`
+          "number": "15.2.",
+          "title": "A legislação antissemita",
+          "content": "Em 1938, o regime adotou uma série de medidas discriminatórias contra os judeus italianos.\n\nAs leis raciais restringiram sua participação na educação, no serviço público, em instituições culturais e em diferentes setores da sociedade.\n\nO Real Decreto-Lei nº 1728, de 17 de novembro de 1938, estabeleceu medidas de defesa da chamada raça italiana.\n\nA legislação proibiu determinados casamentos e criou disposições discriminatórias contra pessoas classificadas como pertencentes à população judaica.\n\nO regime também promoveu a exclusão de estudantes e professores judeus de instituições educacionais.\n\nA adoção dessas medidas representou uma transformação profunda da política fascista.\n\nA cidadania passou a ser condicionada por classificações raciais impostas pelo Estado."
         },
         {
-          number: "15.3.",
-          title: "O significado histórico das leis raciais",
-          content: `As leis raciais demonstraram que o ultranacionalismo fascista não era apenas uma doutrina de unidade política.
-
-A comunidade nacional era concebida como uma realidade hierárquica e excludente.
-
-Aqueles que não correspondiam à identidade racial definida pelo regime poderiam ser privados de direitos.
-
-A legislação de 1938 deve ser estudada como parte da história do racismo institucional na Europa e da aproximação política entre fascismo italiano e nazismo alemão.`
+          "number": "15.3.",
+          "title": "O significado histórico das leis raciais",
+          "content": "As leis raciais demonstraram que o ultranacionalismo fascista não era apenas uma doutrina de unidade política.\n\nA comunidade nacional era concebida como uma realidade hierárquica e excludente.\n\nAqueles que não correspondiam à identidade racial definida pelo regime poderiam ser privados de direitos.\n\nA legislação de 1938 deve ser estudada como parte da história do racismo institucional na Europa e da aproximação política entre fascismo italiano e nazismo alemão.\n\nO antissemitismo e as leis raciais, tratados na seção 15, encontram na seção 20 o seu complemento indispensável: a reação, ou a falta de reação pública, do Vaticano. Pio XI protestou contra a violação da concordata e preparava uma condenação do racismo quando morreu; o episcopado, em grande parte, silenciou. Para os antifascistas, 1938 foi o momento em que o regime perdeu apoios inclusive entre antigos simpatizantes, e em que a perseguição a uma minoria integrada revelou a natureza do projeto totalitário. Para as mulheres judias, expulsas das escolas e das profissões, as leis raciais somaram a exclusão racial à subordinação de gênero, antecipando a deportação de 1943-1945 As leis raciais provocaram também rupturas íntimas em famílias mistas, escolas e universidades, e a memória dessas rupturas — professores expulsos, colegas desaparecidos, vizinhos denunciados — tornou-se, depois da guerra, uma das provas mais difíceis da cumplicidade cotidiana com a perseguição fascista. (SARFATTI, 2000; KERTZER, 2014; DE GRAZIA, 1992)."
         }
       ]
     },
     {
-      number: "16",
-      title: "CAPÍTULO 16 — A SEGUNDA GUERRA MUNDIAL E A CRISE DO FASCISMO",
-      content: "PARTE XV — A GUERRA, O COLAPSO E A QUEDA DO REGIME",
-      subsections: [
+      "number": "16",
+      "title": "CAPÍTULO 16 — A SEGUNDA GUERRA MUNDIAL E A CRISE DO FASCISMO",
+      "content": "PARTE XV — A GUERRA, O COLAPSO E A QUEDA DO REGIME",
+      "subsections": [
         {
-          number: "16.1.",
-          title: "A entrada italiana na guerra",
-          content: `Em 10 de junho de 1940, Mussolini anunciou a entrada da Itália na Segunda Guerra Mundial ao lado da Alemanha.
-
-A decisão foi tomada em um contexto no qual o regime acreditava que a vitória alemã poderia permitir a expansão territorial italiana.
-
-Entretanto, as forças armadas italianas estavam insuficientemente preparadas para uma guerra prolongada.
-
-A indústria apresentava limitações, e a estrutura militar enfrentava problemas de abastecimento e organização.
-
-As campanhas italianas no Norte da África, nos Bálcãs e no Mediterrâneo revelaram essas fragilidades.`
+          "number": "16.1.",
+          "title": "A entrada italiana na guerra",
+          "content": "Em 10 de junho de 1940, Mussolini anunciou a entrada da Itália na Segunda Guerra Mundial ao lado da Alemanha.\n\nA decisão foi tomada em um contexto no qual o regime acreditava que a vitória alemã poderia permitir a expansão territorial italiana.\n\nEntretanto, as forças armadas italianas estavam insuficientemente preparadas para uma guerra prolongada.\n\nA indústria apresentava limitações, e a estrutura militar enfrentava problemas de abastecimento e organização.\n\nAs campanhas italianas no Norte da África, nos Bálcãs e no Mediterrâneo revelaram essas fragilidades."
         },
         {
-          number: "16.2.",
-          title: "A dependência da Alemanha",
-          content: `A partir de 1941, a posição militar italiana tornou-se cada vez mais dependente do apoio alemão.
-
-A derrota das forças italianas em diferentes frentes e a deterioração econômica enfraqueceram a legitimidade do regime.
-
-Os bombardeios, a escassez de alimentos e as perdas humanas aumentaram a insatisfação popular.
-
-A guerra destruiu progressivamente a imagem de eficiência e grandeza nacional construída pela propaganda fascista.`
+          "number": "16.2.",
+          "title": "A dependência da Alemanha",
+          "content": "A partir de 1941, a posição militar italiana tornou-se cada vez mais dependente do apoio alemão.\n\nA derrota das forças italianas em diferentes frentes e a deterioração econômica enfraqueceram a legitimidade do regime.\n\nOs bombardeios, a escassez de alimentos e as perdas humanas aumentaram a insatisfação popular.\n\nA guerra destruiu progressivamente a imagem de eficiência e grandeza nacional construída pela propaganda fascista."
         },
         {
-          number: "16.3.",
-          title: "A queda de Mussolini em julho de 1943",
-          content: `Em julho de 1943, os Aliados desembarcaram na Sicília.
-
-A crise militar levou à convocação do Grande Conselho do Fascismo.
-
-Em 25 de julho, Mussolini foi destituído pelo rei Vitor Emanuel III e posteriormente preso.
-
-O novo governo foi organizado sob a liderança do marechal Pietro Badoglio.
-
-A queda de Mussolini demonstrou que o regime não havia conseguido eliminar completamente os centros tradicionais de poder.
-
-A monarquia e as forças armadas conservaram capacidade institucional suficiente para afastar o Duce.`
+          "number": "16.3.",
+          "title": "A queda de Mussolini em julho de 1943",
+          "content": "Em julho de 1943, os Aliados desembarcaram na Sicília.\n\nA crise militar levou à convocação do Grande Conselho do Fascismo.\n\nEm 25 de julho, Mussolini foi destituído pelo rei Vitor Emanuel III e posteriormente preso.\n\nO novo governo foi organizado sob a liderança do marechal Pietro Badoglio.\n\nA queda de Mussolini demonstrou que o regime não havia conseguido eliminar completamente os centros tradicionais de poder.\n\nA monarquia e as forças armadas conservaram capacidade institucional suficiente para afastar o Duce."
         },
         {
-          number: "16.4.",
-          title: "O armistício e a ocupação alemã",
-          content: `Em setembro de 1943, a Itália anunciou o armistício com os Aliados.
-
-A Alemanha ocupou grande parte do território italiano.
-
-Mussolini foi libertado por uma operação alemã e colocado à frente da República Social Italiana, conhecida como República de Salò.
-
-O novo regime fascista dependia militarmente da Alemanha e não possuía autonomia equivalente àquela exercida pelo governo de Mussolini antes de 1943.
-
-A República Social Italiana promoveu repressão contra opositores e participou da perseguição aos judeus.
-
-A guerra civil italiana aprofundou a divisão da sociedade.`
+          "number": "16.4.",
+          "title": "O armistício e a ocupação alemã",
+          "content": "Em setembro de 1943, a Itália anunciou o armistício com os Aliados.\n\nA Alemanha ocupou grande parte do território italiano.\n\nMussolini foi libertado por uma operação alemã e colocado à frente da República Social Italiana, conhecida como República de Salò.\n\nO novo regime fascista dependia militarmente da Alemanha e não possuía autonomia equivalente àquela exercida pelo governo de Mussolini antes de 1943.\n\nA República Social Italiana promoveu repressão contra opositores e participou da perseguição aos judeus.\n\nA guerra civil italiana aprofundou a divisão da sociedade."
         },
         {
-          number: "16.5.",
-          title: "Resistência, libertação e morte de Mussolini",
-          content: `A resistência antifascista desenvolveu-se por meio de diferentes organizações políticas e militares.
-
-Partigiani comunistas, socialistas, católicos, liberais e outros grupos participaram da luta contra a ocupação alemã e os fascistas republicanos.
-
-A libertação italiana ocorreu progressivamente entre 1944 e 1945.
-
-Em abril de 1945, o regime da República Social Italiana entrou em colapso.
-
-Mussolini foi capturado por partisans e executado em 28 de abril de 1945.
-
-Dois dias depois, Hitler se suicidou em Berlim.
-
-A morte de Mussolini marcou o encerramento da experiência fascista italiana como regime governante.`
+          "number": "16.5.",
+          "title": "Resistência, libertação e morte de Mussolini",
+          "content": "A resistência antifascista desenvolveu-se por meio de diferentes organizações políticas e militares.\n\nPartigiani comunistas, socialistas, católicos, liberais e outros grupos participaram da luta contra a ocupação alemã e os fascistas republicanos.\n\nA libertação italiana ocorreu progressivamente entre 1944 e 1945.\n\nEm abril de 1945, o regime da República Social Italiana entrou em colapso.\n\nMussolini foi capturado por partisans e executado em 28 de abril de 1945.\n\nDois dias depois, Hitler se suicidou em Berlim.\n\nA morte de Mussolini marcou o encerramento da experiência fascista italiana como regime governante.\n\nA Segunda Guerra Mundial e a queda do regime, examinadas na seção 16, são o desfecho para o qual convergem antifascismo, mulheres e Igreja. Foi a derrota militar que abriu espaço para a Resistência armada e para a guerra civil de 1943-1945; foi a guerra que tirou as mulheres de casa, as fez gestoras, trabalhadoras e staffette, e preparou o voto de 1946; e foi diante da guerra e do Holocausto que Pio XII fez a sua escolha pelo silêncio público e pela ajuda discreta, ainda hoje disputada. A queda de Mussolini não encerra, portanto, nenhuma dessas histórias: ela as transfere para a República, com a sua Constituição antifascista, a sua Democracia Cristã e a sua memória dividida O fim do regime deixou, por fim, contas abertas que a República herdou: a punição dos crimes fascistas, o reconhecimento das resistentes, o estatuto da Igreja e a memória das vítimas raciais e coloniais, questões que continuam a estruturar o debate público italiano até o presente. (PAVONE, 1991; BRAVO; BRUZZONE, 1995; WOLF, 2010)."
         }
       ]
     },
     {
-      number: "17",
-      title: "CAPÍTULO 17 — COMO A HISTORIOGRAFIA INTERPRETA O FASCISMO ITALIANO",
-      content: "PARTE XVI — HISTORIOGRAFIA E DEBATES ACADÊMICOS",
-      subsections: [
+      "number": "17",
+      "title": "CAPÍTULO 17 — COMO A HISTORIOGRAFIA INTERPRETA O FASCISMO ITALIANO",
+      "content": "PARTE XVI — HISTORIOGRAFIA E DEBATES ACADÊMICOS",
+      "subsections": [
         {
-          number: "17.1.",
-          title: "O problema da definição",
-          content: `O fascismo é um dos conceitos mais debatidos da História Contemporânea.
-
-A dificuldade decorre da diversidade de movimentos que utilizaram símbolos, discursos e práticas semelhantes.
-
-É necessário distinguir fascismo italiano, nazismo alemão, autoritarismos conservadores, nacionalismos radicais e regimes militares.
-
-Nem toda ditadura é fascista.
-
-Nem todo nacionalismo é fascista.
-
-Nem todo governo autoritário possui um projeto de mobilização total da sociedade.
-
-A definição precisa considerar a combinação de elementos ideológicos, organizacionais e políticos.`
+          "number": "17.1.",
+          "title": "O problema da definição",
+          "content": "O fascismo é um dos conceitos mais debatidos da História Contemporânea.\n\nA dificuldade decorre da diversidade de movimentos que utilizaram símbolos, discursos e práticas semelhantes.\n\nÉ necessário distinguir fascismo italiano, nazismo alemão, autoritarismos conservadores, nacionalismos radicais e regimes militares.\n\nNem toda ditadura é fascista.\n\nNem todo nacionalismo é fascista.\n\nNem todo governo autoritário possui um projeto de mobilização total da sociedade.\n\nA definição precisa considerar a combinação de elementos ideológicos, organizacionais e políticos."
         },
         {
-          number: "17.2.",
-          title: "Stanley G. Payne e a morfologia do fascismo",
-          content: `Stanley G. Payne propõe uma análise comparativa do fascismo por meio de características ideológicas, políticas e organizacionais.
-
-Sua abordagem permite identificar elementos recorrentes, como nacionalismo radical, anticomunismo, antiliberalismo, militarismo, organização de massas e valorização da violência.
-
-A vantagem dessa perspectiva está na possibilidade de comparar diferentes movimentos fascistas sem considerar todos idênticos.`
+          "number": "17.2.",
+          "title": "Stanley G. Payne e a morfologia do fascismo",
+          "content": "Stanley G. Payne propõe uma análise comparativa do fascismo por meio de características ideológicas, políticas e organizacionais.\n\nSua abordagem permite identificar elementos recorrentes, como nacionalismo radical, anticomunismo, antiliberalismo, militarismo, organização de massas e valorização da violência.\n\nA vantagem dessa perspectiva está na possibilidade de comparar diferentes movimentos fascistas sem considerar todos idênticos."
         },
         {
-          number: "17.3.",
-          title: "Roger Griffin e o ultranacionalismo palingenético",
-          content: `Roger Griffin identifica no fascismo a crença em uma regeneração nacional radical.
-
-A ideia de renascimento é fundamental para compreender a diferença entre fascismo e simples conservadorismo.
-
-O fascismo não pretende apenas preservar a ordem existente.
-
-Ele promete reconstruir a comunidade nacional e criar um novo tipo de sociedade.
-
-A noção de ultranacionalismo palingenético constitui uma das ferramentas conceituais mais influentes da historiografia contemporânea.`
+          "number": "17.3.",
+          "title": "Roger Griffin e o ultranacionalismo palingenético",
+          "content": "Roger Griffin identifica no fascismo a crença em uma regeneração nacional radical.\n\nA ideia de renascimento é fundamental para compreender a diferença entre fascismo e simples conservadorismo.\n\nO fascismo não pretende apenas preservar a ordem existente.\n\nEle promete reconstruir a comunidade nacional e criar um novo tipo de sociedade.\n\nA noção de ultranacionalismo palingenético constitui uma das ferramentas conceituais mais influentes da historiografia contemporânea."
         },
         {
-          number: "17.4.",
-          title: "Emilio Gentile e a religião política",
-          content: `Emilio Gentile demonstra que o fascismo procurou transformar a política em uma experiência de caráter sagrado.
-
-Sua análise permite compreender a importância dos rituais, símbolos, cerimônias, culto ao líder e organizações juvenis.
-
-A religião política não deve ser entendida como simples metáfora.
-
-Ela corresponde a uma tentativa histórica de conferir sentido transcendental à comunidade nacional e à autoridade do Estado.`
+          "number": "17.4.",
+          "title": "Emilio Gentile e a religião política",
+          "content": "Emilio Gentile demonstra que o fascismo procurou transformar a política em uma experiência de caráter sagrado.\n\nSua análise permite compreender a importância dos rituais, símbolos, cerimônias, culto ao líder e organizações juvenis.\n\nA religião política não deve ser entendida como simples metáfora.\n\nEla corresponde a uma tentativa histórica de conferir sentido transcendental à comunidade nacional e à autoridade do Estado."
         },
         {
-          number: "17.5.",
-          title: "Robert O. Paxton e a anatomia do fascismo",
-          content: `Robert Paxton propõe estudar o fascismo por meio de suas práticas e de seu desenvolvimento histórico.
-
-Sua abordagem enfatiza cinco momentos fundamentais: formação dos movimentos, enraizamento político, conquista do poder, exercício do poder e radicalização.
-
-A perspectiva permite compreender por que o fascismo não pode ser explicado apenas pela leitura de seus textos doutrinários.
-
-É necessário observar alianças, decisões, práticas de violência, conflitos e mudanças de estratégia.`
+          "number": "17.5.",
+          "title": "Robert O. Paxton e a anatomia do fascismo",
+          "content": "Robert Paxton propõe estudar o fascismo por meio de suas práticas e de seu desenvolvimento histórico.\n\nSua abordagem enfatiza cinco momentos fundamentais: formação dos movimentos, enraizamento político, conquista do poder, exercício do poder e radicalização.\n\nA perspectiva permite compreender por que o fascismo não pode ser explicado apenas pela leitura de seus textos doutrinários.\n\nÉ necessário observar alianças, decisões, práticas de violência, conflitos e mudanças de estratégia."
         },
         {
-          number: "17.6.",
-          title: "Renzo De Felice e a questão do consenso",
-          content: `Renzo De Felice desempenhou papel importante na renovação dos estudos sobre o fascismo italiano.
-
-Sua investigação destacou a diferença entre o fascismo como movimento revolucionário e o fascismo como regime.
-
-Também atribuiu importância à análise do consenso social.
-
-Sua interpretação provocou controvérsias porque foi considerada por alguns críticos excessivamente favorável à distinção entre os primeiros anos do movimento e a ditadura posterior.
-
-Entretanto, seus trabalhos contribuíram para superar explicações que tratavam toda a sociedade italiana como simples vítima passiva do regime.`
+          "number": "17.6.",
+          "title": "Renzo De Felice e a questão do consenso",
+          "content": "Renzo De Felice desempenhou papel importante na renovação dos estudos sobre o fascismo italiano.\n\nSua investigação destacou a diferença entre o fascismo como movimento revolucionário e o fascismo como regime.\n\nTambém atribuiu importância à análise do consenso social.\n\nSua interpretação provocou controvérsias porque foi considerada por alguns críticos excessivamente favorável à distinção entre os primeiros anos do movimento e a ditadura posterior.\n\nEntretanto, seus trabalhos contribuíram para superar explicações que tratavam toda a sociedade italiana como simples vítima passiva do regime."
         },
         {
-          number: "17.7.",
-          title: "R. J. B. Bosworth e a distância entre ambição e realidade",
-          content: `R. J. B. Bosworth enfatiza a complexidade da sociedade italiana e as limitações do controle fascista.
-
-Sua abordagem chama atenção para as diferenças entre propaganda oficial, instituições reais e comportamentos sociais.
-
-O fascismo possuía ambições totalitárias, mas sua capacidade de transformar integralmente a sociedade foi limitada.
-
-A monarquia, a Igreja, as elites econômicas e as estruturas tradicionais conservaram espaços próprios.
-
-Essa interpretação não elimina a natureza totalitária do projeto fascista. Ela exige distinguir projeto, capacidade institucional e resultado histórico.`
+          "number": "17.7.",
+          "title": "R. J. B. Bosworth e a distância entre ambição e realidade",
+          "content": "R. J. B. Bosworth enfatiza a complexidade da sociedade italiana e as limitações do controle fascista.\n\nSua abordagem chama atenção para as diferenças entre propaganda oficial, instituições reais e comportamentos sociais.\n\nO fascismo possuía ambições totalitárias, mas sua capacidade de transformar integralmente a sociedade foi limitada.\n\nA monarquia, a Igreja, as elites econômicas e as estruturas tradicionais conservaram espaços próprios.\n\nEssa interpretação não elimina a natureza totalitária do projeto fascista. Ela exige distinguir projeto, capacidade institucional e resultado histórico.\n\nA historiografia clássica do fascismo, percorrida na seção 17 — Payne, Griffin, Gentile, Paxton, De Felice, Bosworth —, definiu as perguntas sobre natureza, consenso e totalitarismo do regime. As seções 18 a 20 acrescentam a esse debate os campos que a historiografia mais recente desenvolveu: o antifascismo como objeto próprio, e não apenas como pano de fundo; a história das mulheres e do gênero, que deslocou a análise do poder para a vida cotidiana; e a história da Igreja fundada nos arquivos vaticanos abertos. Lidas em conjunto, as duas historiografias corrigem-se mutuamente: sem De Felice e Gentile, o antifascismo vira epopeia; sem Pavone, De Grazia e Kertzer, o consenso vira abstração. O capítulo, ampliado, passa a sustentar as duas exigências ao mesmo tempo Acrescentar esses campos não significa abandonar as perguntas clássicas sobre a natureza do fascismo, mas respondê-las com uma base social mais ampla, na qual operários, mulheres, católicos, judeus e exilados deixam de ser cenário e passam a ser sujeitos da história do regime e da sua queda. (DE FELICE, 1975; GENTILE, 2002; PAVONE, 1991; DE GRAZIA, 1992)."
+        }
+      ]
+    },
+    {
+      "number": "18",
+      "title": "CAPÍTULO 18 — ANTIFASCISMO: OPOSIÇÃO, EXÍLIO E RESISTÊNCIA",
+      "content": "Nenhuma história do fascismo italiano está completa se contar apenas a ascensão de Mussolini, a construção do regime e a sua queda, como se entre 1922 e 1945 a sociedade italiana tivesse sido um bloco silencioso. Desde o primeiro dia houve italianos que se opuseram ao fascismo — nas ruas, no Parlamento, na imprensa, nas fábricas, nas universidades, nas paróquias, no exílio e, por fim, nas montanhas como partigiani. O antifascismo não foi um movimento único nem uma ideologia única: foi um campo plural, frequentemente dividido, que reuniu liberais, socialistas, comunistas, católicos, republicanos, anarquistas e democratas sem partido, unidos menos por um programa comum do que pela recusa da ditadura. Estudar esse campo é indispensável por três razões: porque ele revela os limites do consenso fascista; porque dele nasceram as ideias e as instituições da Itália democrática do pós-guerra; e porque a sua memória se tornou, ela própria, objeto de disputa historiográfica e política (DE FELICE, 1975; PAVONE, 1991; GENTILE, 2002).\n\nA historiografia clássica do pós-guerra, de matriz antifascista, tendeu a apresentar a Resistência de 1943-1945 como a culminação moral de uma oposição contínua e majoritária. A revisão iniciada por Renzo De Felice, a partir dos anos 1970, contestou essa imagem ao sustentar que o regime gozou, sobretudo nos anos 1930, de um consenso amplo e que o antifascismo organizado permaneceu minoritário até a crise da guerra (DE FELICE, 1975; DE FELICE, 1981). Entre esses dois polos, a pesquisa posterior — de Claudio Pavone a Emilio Gentile, de Paul Corner a R. J. B. Bosworth — construiu um quadro mais diferenciado: consenso e coerção coexistiram, a oposição foi real mas perseguida e fragmentada, e a escolha antifascista envolveu, para quem a fez, um custo pessoal que não pode ser subestimado nem romantizado (PAVONE, 1991; CORNER, 2002; BOSWORTH, 2005).\n\nEsta seção percorre esse arco inteiro: da crise Matteotti e da secessão do Aventino, em 1924, ao pensamento de Antonio Gramsci, Piero Gobetti e Carlo Rosselli; da clandestinidade e do exílio dos anos 1930 à guerra civil de 1943-1945; e, por fim, ao debate sobre o que o antifascismo foi — e sobre o que a Itália democrática fez da sua memória. O fio condutor é uma pergunta simples: o que significou, concretamente, dizer não ao fascismo quando dizer não podia custar o emprego, a liberdade ou a vida? A resposta varia conforme o momento, a classe social, a região e a cultura política de cada opositor, e é justamente essa variação que a historiografia mais recente procura captar (PAXTON, 2004; GENTILE, 2008).",
+      "subsections": [
+        {
+          "number": "18.1.",
+          "title": "Matteotti, o Aventino e a primeira oposição parlamentar",
+          "content": "O assassinato do deputado socialista Giacomo Matteotti, em junho de 1924, foi o primeiro grande escândalo do governo Mussolini e o momento em que a oposição parlamentar tentou, pela última vez dentro das instituições, deter a deriva autoritária. Matteotti havia denunciado na Câmara, dias antes, as violências e fraudes das eleições de abril de 1924, vencidas pela lista governamental graças à lei Acerbo e à intimidação esquadrista. Sequestrado e morto por uma squadra ligada a figuras próximas ao governo, o seu corpo só foi encontrado semanas depois, e a indignação atravessou o país. Para a historiografia, o crime Matteotti marca a fronteira entre o fascismo como governo autoritário dentro de uma monarquia parlamentar e o fascismo como ditadura aberta (DE FELICE, 1966; BOSWORTH, 2005).\n\nA resposta da oposição foi a secessão do Aventino: deputados socialistas, liberais, populares católicos e republicanos abandonaram os trabalhos da Câmara, em referência ao monte Aventino da Roma republicana, exigindo a restauração da legalidade e a punição dos responsáveis. A estratégia, porém, revelou-se um beco sem saída. Sem maioria, sem apoio do rei Vítor Emanuel III — que se recusou a demitir Mussolini — e dividida entre quem queria um apelo ao país e quem temia uma insurreição, a oposição aventiniana perdeu a iniciativa. Mussolini, após meses de hesitação, reagiu com o discurso de 3 de janeiro de 1925, assumindo a responsabilidade política pelo clima de violência e anunciando a virada ditatorial (DE FELICE, 1966; GENTILE, 2002).\n\nO fracasso do Aventino é frequentemente lido como prova da fraqueza do antifascismo liberal e socialista. Essa leitura contém uma parte de verdade: as culturas políticas pré-fascistas estavam divididas, os socialistas entre reformistas e maximalistas, os liberais entre colaboração e oposição, os católicos entre o Partido Popular de Luigi Sturzo e a pressão do Vaticano por um acordo com o regime. Mas ela também subestima o desequilíbrio de forças: a oposição enfrentava um governo que controlava a polícia, tolerava as squadre e contava com a cumplicidade ou a passividade da Coroa, do Exército, da magistratura e de grande parte das elites econômicas (PAXTON, 2004; LYTTELTON, 1973).\n\nMatteotti tornou-se, desde então, um mártir da democracia italiana, e a sua memória atravessou o regime como símbolo proibido. No exílio, os antifascistas celebravam o aniversário da sua morte; na Itália do pós-guerra, o seu nome foi dado a ruas, escolas e ao próprio edifício da Presidência do Conselho. Essa memória, contudo, também foi seletiva: durante décadas, ela serviu mais como emblema moral do que como objeto de estudo sobre as responsabilidades concretas — quem ordenou, quem executou, quem acobertou. A pesquisa arquivística posterior confirmou a responsabilidade de homens do aparelho fascista e a cobertura política do governo, sem que se tenha encontrado uma ordem escrita de Mussolini, distinção que a historiografia séria mantém sem que isso atenue a responsabilidade política do Duce (DE FELICE, 1966; CANALI, 2004).\n\nA experiência do Aventino deixou ainda uma lição estratégica que marcaria todo o antifascismo posterior: a de que o fascismo não cairia por uma simples crise parlamentar nem pela boa vontade das instituições monárquicas. Quem compreendeu isso mais cedo — comunistas, parte dos socialistas, os liberais radicais em torno de Gobetti — passou a pensar a oposição em termos de organização clandestina, de cultura política nova ou de alianças sociais amplas. Quem não compreendeu, como parte do liberalismo tradicional, esperou até 1943 por uma solução vinda de cima, do rei e dos generais. Entre essas duas vias, a história do antifascismo se desenrolou por vinte anos (GOBETTI, 1924; GRAMSCI, 1975; PAVONE, 1991)."
+        },
+        {
+          "number": "18.2.",
+          "title": "Gramsci, Gobetti e Rosselli: três pensamentos antifascistas",
+          "content": "Se o antifascismo parlamentar fracassou em 1924-1925, o antifascismo como pensamento produziu, nesses mesmos anos e nos seguintes, algumas das obras mais importantes da cultura política europeia do século XX. Três nomes se destacam, por representarem três vias distintas: Antonio Gramsci, comunista; Piero Gobetti, liberal radical; e Carlo Rosselli, socialista liberal. Nenhum dos três viveu para ver a queda do fascismo — Gobetti morreu no exílio em Paris em 1926, Gramsci morreu em 1937 após onze anos de prisão, Rosselli foi assassinado por sicários fascistas na França também em 1937 —, mas as suas ideias estruturaram o debate antifascista e, depois, a reconstrução democrática (BOBBIO, 1986; PAVONE, 1991).\n\nGramsci, fundador do Partido Comunista da Itália e deputado, foi preso em novembro de 1926, após a promulgação das leis excepcionais. Nos Cadernos do cárcere, escritos entre 1929 e 1935 sob censura e em condições de saúde precárias, ele elaborou os conceitos de hegemonia, bloco histórico, guerra de posição e intelectual orgânico, procurando explicar por que a classe operária italiana não conseguira deter o fascismo e como uma nova cultura política poderia disputar o consenso na sociedade civil. Para Gramsci, o fascismo não era um simples instrumento da burguesia, mas uma forma de revolução passiva: uma modernização conservadora que mobilizava as massas sem lhes dar poder. Essa leitura, muito mais sofisticada do que a fórmula oficial da Internacional Comunista, só se tornaria amplamente conhecida com a publicação póstuma dos Cadernos, a partir de 1948 (GRAMSCI, 1975; FIORI, 1966).\n\nPiero Gobetti, jornalista turinense morto aos vinte e cinco anos, representou a via liberal do antifascismo. Na revista La Rivoluzione Liberale, fundada em 1922, ele sustentou que o fascismo era a autobiografia da nação: o produto de séculos de servidão política, de uma burguesia incapaz de se tornar classe dirigente e de um Estado que nunca fora verdadeiramente liberal. Contra o fascismo, Gobetti propunha uma revolução liberal protagonizada pelas elites operárias e intelectuais do Norte industrial, em aliança com os conselhos de fábrica que ele admirava. A sua morte precoce, após agressões esquadrista e o exílio, fez dele um símbolo da Itália liberal que não se rendeu — e a sua editora e revista formaram uma geração de antifascistas, de Carlo Levi a Norberto Bobbio (GOBETTI, 1924; BOBBIO, 1986).\n\nCarlo Rosselli, economista e socialista, seguiu uma terceira via. Preso e confinado nas ilhas Lipari por ter ajudado Filippo Turati a fugir da Itália, ele escapou em 1929 e fundou em Paris o movimento Giustizia e Libertà. No livro Socialismo liberale, publicado em 1930, Rosselli rompeu tanto com o marxismo ortodoxo quanto com o liberalismo conservador, propondo um socialismo democrático, federalista e europeísta, que incorporasse as liberdades liberais como conquista permanente. Giustizia e Libertà atraiu intelectuais, estudantes e exilados e tornou-se a matriz do futuro Partido de Ação, protagonista da Resistência. Rosselli também compreendeu cedo a dimensão europeia do fascismo: combatê-lo na Espanha, onde organizou uma coluna de voluntários italianos em 1936, era combater a ditadura em casa (ROSSELLI, 1930; TRANFAGLIA, 1968).\n\nEsses três pensamentos não esgotam o antifascismo intelectual. Benedetto Croce, o maior filósofo italiano da época, manteve uma oposição liberal e moral ao regime, recusando-se a jurar fidelidade e escrevendo o Manifesto dos intelectuais antifascistas em resposta ao manifesto de Giovanni Gentile, em 1925. Católicos como Luigi Sturzo, exilado desde 1924, e Alcide De Gasperi, preso em 1927, representaram a via democrata-cristã. E uma geração mais jovem, formada dentro das próprias organizações fascistas — os chamados littoriali —, começou nos anos 1930 a passar, por desencanto com o regime e com a guerra da Etiópia, para a oposição clandestina. O antifascismo foi, assim, também uma história de conversões e de rupturas biográficas (CROCE, 1925; GENTILE, 2002; DE FELICE, 1975).\n\nO que une Gramsci, Gobetti e Rosselli, apesar das diferenças, é a recusa de tratar o fascismo como um parêntese acidental na história italiana. Para os três, o fascismo revelava problemas estruturais — a fraqueza da sociedade civil, a questão meridional, a ausência de uma cultura liberal de massa, a divisão da esquerda — que a simples queda de Mussolini não resolveria. Essa profundidade analítica explica por que os seus textos continuaram a ser lidos e disputados muito depois de 1945, e por que a historiografia os trata não apenas como documentos de oposição, mas como clássicos do pensamento político europeu (BOBBIO, 1986; PAVONE, 1991)."
+        },
+        {
+          "number": "18.3.",
+          "title": "Clandestinidade, exílio e repressão nos anos 1930",
+          "content": "Com as leis excepcionais de 1926, a dissolução dos partidos, a criação do Tribunal Especial para a Defesa do Estado e da polícia política, a OVRA, a oposição legal deixou de existir na Itália. Restaram duas vias: a clandestinidade interna e o exílio. Ambas foram duríssimas. Os números da repressão, reconstruídos a partir dos arquivos do Tribunal Especial e do Ministério do Interior, dão a medida do custo: o Tribunal Especial julgou cerca de 5.600 pessoas entre 1927 e 1943, com mais de 4.500 condenações e penas que somaram dezenas de milhares de anos de prisão, além de 42 condenações à morte executadas; o confino, a deportação interna para ilhas e aldeias remotas, atingiu cerca de 15 mil pessoas ao longo do regime. São ordens de grandeza, não contagens exatas, porque os arquivos são incompletos e as categorias administrativas mudaram com o tempo, mas bastam para refutar tanto a imagem de um regime brando quanto a de um terror de massa comparável ao stalinista ou ao nazista (AQUARONE, 1965; CANALI, 2004; CORNER, 2002).\n\nOs comunistas foram, de longe, as principais vítimas dessa repressão e, ao mesmo tempo, a força clandestina mais organizada. Cerca de três quartos dos condenados pelo Tribunal Especial eram comunistas, segundo as reconstruções baseadas nos processos. O Partido Comunista, dirigido do exílio por Palmiro Togliatti, manteve redes clandestinas nas fábricas do Norte, distribuiu imprensa ilegal e pagou um preço altíssimo em prisões. Essa presença, porém, não deve ser confundida com influência de massa: nos anos 1930, a organização clandestina contava com poucos milhares de militantes ativos, e a sua capacidade de mobilizar os trabalhadores era limitada pelo controle fascista dos sindicatos e pela vigilância policial (SPRIANO, 1969; CORNER, 2002).\n\nOs socialistas, divididos entre o Partido Socialista de Pietro Nenni e os reformistas de Turati, atuaram sobretudo no exílio, em Paris e depois, com a ocupação alemã da França, em rotas de fuga para a Suíça e as Américas. Os católicos do antigo Partido Popular seguiram caminho distinto: muitos se refugiaram na Ação Católica, tolerada pelo regime após os Pactos de Latrão, onde formaram, sob a cobertura de atividades religiosas e culturais, a geração que fundaria a Democracia Cristã. Essa diferença de estratégias — clandestinidade militante, exílio político, presença discreta nas instituições permitidas — explica tanto a sobrevivência do antifascismo quanto as suas divisões no momento da queda do regime (DE FELICE, 1975; PAVONE, 1991).\n\nO exílio antifascista, o fuoriuscitismo, foi um fenômeno de massa e de elite ao mesmo tempo. Milhares de italianos deixaram o país por motivos políticos, juntando-se à emigração econômica anterior na França, na Bélgica, na Suíça e nas Américas. Em Paris, os exilados fundaram jornais, editoras e a Concentração Antifascista, que tentou coordenar socialistas, republicanos e a Liga Italiana dos Direitos do Homem. A unidade, porém, era frágil: comunistas e socialistas disputavam a hegemonia, os liberais desconfiavam de ambos, e a política externa das democracias ocidentais, tolerante com Mussolini até a Etiópia e a Espanha, frustrava as esperanças de uma pressão internacional decisiva (TRANFAGLIA, 1968; DE FELICE, 1981).\n\nA Guerra Civil Espanhola, entre 1936 e 1939, foi o grande momento de convergência do antifascismo exilado e clandestino. Cerca de 3.000 a 4.000 voluntários italianos lutaram nas Brigadas Internacionais e nas formações de Giustizia e Libertà, enquanto o regime enviava à Espanha um corpo expedicionário de dezenas de milhares de soldados. Para muitos jovens italianos, a Espanha foi a primeira experiência de combate armado contra o fascismo e uma escola política e militar da futura Resistência. O assassinato dos irmãos Carlo e Nello Rosselli, em junho de 1937, por sicários da extrema direita francesa a soldo dos serviços fascistas, mostrou, ao mesmo tempo, até onde o regime estava disposto a ir para silenciar os exilados (TRANFAGLIA, 1968; PAVONE, 1991)."
+        },
+        {
+          "number": "18.4.",
+          "title": "1943-1945: partigiani, guerra civil e libertação",
+          "content": "A queda de Mussolini, em 25 de julho de 1943, não foi obra do antifascismo, mas de um golpe de palácio: o Grande Conselho do Fascismo votou a sua destituição e o rei o mandou prender, tentando sair da guerra sem perder o controle do Estado. Foi o armistício de 8 de setembro de 1943, porém, que abriu o espaço para a Resistência armada. Com o Exército italiano em dissolução, os alemães ocupando o centro-norte do país e Mussolini resgatado para fundar a República Social Italiana de Salò, os italianos foram obrigados a escolher: colaborar com a ocupação e com o fascismo republicano, esconder-se, ou resistir. Nasceu assim uma guerra que foi, ao mesmo tempo, guerra de libertação nacional contra os alemães, guerra civil entre italianos e, para muitos partigiani, guerra de classe por uma Itália nova (PAVONE, 1991; BATTAGLIA, 1964).\n\nOs Comitês de Libertação Nacional, formados pelos partidos antifascistas — comunistas, socialistas, democratas-cristãos, liberais, acionistas e republicanos —, coordenaram a luta nas cidades e nas montanhas. As formações partigiani cresceram de poucos milhares no outono de 1943 para dezenas de milhares em 1944 e, na primavera de 1945, para uma força estimada, conforme os critérios de contagem, entre 150 mil e 250 mil combatentes, aos quais se somavam redes muito mais amplas de apoiadores civis: quem escondia, alimentava, transportava e informava. Os números variam porque os registros das formações são incompletos, porque muitos aderiram apenas nas semanas finais e porque o reconhecimento oficial do pós-guerra obedeceu também a critérios políticos; a historiografia trabalha, por isso, com faixas e não com um total único (BATTAGLIA, 1964; PAVONE, 1991; GINSBORG, 1990).\n\nA Resistência não foi só armada. Houve a resistência civil das greves operárias de março de 1943 e março de 1944 nas fábricas do Norte, a dos soldados italianos internados na Alemanha que recusaram alistar-se na República de Salò — centenas de milhares de homens, dos quais dezenas de milhares morreram nos campos —, a dos camponeses que escondiam fugitivos e a das mulheres que sustentaram as redes clandestinas como mensageiras, enfermeiras e combatentes. Pavone insistiu, contra uma memória apenas militar, nessa pluralidade de formas de recusa, que ele chamou de moralidade da Resistência: a decisão de não colaborar, mesmo sem armas, já era uma escolha política com riscos reais (PAVONE, 1991; BRAVO; BRUZZONE, 1995).\n\nO custo humano foi altíssimo. As estimativas mais citadas apontam para cerca de 35 mil a 45 mil partigiani mortos, além de dezenas de milhares de civis assassinados em represálias alemãs e fascistas — como nos massacres das Fosse Ardeatine, em Roma, de Marzabotto e de Sant'Anna di Stazzema, na Toscana — e dos deportados políticos e raciais que não voltaram dos campos nazistas. Do outro lado, também houve violência partigiana contra fascistas e colaboracionistas, sobretudo nos dias da insurreição de abril de 1945 e nas semanas seguintes, com execuções sumárias cuja contagem permanece disputada: as estimativas sérias variam de alguns milhares a números maiores conforme o período e o território incluídos, e a historiografia distingue entre a violência da guerra civil, a justiça sumária da libertação e os crimes comuns cometidos à sombra do caos (PAVONE, 1991; GINSBORG, 1990; OLIVA, 2003).\n\nA insurreição de abril de 1945, com a libertação de Milão, Turim e Gênova pelos partigiani antes ou ao mesmo tempo que a chegada dos Aliados, e a execução de Mussolini e de Clara Petacci em 28 de abril, encerraram o fascismo como regime. Mas a Resistência também foi uma fundação política: os Comitês de Libertação formaram os primeiros governos do pós-guerra, e o espírito unitário antifascista — a colaboração entre católicos, comunistas e socialistas — sustentou a Assembleia Constituinte que escreveu a Constituição republicana de 1948. Compreender o antifascismo é, portanto, compreender a origem da Itália democrática, e não apenas o fim da ditadura (GINSBORG, 1990; PAVONE, 1991)."
+        },
+        {
+          "number": "18.5.",
+          "title": "Consenso, oposição e memória: o debate historiográfico",
+          "content": "A interpretação do antifascismo tornou-se, a partir dos anos 1970, um dos campos de batalha mais intensos da historiografia italiana. A obra de Renzo De Felice, com a sua monumental biografia de Mussolini, sustentou que o regime construiu, nos anos 1930, um consenso de massa real — não apenas coerção — e que o antifascismo organizado permaneceu um fenômeno minoritário, incapaz de ameaçar o regime até a derrota militar. Essa tese, apoiada em relatórios policiais, na imprensa e nas organizações de massa do regime, provocou reações apaixonadas: para os seus críticos, ela normalizava a ditadura; para os seus defensores, ela libertava a história da retórica celebrativa do pós-guerra (DE FELICE, 1975; DE FELICE, 1981; TRANFAGLIA, 1996).\n\nA pesquisa posterior matizou os dois polos. Paul Corner, estudando a opinião pública e os relatórios da polícia política, mostrou um consenso mais frágil e condicional do que o sugerido por De Felice: apoio ao Duce pessoalmente, tolerância resignada, conformismo por medo ou por interesse, e dissenso difuso — piadas, murmúrios, absenteísmo — que a polícia registrava obsessivamente. Emilio Gentile, por sua vez, mostrou que o regime foi um projeto totalitário de regeneração antropológica, que exigia fé e mobilização permanente; justamente por isso, a distância entre a exigência totalitária e a adesão real dos italianos media o fracasso parcial do projeto, sem que isso transformasse a maioria em antifascista (CORNER, 2002; GENTILE, 2002; GENTILE, 2008).\n\nClaudio Pavone deslocou o debate ao tratar a Resistência como guerra civil e como escolha moral. Contra a memória oficial, que apresentava 1943-1945 apenas como guerra patriótica contra o invasor, Pavone mostrou que os italianos lutaram também entre si, por projetos incompatíveis de Itália, e que a maioria da população, a chamada zona cinzenta, tentou sobretudo sobreviver. Essa leitura, inicialmente escandalosa para a memória antifascista tradicional, tornou-se referência porque devolveu complexidade sem negar o valor da escolha resistencial: justamente porque não era obrigatória nem majoritária, a escolha de resistir teve significado moral e político (PAVONE, 1991; OLIVA, 2003).\n\nA memória pública do antifascismo seguiu trajetória própria. Nas décadas do pós-guerra, ela foi o mito fundador da República, celebrado nas escolas, nos monumentos e no feriado de 25 de abril. A partir dos anos 1990, com o fim dos partidos históricos e a ascensão de forças que relativizavam o fascismo, essa memória entrou em disputa aberta: tentativas de equiparar partigiani e repubblichini de Salò, polêmicas sobre os crimes da Resistência e sobre as foibe na fronteira oriental, e o uso político da história nos meios de comunicação. Historiadores como Nicola Tranfaglia e Sergio Luzzatto alertaram contra tanto a sacralização quanto a banalização: a memória antifascista só se sustenta, argumentam, se aceitar ser também história, com as suas sombras documentadas (TRANFAGLIA, 1996; LUZZATTO, 2004).\n\nO balanço que a historiografia atual permite é, portanto, duplo. Como força organizada, o antifascismo foi minoritário durante a maior parte do regime e só se tornou movimento de massa na crise de 1943-1945; negar isso seria retórica. Como presença moral, cultural e política, porém, ele nunca desapareceu: manteve vivas alternativas democráticas, pagou por isso com prisão, exílio e morte, e forneceu os quadros e as ideias da reconstrução. Um regime que precisou de um Tribunal Especial, de uma polícia política e do confino para silenciar os opositores não pode ser descrito como simplesmente consensual; e uma oposição que resistiu vinte anos não pode ser descrita como inexistente. Entre o consenso e a coerção, o antifascismo é a prova documental de que outra Itália era pensável — e foi pensada, a alto custo (DE FELICE, 1975; PAVONE, 1991; CORNER, 2002)."
+        }
+      ]
+    },
+    {
+      "number": "19",
+      "title": "CAPÍTULO 19 — MULHERES, GÊNERO E FAMÍLIA SOB O FASCISMO",
+      "content": "O fascismo italiano fez da família, da maternidade e da diferença entre os sexos um eixo central do seu projeto político. Não se tratou apenas de retórica tradicionalista: o regime construiu instituições, leis, benefícios, organizações de massa e uma propaganda sistemática para definir o que uma mulher italiana devia ser — mãe de muitos filhos, guardiã do lar, trabalhadora apenas quando necessário e sempre subordinada — e para punir ou marginalizar quem escapasse desse modelo. Ao mesmo tempo, milhões de mulheres viveram o regime de formas que escapavam ao modelo: trabalharam nas fábricas e nos campos, migraram, estudaram, aderiram às organizações fascistas por convicção ou por conveniência, resistiram em silêncio ou de armas na mão. A história das mulheres sob o fascismo é, por isso, uma das vias mais reveladoras para medir a distância entre o projeto totalitário e a vida real (DE GRAZIA, 1992; WILLSON, 2010; MELDINI, 1975).\n\nDurante décadas, essa história foi invisível. A historiografia política clássica tratava as mulheres como parte indiferenciada das massas, e a memória da Resistência as relegava ao papel de mães e viúvas dos combatentes. A virada veio nos anos 1970 e 1980, com historiadoras como Piero Meldini, que estudou a política familiar do regime, e sobretudo Victoria de Grazia, cuja obra sobre as mulheres no Estado fascista se tornou referência internacional. Seguiram-se os trabalhos de Perry Willson sobre as organizações femininas, de David Horn sobre a ciência da população, de Carl Ipsen sobre a política demográfica e de Chiara Saraceno sobre a família e o Estado de bem-estar, compondo um campo hoje consolidado e ainda em debate (MELDINI, 1975; DE GRAZIA, 1992; WILLSON, 2010; HORN, 1994; IPSEN, 1996; SARACENO, 2003).\n\nEsta seção examina, em sequência, o pronatalismo e a batalha demográfica; a maternidade assistida pelo Estado, com a ONMI; o trabalho feminino e as organizações de massa para mulheres; as antifascistas e as resistentes; e o debate historiográfico sobre agência, consentimento e coerção. O argumento central é que o fascismo não simplesmente reprimiu as mulheres: ele as mobilizou, as assistiu, as celebrou e as controlou, num mesmo gesto — e é essa combinação de inclusão subordinada e vigilância que torna o caso italiano instrutivo para a história comparada dos regimes autoritários (DE GRAZIA, 1992; GENTILE, 2002).",
+      "subsections": [
+        {
+          "number": "19.1.",
+          "title": "Pronatalismo e a batalha demográfica",
+          "content": "No discurso da Ascensão, em maio de 1927, Mussolini proclamou que o número era potência: a Itália precisava crescer de cerca de 40 milhões para 60 milhões de habitantes para contar no mundo e sustentar um império. Nascia a batalha demográfica, a política pronatalista mais sistemática da Europa do entreguerras. Ela combinava propaganda — a exaltação da mãe prolífica, a Giornata della Madre e del Fanciullo, os prêmios às famílias numerosas — com incentivos materiais, como abonos familiares, empréstimos matrimoniais e isenções fiscais para os pais de muitos filhos, e com medidas punitivas, como o imposto sobre os solteiros, a repressão ao aborto e à contracepção e a perseguição à homossexualidade (IPSEN, 1996; HORN, 1994; DE GRAZIA, 1992).\n\nAs razões do pronatalismo eram militares, econômicas e ideológicas ao mesmo tempo. Uma população crescente forneceria soldados para as guerras futuras, colonos para a África e mão de obra para a indústria; simbolicamente, a fertilidade das mulheres italianas provaria a vitalidade da raça e a superioridade do fascismo sobre as democracias decadentes, acusadas de esterilidade. Mussolini ligava explicitamente demografia e império: sem filhos, não haveria legiões nem colônias. Essa ligação explica por que a política demográfica se intensificou nos anos 1930, com a conquista da Etiópia e a preparação para a guerra europeia (IPSEN, 1996; GENTILE, 2002).\n\nOs resultados, medidos pelos demógrafos, foram um fracasso relativo. A taxa de natalidade italiana continuou a cair ao longo dos anos 1930, de cerca de 27 por mil no início da década para cerca de 23 por mil no fim, seguindo a tendência de longa duração da transição demográfica europeia; o crescimento populacional deveu-se mais à queda da mortalidade do que a um aumento dos nascimentos. As mulheres — sobretudo as urbanas, as trabalhadoras e as mais instruídas — limitaram a fecundidade apesar da propaganda e da criminalização dos contraceptivos, recorrendo a métodos tradicionais e ao aborto clandestino, cuja difusão os relatórios médicos e policiais registravam com preocupação. A batalha demográfica é, assim, um caso exemplar de política totalitária derrotada pela vida privada (IPSEN, 1996; DE GRAZIA, 1992; SARACENO, 2003).\n\nO fracasso demográfico não significa ausência de efeitos. A campanha redefiniu o estatuto público da maternidade, transformando-a em dever patriótico e em título de honra — a mãe de muitos filhos recebia medalhas e era recebida pelo Duce —, ao mesmo tempo em que estigmatizava a mulher sem filhos, a solteira e a trabalhadora como egoístas ou antinacionais. Criou também um aparelho de vigilância sobre o corpo feminino: médicos, parteiras e assistentes sociais tornaram-se agentes de uma política que tratava a reprodução como assunto de Estado. David Horn mostrou como a estatística, a medicina social e a criminologia forneceram a linguagem científica dessa intervenção, ligando o fascismo às correntes europeias de eugenismo, ainda que numa versão latina, católica e pronatalista, distinta do eugenismo racial alemão (HORN, 1994; IPSEN, 1996).\n\nO pronatalismo fascista deixou herança longa. Instituições criadas para assisti-lo sobreviveram ao regime, e a ideia de que o Estado deve sustentar a família numerosa atravessou a República democrata-cristã. Ao mesmo tempo, a experiência de limitar os nascimentos contra a vontade do Estado foi, para milhões de mulheres, uma forma silenciosa de autonomia — nem sempre consciente como resistência política, mas decisiva para a transformação da família italiana no pós-guerra, quando a fecundidade despencou e o modelo da mãe exclusivamente doméstica entrou em crise (SARACENO, 2003; DE GRAZIA, 1992)."
+        },
+        {
+          "number": "19.2.",
+          "title": "Maternidade assistida: ONMI, família e Estado social fascista",
+          "content": "A principal instituição da política familiar fascista foi a Opera Nazionale Maternità e Infanzia, a ONMI, criada em 1925 e expandida ao longo do regime. A ONMI assistia mães pobres, gestantes e crianças até os cinco anos, com consultórios, distribuição de leite e enxovais, casas da mãe e da criança e visitas domiciliares. No fim dos anos 1930, a sua rede alcançava a maioria dos municípios italianos e atendia, segundo os seus próprios relatórios, centenas de milhares de mães e crianças por ano — números que devem ser lidos com cautela, porque a propaganda do regime inflava os resultados e porque a qualidade do atendimento variava enormemente entre o Norte urbano e o Sul rural (DE GRAZIA, 1992; SARACENO, 2003; MELDINI, 1975).\n\nA ONMI encarna a ambiguidade do Estado social fascista. Por um lado, ela ofereceu, pela primeira vez, assistência pública sistemática a mães e crianças pobres, reduzindo riscos reais num país onde a mortalidade infantil ainda era alta, sobretudo no Mezzogiorno. Por outro, a assistência era condicional e pedagógica: para receber ajuda, a mãe devia submeter-se a exames, cursos de puericultura e vigilância moral, aprendendo a ser mãe segundo o modelo fascista. Chiara Saraceno sublinhou esse traço: o fascismo construiu um bem-estar familista, que apoiava a família como instituição, mas reforçava a dependência da mulher em relação ao marido e ao Estado (SARACENO, 2003; DE GRAZIA, 1992).\n\nA política familiar combinava ainda a Carta del Lavoro, os abonos familiares pagos ao chefe de família masculino, o salário familiar como instrumento para manter a mulher em casa e a legislação que limitava o trabalho feminino. O Código Civil de 1942, elaborado sob o regime, consagrou a autoridade marital e a desigualdade jurídica entre os cônjuges, que a República só aboliria plenamente com a reforma do direito de família de 1975. O fascismo, portanto, não inventou o patriarcado italiano, mas o codificou, o celebrou e o ligou à grandeza nacional, dando-lhe uma legitimidade política nova (MELDINI, 1975; SARACENO, 2003).\n\nA Igreja católica foi parceira e concorrente nessa política. A encíclica Casti connubii, de Pio XI, em 1930, condenou a contracepção e defendeu a família numerosa, convergindo com o pronatalismo fascista; as organizações católicas de mulheres e a Ação Católica disputaram com as organizações do regime a formação das mães e das jovens. Essa convergência entre fascismo e catolicismo na defesa da família tradicional explica parte do consenso feminino ao regime, sobretudo nas zonas rurais e nas classes médias, onde o modelo da mãe doméstica correspondia também a um ideal religioso e de respeitabilidade social (DE GRAZIA, 1992; POLLARD, 2008).\n\nPara as mulheres pobres, contudo, a experiência foi mais material do que ideológica. Um enxoval, um litro de leite, um consultório gratuito faziam diferença concreta, e muitas mães usaram os serviços da ONMI de forma pragmática, sem aderir à ideologia que os acompanhava. Victoria de Grazia chamou a isso a negociação cotidiana com o Estado fascista: as mulheres aceitavam a assistência, frequentavam os cursos, exibiam a medalha de mãe prolífica, mas continuavam a decidir, na medida do possível, quantos filhos ter e como criá-los. Entre a propaganda e a prática, abria-se o espaço onde a história social das mulheres realmente aconteceu (DE GRAZIA, 1992; WILLSON, 2010)."
+        },
+        {
+          "number": "19.3.",
+          "title": "Trabalho feminino e organizações de massa",
+          "content": "O regime proclamava que o lugar da mulher era o lar, mas a economia italiana não podia dispensar o trabalho feminino. As mulheres eram cerca de um quarto da força de trabalho industrial no entreguerras, concentradas nos têxteis, no vestuário e na indústria alimentar, e constituíam a maioria da mão de obra em setores como o da seda e do tabaco; na agricultura, o trabalho feminino, muitas vezes não registrado, era estrutural, sobretudo no Sul e nas zonas de meação. A política fascista foi, por isso, contraditória: expulsar as mulheres dos empregos públicos e de escritório, onde competiam com os homens de classe média, tolerando e explorando o seu trabalho mal pago nas fábricas e nos campos (DE GRAZIA, 1992; WILLSON, 2010).\n\nA legislação traduziu essa contradição. Leis de 1934 e 1938 limitaram o emprego feminino na administração pública e nas empresas privadas, fixando tetos percentuais, e a propaganda da mulher do lar intensificou-se durante a autarquia. Ao mesmo tempo, os sindicatos fascistas organizavam as trabalhadoras, os Dopolavoro ofereciam lazer e cursos, e a guerra, a partir de 1940, voltou a chamar as mulheres às fábricas de armamentos, como em toda a Europa beligerante. Os salários femininos permaneceram sistematicamente inferiores aos masculinos, frequentemente entre metade e dois terços, justificados pela ideia do salário complementar de quem não era chefe de família (WILLSON, 2010; DE GRAZIA, 1992).\n\nAs organizações femininas do regime foram o instrumento principal de mobilização. Os Fasci Femminili, criados nos anos 1920 e reorganizados sob a direção de mulheres como Angiola Moretti e, depois, integrados ao Partido Nacional Fascista, reuniram, no fim dos anos 1930, cerca de 750 mil inscritas, segundo os dados oficiais — número que inclui adesões formais e deve ser tratado como ordem de grandeza. A elas somavam-se as organizações juvenis, as Piccole e Giovani Italiane, que enquadravam meninas e adolescentes em rituais, uniformes e educação física, e as massaie rurali, voltadas às camponesas, que alcançaram mais de um milhão de inscritas, tornando-se a maior organização feminina do regime (WILLSON, 2010; DE GRAZIA, 1992).\n\nPerry Willson mostrou que essas organizações não foram simples correias de transmissão da propaganda. Para muitas mulheres, sobretudo jovens, provincianas e de classe média baixa, os Fasci Femminili ofereceram pela primeira vez uma vida pública: reuniões, viagens, cursos, cargos de responsabilidade, contato com o Estado. As dirigentes locais exerciam autoridade real sobre outras mulheres, distribuindo assistência e organizando a mobilização. Essa experiência de protagonismo subordinado complica qualquer imagem das mulheres como vítimas passivas: o fascismo deu a algumas mulheres poder sobre outras, ao preço de defender um modelo que subordinava todas (WILLSON, 2010; DE GRAZIA, 1992).\n\nA educação seguiu o mesmo desenho. As meninas eram orientadas para cursos de economia doméstica, puericultura e magistério, e o acesso ao ensino superior, embora nunca proibido, era desencorajado; as universitárias eram uma minoria pequena, concentrada nas letras e no magistério. Contudo, a escolarização feminina cresceu durante o regime, como em toda a Europa, e a geração de mulheres instruídas nos anos 1930 seria, no pós-guerra, protagonista da conquista do voto, em 1946, e da entrada nas profissões. O fascismo educou mulheres para serem mães do império e, sem querer, formou cidadãs da República (DE GRAZIA, 1992; SARACENO, 2003)."
+        },
+        {
+          "number": "19.4.",
+          "title": "Antifascistas, guerra e Resistência feminina",
+          "content": "Houve mulheres antifascistas desde o início, embora a memória e a historiografia tenham demorado a reconhecê-las. Operárias têxteis de Turim e Milão participaram das greves do biênio vermelho e da oposição clandestina; militantes comunistas como Camilla Ravera, presa e confinada por anos, mantiveram redes ilegais; intelectuais como a escritora Sibilla Aleramo e, mais tarde, Natalia Ginzburg viveram a perseguição e o confino. As mulheres representaram uma minoria dos condenados pelo Tribunal Especial — porque a repressão mirava sobretudo os militantes masculinos e porque muitas atividades femininas de apoio eram menos visíveis —, mas a sua presença foi constante e cresceu nos anos 1930 (BRAVO; BRUZZONE, 1995; DE GRAZIA, 1992).\n\nA Segunda Guerra Mundial transformou a vida das mulheres italianas mais do que qualquer política do regime. Com os homens mobilizados, mortos ou prisioneiros, as mulheres assumiram a gestão das famílias, das lojas e das terras, enfrentaram o racionamento, os bombardeios e, depois de 1943, a ocupação alemã. A guerra tornou visível a competência feminina que a ideologia negava: milhões de mulheres sustentaram sozinhas a economia doméstica e, muitas vezes, a economia local, experiência que alimentou, no pós-guerra, a reivindicação de direitos políticos (BRAVO; BRUZZONE, 1995; GINSBORG, 1990).\n\nNa Resistência de 1943-1945, a participação feminina foi ampla e multifacetada. As staffette, mensageiras que transportavam armas, documentos e ordens entre as formações partigiani e as cidades, arriscavam a prisão, a tortura e a execução; outras mulheres foram combatentes armadas, enfermeiras, organizadoras de greves e dos Grupos de Defesa da Mulher, criados em 1943 para mobilizar as mulheres na luta e, ao mesmo tempo, reivindicar os seus direitos. As estimativas do reconhecimento oficial do pós-guerra registram cerca de 35 mil mulheres reconhecidas como partigiane ou patriotas, mas Anna Bravo e Anna Maria Bruzzone mostraram que esse número subconta sistematicamente o apoio civil — esconder, alimentar, informar — sem o qual a Resistência armada não teria sobrevivido, e que foi em grande parte feminino (BRAVO; BRUZZONE, 1995; PAVONE, 1991).\n\nDo outro lado, também houve mulheres fascistas convictas até o fim. As voluntárias da República Social Italiana, organizadas no Serviço Auxiliar Feminino, serviram como enfermeiras, telefonistas e propagandistas de Salò, e algumas participaram da repressão antipartigiana. A historiografia recente estuda essas trajetórias sem complacência e sem caricatura: as motivações incluíam convicção ideológica, lealdade ao Duce, medo do comunismo, busca de aventura e de autonomia numa sociedade que as queria em casa. Reconhecer a agência das mulheres fascistas é parte de reconhecer a agência das mulheres em geral, inclusive quando ela serviu a uma causa criminosa (WILLSON, 2010; DE GRAZIA, 1992).\n\nO pós-guerra recompensou mal as resistentes. O voto feminino, conquistado em 1946, foi uma vitória real, preparada também pela pressão dos Grupos de Defesa da Mulher e das constituintes. Mas a memória pública recolocou as partigiane no papel de mães e esposas dos heróis, os reconhecimentos oficiais foram mais difíceis para elas do que para os homens, e a igualdade jurídica plena só viria décadas depois. A história das mulheres sob o fascismo termina, assim, com uma ironia que a historiografia sublinha: o regime que as quis mães silenciosas produziu, pela guerra e pela Resistência, uma geração de mulheres que não voltaria ao silêncio — ainda que a República tenha demorado a ouvi-las (BRAVO; BRUZZONE, 1995; SARACENO, 2003)."
+        },
+        {
+          "number": "19.5.",
+          "title": "Agência, consenso e coerção: o debate",
+          "content": "A historiografia das mulheres sob o fascismo organizou-se em torno de uma tensão: as mulheres foram sobretudo vítimas de um regime patriarcal e totalitário, ou foram também agentes que negociaram, aderiram e, por vezes, se beneficiaram dele? As primeiras obras, nos anos 1970, enfatizaram a opressão: a batalha demográfica como violência de Estado sobre o corpo, a expulsão do trabalho, a ideologia da mãe doméstica. Meldini, em particular, leu a política familiar fascista como um projeto coerente de subordinação feminina a serviço do capital e do Estado (MELDINI, 1975; DE GRAZIA, 1992).\n\nVictoria de Grazia deslocou o eixo ao mostrar que o Estado fascista, para governar as mulheres, precisou também de lhes oferecer algo: assistência, organizações, reconhecimento público da maternidade, espaços de sociabilidade. As mulheres responderam de formas variadas — adesão convicta, uso pragmático, indiferença, evasão silenciosa, oposição — conforme a classe, a região, a idade e a cultura política. Essa leitura, hoje dominante, não absolve o regime: mostra que o poder fascista sobre as mulheres funcionou mais pela inclusão subordinada do que pela pura repressão, o que o torna historicamente mais interessante e politicamente mais instrutivo (DE GRAZIA, 1992; WILLSON, 2010).\n\nPerry Willson aprofundou esse caminho estudando as dirigentes e militantes dos Fasci Femminili. As suas biografias revelam mulheres que encontraram no fascismo uma carreira, uma identidade pública e uma autoridade que a sociedade liberal lhes negava — e que defenderam, por isso, um regime que negava direitos às mulheres em geral. O paradoxo é apenas aparente: os regimes autoritários frequentemente mobilizam grupos subordinados contra a sua própria emancipação coletiva, oferecendo reconhecimento individual em troca de lealdade. O caso italiano, comparado por Willson e De Grazia ao das organizações femininas nazistas e franquistas, mostra um padrão europeu com variantes nacionais (WILLSON, 2010; DE GRAZIA, 1992).\n\nOutros especialistas corrigiram ênfases. Carl Ipsen mostrou que a política demográfica deve ser lida também como resposta a medos europeus partilhados sobre a queda da natalidade, e não apenas como delírio mussoliniano; David Horn ligou-a à medicina social e ao eugenismo latino; Chiara Saraceno inseriu-a na longa história do bem-estar familista italiano, que atravessa fascismo e República. Em conjunto, esses trabalhos deslocaram a pergunta de por que as mulheres não resistiram para como o poder de gênero funcionou, quem o exerceu, com que instrumentos e com que limites — pergunta mais produtiva e mais fiel às fontes (IPSEN, 1996; HORN, 1994; SARACENO, 2003).\n\nO balanço atual pode ser formulado assim: o fascismo foi um regime profundamente desigual quanto ao gênero, que codificou a subordinação feminina, vigiou a reprodução e puniu a autonomia; ao mesmo tempo, mobilizou milhões de mulheres, deu a algumas poder e a muitas uma experiência de vida pública, e fracassou no seu objetivo demográfico central diante das decisões privadas das famílias. As mulheres italianas não foram nem heroínas resistentes em bloco nem massa consensual: foram, como os homens, divididas entre adesão, acomodação, evasão e oposição, com a diferença de que o regime lhes reservava um papel que tornava cada uma dessas escolhas também uma escolha sobre o próprio corpo e a própria família. É por isso que a história de gênero não é um capítulo lateral do fascismo, mas uma das suas chaves (DE GRAZIA, 1992; WILLSON, 2010; GENTILE, 2002)."
+        }
+      ]
+    },
+    {
+      "number": "20",
+      "title": "CAPÍTULO 20 — IGREJA, PIO XI, PIO XII E O FASCISMO",
+      "content": "A relação entre a Igreja católica e o fascismo italiano foi uma das mais consequentes e das mais disputadas do século XX. A Itália era um país de maioria católica, sede do papado, e a chamada questão romana — o conflito aberto em 1870 com a tomada de Roma pelo Estado italiano — permanecia formalmente sem solução quando Mussolini chegou ao poder. O fascismo, nascido anticlerical em parte das suas origens, compreendeu cedo que não governaria a Itália contra a Igreja; a Igreja, por sua vez, viu no regime um baluarte contra o socialismo e o comunismo e uma oportunidade de recuperar espaço público, escolas e influência sobre a família. Desse encontro de interesses nasceu um acordo histórico, os Pactos de Latrão de 1929, e uma convivência feita de colaboração, concorrência e conflitos periódicos, que atravessou o pontificado de Pio XI e o de Pio XII e deixou marcas profundas na Itália republicana (POLLARD, 2008; KERTZER, 2014; VENTRESCA, 2013).\n\nA historiografia desse tema é vasta e polarizada. A memória católica tradicional enfatizou os conflitos — a defesa da Ação Católica em 1931, as encíclicas contra o nazismo e o comunismo, a proteção aos perseguidos durante a guerra. A crítica laica e, depois, a pesquisa arquivística enfatizaram a colaboração: o apoio à guerra da Etiópia, o silêncio diante das leis raciais, a cautela de Pio XII diante do Holocausto. A abertura dos arquivos vaticanos do pontificado de Pio XII, em março de 2020, deu novo fôlego ao debate, permitindo verificar documentos antes inacessíveis, ainda que a massa arquivística seja enorme e a sua exploração esteja apenas começando. Especialistas como John Pollard, David Kertzer, Robert Ventresca, Hubert Wolf e Emma Fattorini representam posições distintas dentro de um campo que já não admite simplificações (POLLARD, 2008; KERTZER, 2014; VENTRESCA, 2013; WOLF, 2010; FATTORINI, 2007).\n\nEsta seção aprofunda os Pactos de Latrão, examina o conflito de 1931 e a encíclica Non abbiamo bisogno, a encíclica Mit brennender Sorge de 1937 e a reação vaticana às leis raciais, e, por fim, Pio XII diante da guerra e do Holocausto. O fio condutor é a distinção entre três planos que a polêmica frequentemente confunde: a diplomacia vaticana, com os seus cálculos de Estado; a doutrina, com as suas condenações do totalitarismo e do racismo; e a prática dos bispos, padres e fiéis italianos, que variou do entusiasmo fascista à proteção dos perseguidos (POLLARD, 2008; VENTRESCA, 2013).",
+      "subsections": [
+        {
+          "number": "20.1.",
+          "title": "Os Pactos de Latrão aprofundados: acordo e preço",
+          "content": "Os Pactos de Latrão, assinados em 11 de fevereiro de 1929 por Mussolini e pelo cardeal secretário de Estado Pietro Gasparri, compunham-se de três instrumentos: um tratado que reconhecia a soberania da Santa Sé sobre a Cidade do Vaticano e encerrava a questão romana; uma concordata que regulava o estatuto da Igreja na Itália, com ensino religioso nas escolas públicas, reconhecimento civil do casamento católico e financiamento estatal do clero; e uma convenção financeira que indenizava a Santa Sé pelas perdas territoriais de 1870. Para Mussolini, foi um triunfo de legitimidade: o homem que resolvera a questão que os governos liberais não haviam resolvido. Para Pio XI, foi a garantia de independência do papado e de espaço institucional para a Igreja na sociedade italiana (POLLARD, 2008; KERTZER, 2014).\n\nO preço político do acordo foi pago, em primeiro lugar, pelo catolicismo democrático. O Partido Popular de Luigi Sturzo, que representava os católicos na política parlamentar, já havia sido sacrificado nos anos anteriores, com o exílio de Sturzo em 1924 sob pressão combinada do regime e do Vaticano. Com a concordata, a Igreja renunciava, na prática, a uma presença política autônoma em troca de uma presença religiosa e social protegida. Alcide De Gasperi, último secretário do Partido Popular, preso em 1927, encontraria refúgio como bibliotecário no Vaticano — imagem perfeita de uma geração católica afastada da política e à espera de tempos melhores (POLLARD, 2008; VENTRESCA, 2013).\n\nA concordata também inseriu a Igreja na engrenagem do regime. Os bispos prestavam juramento de fidelidade ao Estado, o clero recebia côngruas estatais, as organizações católicas — sobretudo a Ação Católica — eram toleradas como associações religiosas, desde que não fizessem política. Em troca, a Igreja oferecia ao fascismo uma legitimidade moral imensa junto à população católica, especialmente rural e de classe média: o Duce que fizera as pazes com o papa não podia ser um inimigo da religião. David Kertzer, com base nos arquivos vaticanos de Pio XI, documentou a intensidade dessa colaboração nos anos 1930, incluindo o apoio episcopal à guerra da Etiópia, apresentada por muitos bispos como missão civilizadora e católica (KERTZER, 2014; POLLARD, 2008).\n\nSeria errado, contudo, ler os Pactos apenas como rendição da Igreja. Pio XI, papa autoritário e anticomunista, mas também defensor intransigente dos direitos da Igreja, via no acordo um instrumento para recristianizar a sociedade italiana, disputando com o fascismo a formação das consciências, sobretudo dos jovens. O regime, por sua vez, queria católicos obedientes e uma Igreja que abençoasse a nação sem pretender governá-la. As duas pretensões — a totalitária do fascismo, que exigia a fé exclusiva dos italianos, e a universal da Igreja, que não podia aceitar um Estado que se fizesse religião — eram, no fundo, incompatíveis. Os conflitos dos anos seguintes nasceram dessa incompatibilidade estrutural (GENTILE, 2002; POLLARD, 2008; FATTORINI, 2007).\n\nA herança dos Pactos atravessou o fascismo. A Constituição republicana de 1948, com o voto inclusive dos comunistas de Togliatti, manteve a concordata, revista apenas em 1984. A Democracia Cristã, partido dominante do pós-guerra, nasceu da rede católica preservada sob o regime. Compreender Latrão é, portanto, compreender não só a relação Igreja-fascismo, mas a estrutura da Itália democrática, na qual a Igreja manteve um estatuto privilegiado muito depois da queda de Mussolini (GINSBORG, 1990; POLLARD, 2008)."
+        },
+        {
+          "number": "20.2.",
+          "title": "1931: Ação Católica e Non abbiamo bisogno",
+          "content": "O primeiro grande conflito aberto entre regime e Igreja explodiu em 1931, em torno da Ação Católica. O fascismo, que enquadrava a juventude nas suas organizações — Balilla, Avanguardisti, Grupos Universitários Fascistas —, não tolerava uma organização juvenil católica concorrente, com centenas de milhares de membros, círculos culturais e esportivos e uma formação moral alternativa. Na primavera de 1931, após uma campanha de imprensa e violências esquadrista contra sedes católicas, o governo dissolveu os círculos juvenis da Ação Católica, acusando-os de fazer política sob cobertura religiosa (POLLARD, 2008; KERTZER, 2014).\n\nPio XI respondeu com a encíclica Non abbiamo bisogno, publicada em junho de 1931, uma das condenações mais claras do fascismo já feitas por um papa. O texto denunciava a violência contra a Ação Católica, rejeitava a pretensão do Estado de monopolizar a educação da juventude e criticava a idolatria do Estado e da nação como uma forma de paganismo político. Sem romper com o regime — a encíclica distinguia entre o fascismo como governo e as suas pretensões totalitárias —, Pio XI traçava um limite doutrinário: o Estado não é Deus, e a Igreja não renunciaria a formar os jovens (PIO XI, 1931; POLLARD, 2008; FATTORINI, 2007).\n\nO desfecho foi um compromisso. Em setembro de 1931, um acordo restaurou a Ação Católica com limites estritos: nada de esporte competitivo, nada de política, atividades apenas religiosas e formativas, sob controle dos bispos. O regime obtinha a despolitização da organização; a Igreja salvava a sua existência e a sua rede capilar de paróquias e círculos. Historiadores divergem sobre quem venceu: para Pollard, a Igreja preservou o essencial, uma presença social organizada que sobreviveria ao regime; para Kertzer, o episódio mostrou os limites da resistência vaticana, sempre pronta a negociar a substância em troca da sobrevivência institucional (POLLARD, 2008; KERTZER, 2014).\n\nO conflito de 1931 teve, contudo, um efeito formativo duradouro. Uma geração de jovens católicos — entre eles futuros dirigentes da Democracia Cristã, como Aldo Moro e Giulio Andreotti — aprendeu na Ação Católica a distinguir entre fé e regime, a organizar-se e a pensar a política a partir de valores próprios. Quando o fascismo caiu, essa rede forneceu quadros, linguagem e legitimidade ao catolicismo democrático. A resistência católica ao totalitarismo foi, assim, menos uma oposição frontal do que uma preservação de autonomia — estratégia que os seus defensores apresentam como prudência e os seus críticos como cumplicidade silenciosa (VENTRESCA, 2013; POLLARD, 2008).\n\nAo longo dos anos 1930, a convivência prosseguiu entre colaboração e atritos. A Igreja apoiou a campanha demográfica, a luta contra o comunismo na Espanha e, em grande parte, a guerra da Etiópia; protestou contra a introdução de elementos neopagãos na cultura fascista, contra a aproximação à Alemanha nazista e contra a perseguição aos judeus convertidos. Pio XI, envelhecido e doente, tornou-se nos últimos anos mais crítico do regime e do nazismo, preparando, segundo vários testemunhos, uma encíclica contra o racismo que a sua morte, em fevereiro de 1939, deixou inédita. O texto preparado, conhecido como Humani generis unitas, só seria publicado décadas depois pelos historiadores (FATTORINI, 2007; KERTZER, 2014; POLLARD, 2008)."
+        },
+        {
+          "number": "20.3.",
+          "title": "Mit brennender Sorge, leis raciais e o Vaticano",
+          "content": "Em março de 1937, Pio XI publicou, em alemão, a encíclica Mit brennender Sorge, dirigida aos bispos e fiéis da Alemanha nazista. O texto, redigido com a colaboração do cardeal Eugenio Pacelli, secretário de Estado e futuro Pio XII, denunciava as violações da concordata alemã, a perseguição à Igreja e, sobretudo, a ideologia racial e a divinização do Estado e da raça como incompatíveis com o cristianismo. Lida dos púlpitos alemães em segredo, a encíclica provocou represálias nazistas contra o clero. Cinco dias depois, a encíclica Divini Redemptoris condenava o comunismo ateu: Pio XI colocava, assim, os dois totalitarismos sob juízo doutrinário, ainda que com pesos diplomáticos distintos (PIO XI, 1937; WOLF, 2010; POLLARD, 2008).\n\nA importância de Mit brennender Sorge para a Itália foi indireta, mas real. Ela mostrava que o Vaticano era capaz de condenar publicamente um regime aliado de Mussolini, e foi lida pelos antifascistas como sinal de que a Igreja não abençoava incondicionalmente o Eixo. Ao mesmo tempo, a encíclica não nomeava Hitler nem o nazismo, mantinha a linguagem diplomática e não foi seguida de ruptura: o padrão vaticano de condenação doutrinária sem confronto político aberto repetia-se. Hubert Wolf, estudando os arquivos de Pio XI e de Pio XII, sublinhou essa tensão permanente entre a palavra profética e o cálculo diplomático na Santa Sé (WOLF, 2010; VENTRESCA, 2013).\n\nO teste mais grave veio em 1938, com as leis raciais italianas. O Manifesto da raça, a expulsão dos judeus das escolas e das profissões, a proibição dos casamentos mistos e a revogação da cidadania dos judeus estrangeiros atingiram uma comunidade de cerca de 45 mil a 50 mil pessoas, integrada havia gerações na sociedade italiana. Pio XI protestou, em discursos e por via diplomática, sobretudo contra a proibição dos casamentos entre católicos e judeus convertidos, que violava a concordata; a Santa Sé também objetou ao racismo biológico como contrário à unidade do gênero humano. Mas não houve encíclica pública de condenação das leis raciais, nem ruptura com o regime, e grande parte do episcopado italiano silenciou ou se acomodou (KERTZER, 2014; POLLARD, 2008; FATTORINI, 2007).\n\nEsse silêncio relativo é um dos pontos centrais da crítica historiográfica. Kertzer argumentou que a prioridade vaticana era preservar a concordata e a posição institucional da Igreja, mesmo ao preço de não defender publicamente os judeus italianos; a defesa limitou-se, em grande parte, aos convertidos ao catolicismo, cuja situação sacramental tocava diretamente a Igreja. Pollard e Ventresca, sem negar a cautela, lembram os protestos reais de Pio XI, a sua crescente hostilidade ao antissemitismo de Estado e o fato de que a encíclica antirracista preparada nos seus últimos meses indicava uma condenação mais ampla, interrompida pela morte. O debate não é sobre fatos isolados, mas sobre o peso a dar à intenção, ao gesto público e ao resultado (KERTZER, 2014; POLLARD, 2008; VENTRESCA, 2013).\n\nPara os judeus italianos, a consequência prática foi uma perseguição administrativa e social entre 1938 e 1943 — perda de empregos, de escolas, de direitos — que preparou o terreno para a deportação após a ocupação alemã, quando cerca de 8 mil judeus da Itália foram deportados e assassinados, a maioria em Auschwitz. A historiografia distingue, por isso, duas fases e duas responsabilidades: a do fascismo italiano, que criou a categoria jurídica do judeu e o excluiu da nação, e a da ocupação alemã e da República de Salò, que executaram a deportação e o extermínio. A Igreja, que poderia ter sido uma voz pública contra a primeira fase, falou sobretudo na segunda, e então de forma desigual, entre o silêncio diplomático do topo e a proteção concreta de muitos conventos e paróquias (SARFATTI, 2000; KERTZER, 2014; POLLARD, 2008)."
+        },
+        {
+          "number": "20.4.",
+          "title": "Pio XII, a guerra e o Holocausto: arquivos abertos",
+          "content": "Eugenio Pacelli tornou-se Pio XII em março de 1939, meses antes do início da Segunda Guerra Mundial. Diplomata de carreira, antigo núncio na Alemanha, ele conduziu a Santa Sé durante a guerra com uma estratégia de neutralidade formal, mediação discreta e assistência humanitária, evitando condenações públicas nominais aos agressores. Essa estratégia tornou-se, depois da guerra, o centro de uma das polêmicas historiográficas e morais mais longas do século XX: Pio XII fez o que podia para salvar vidas em silêncio, ou o seu silêncio público diante do Holocausto foi uma falha moral e política? A abertura dos arquivos do seu pontificado, em 2020, não encerrou a questão, mas permitiu fundamentá-la em documentos novos (VENTRESCA, 2013; WOLF, 2010; KERTZER, 2022).\n\nOs fatos básicos são conhecidos. O Vaticano soube, desde 1941-1942, por relatórios de núncios, bispos e fontes próprias, das deportações e dos assassinatos em massa de judeus na Europa oriental. Pio XII fez alusões públicas ao sofrimento de inocentes por causa da sua nacionalidade ou raça, sobretudo na mensagem de Natal de 1942, mas nunca nomeou publicamente os judeus como vítimas nem os nazistas como carrascos. Ao mesmo tempo, a diplomacia vaticana interveio em casos concretos — na Eslováquia, na Hungria, na Croácia, na própria Itália — e redes católicas esconderam milhares de perseguidos, incluindo, em Roma após a razia de outubro de 1943, judeus acolhidos em conventos, paróquias e instituições eclesiásticas, com conhecimento e, segundo vários testemunhos, incentivo do papa (VENTRESCA, 2013; POLLARD, 2008; KERTZER, 2022).\n\nOs defensores de Pio XII, entre eles historiadores que estudaram a diplomacia vaticana, argumentam que um protesto público teria provocado represálias contra católicos e judeus, fechado os canais de ajuda discreta e exposto Roma e o Vaticano à ocupação, sem deter a máquina de extermínio nazista; lembram ainda o anticomunismo do papa, que temia a expansão soviética tanto quanto o nazismo, e a sua convicção de que a Igreja devia preservar-se como instituição para o pós-guerra. Os críticos respondem que a autoridade moral do papado exigia uma palavra pública e inequívoca, que o silêncio foi lido pelos perpetradores como tolerância e pelos perseguidos como abandono, e que a prioridade dada à preservação institucional e ao anticomunismo pesou mais do que a defesa das vítimas (VENTRESCA, 2013; WOLF, 2010; KERTZER, 2022).\n\nOs documentos tornados acessíveis desde 2020 trouxeram elementos para os dois lados e, sobretudo, maior precisão. Pesquisas de Hubert Wolf e de outros historiadores mostraram o conhecimento detalhado que chegava ao Vaticano sobre o extermínio, as discussões internas sobre a oportunidade de um protesto e as razões — medo de represálias, de prejudicar os católicos alemães, de favorecer a propaganda aliada ou soviética — pelas quais ele não foi feito. Outros documentos confirmaram intervenções concretas de salvamento e a pressão vaticana em casos específicos. O quadro que emerge não é o de um papa indiferente nem o de um herói da resistência, mas o de um diplomata que escolheu, conscientemente, a via da discrição, com os custos morais que essa escolha implicou (WOLF, 2010; KERTZER, 2022).\n\nNa Itália ocupada, a prática católica foi plural. Houve bispos e padres que colaboraram com Salò, capelães das formações fascistas e pregadores do anticomunismo a qualquer preço; houve também padres partigiani, paróquias que esconderam judeus e fugitivos, e religiosos assassinados em represálias. Essa pluralidade impede tanto a absolvição coletiva quanto a condenação coletiva da Igreja italiana. O que a historiografia pode afirmar com segurança é que a instituição, como tal, sobreviveu à guerra com a sua rede intacta e com prestígio reforçado junto a uma população exausta — e que esse resultado, desejado por Pio XII, foi alcançado também pelo preço de uma palavra pública que nunca foi pronunciada com a clareza que as vítimas esperavam (POLLARD, 2008; VENTRESCA, 2013; GINSBORG, 1990)."
+        },
+        {
+          "number": "20.5.",
+          "title": "Colaboração, resistência e juízo histórico",
+          "content": "O debate sobre Igreja e fascismo sofreu, durante décadas, de um problema de fontes: os arquivos vaticanos eram fechados, e cada lado projetava sobre o silêncio documental as suas convicções. A abertura progressiva — dos arquivos de Pio XI, explorados por Kertzer, Fattorini e Pollard, aos de Pio XII, abertos em 2020 e estudados por Wolf, Ventresca e uma nova geração — deslocou a discussão para o terreno da prova. O resultado não foi um consenso, mas um mapa mais preciso de acordos, conflitos, silêncios e gestos de proteção, no qual as perguntas mudaram: já não se pergunta apenas se a Igreja apoiou ou resistiu ao fascismo, mas quando, quem, com que instrumentos e a que preço (POLLARD, 2008; KERTZER, 2014; WOLF, 2010).\n\nEmma Fattorini, estudando Pio XI, insistiu na dimensão religiosa do conflito: para o papa, o fascismo e o nazismo eram, no fundo, religiões políticas concorrentes, que pretendiam ocupar o lugar de Deus na consciência dos fiéis; a sua oposição cresceu à medida que essa pretensão se tornou explícita, com o culto do Duce, o racismo e a aliança com Berlim. John Pollard, por sua vez, enfatizou a lógica institucional: a Santa Sé agia como Estado pequeno e como Igreja universal, protegendo a sua liberdade de ação em qualquer regime, o que explica tanto os acordos com Mussolini e Hitler quanto os protestos quando a liberdade da Igreja era atingida (FATTORINI, 2007; POLLARD, 2008).\n\nDavid Kertzer apresentou a leitura mais crítica: com base nos arquivos, sustentou que a colaboração vaticana com o fascismo foi profunda e prolongada, que o antijudaísmo tradicional da Igreja facilitou a acomodação às leis raciais e que a prioridade institucional prevaleceu sobre a defesa dos perseguidos. Robert Ventresca e Hubert Wolf, sem absolver os silêncios, reconstruíram com mais simpatia os dilemas de Pio XII e a rede de ajuda discreta, advertindo contra juízos anacrônicos que ignoram o medo real de represálias e a incerteza da guerra. Entre essas posições, a historiografia atual tende a reconhecer simultaneamente a colaboração estrutural dos anos 1930, os conflitos reais em torno da autonomia da Igreja e a insuficiência da resposta pública diante da perseguição antissemita (KERTZER, 2014; VENTRESCA, 2013; WOLF, 2010).\n\nUm ponto de convergência merece destaque: a relação Igreja-fascismo não pode ser reduzida à biografia de dois papas. Ela envolveu bispos que abençoaram os estandartes fascistas e bispos que protegeram perseguidos, padres esquadrista e padres partigiani, fiéis que viram em Mussolini o restaurador da ordem católica e fiéis que viram nele um tirano. A Ação Católica formou tanto quadros do regime quanto quadros da futura Democracia Cristã. Essa pluralidade interna é, em si, um dado histórico: a Igreja italiana não foi um bloco, e a sua história sob o fascismo é também a história das escolhas divergentes dos católicos italianos (POLLARD, 2008; GINSBORG, 1990; VENTRESCA, 2013).\n\nO juízo histórico que esta seção sustenta é, por isso, diferenciado. Os Pactos de Latrão deram ao fascismo uma legitimidade que ele não tinha e à Igreja uma proteção que ela desejava; o preço foi o sacrifício do catolicismo democrático e uma colaboração que, nos anos 1930, chegou ao apoio à guerra colonial. Contra o totalitarismo, a Igreja defendeu a sua autonomia e, em encíclicas importantes, condenou a idolatria do Estado e da raça; mas fê-lo, quase sempre, sem romper com os regimes e sem nomear as vítimas com a clareza que o momento exigia. Pio XII salvou vidas em silêncio e, em silêncio, deixou de dizer a palavra pública que só ele poderia dizer. Reconhecer as duas metades dessa frase é a condição para uma história da Igreja sob o fascismo que não seja nem apologética nem panfletária (POLLARD, 2008; KERTZER, 2014; WOLF, 2010)."
+        }
+      ]
+    },
+    {
+      "number": "21",
+      "title": "CAPÍTULO 21 — VÍTIMAS, REPRESSÃO E VIOLÊNCIA COLONIAL: NÚMEROS EM DEBATE",
+      "content": "Contar as vítimas do fascismo italiano é uma operação historiográfica antes de ser uma operação aritmética. Não existe um único universo de mortos, presos, internados e deportados que possa ser somado sem distinguir período, território, categoria jurídica, causa da morte e tipo de fonte, porque a violência de 1919-1922, a repressão legalizada do regime, as guerras coloniais na Líbia e na Etiópia, a perseguição antissemita e a guerra civil de 1943-1945 produziram registros muito diferentes: relatórios de prefeitos e de polícia, sentenças de tribunais, fichas de confinados, relatórios militares, censos coloniais incompletos, listas nominais de deportados e memórias posteriores interessadas em ampliar ou reduzir o balanço. A historiografia mais cuidadosa, por isso, não oferece um total único e fechado, mas faixas acompanhadas do método que as gerou, e trata divergências não como simples erro de um dos lados, mas como efeito de definições distintas do que se está contando (GENTILE, 2002; LABANCA, 2002; PAVONE, 1991). Essa precaução não relativiza a violência: ela impede que números frágeis sejam usados, em sentido contrário, para negar violências documentadas por fontes primárias convergentes, como o uso de gases na Etiópia, os campos de internamento na Cirenaica ou as deportações de judeus depois de 1943 (DEL BOCA, 1996; SARFATTI, 2000; PICCIOTTO, 2002).\n\nTambém é preciso separar três planos que a polêmica pública frequentemente confunde. O primeiro é o da responsabilidade política e institucional, que pode ser estabelecida por ordens, leis, discursos, cadeia de comando e tolerância sistemática, mesmo quando o número exato de mortos permanece incerto. O segundo é o da magnitude demográfica, que depende de censos, registros de óbitos e estimativas de população anterior e posterior, raramente disponíveis com a mesma qualidade na Itália metropolitana, na Líbia e na Etiópia. O terceiro é o da memória, na qual Estados, associações de vítimas, partidos e comunidades produziram totais com funções comemorativas ou legitimadoras, nem sempre compatíveis com os critérios da pesquisa histórica (FOCARDI, 2013; BATTINI, 2003). Manter esses planos distintos permite reconhecer, ao mesmo tempo, que algumas cifras consagradas são exageradas, que outras foram produzidas pela própria máquina repressiva para minimizar seus efeitos e que a incerteza quantitativa não equivale a equivalência moral entre agressores e agredidos (ROCHAT, 2005; TRAVERSO, 2001).",
+      "subsections": [
+        {
+          "number": "21.1.",
+          "title": "O esquadrismo e os mortos da violência política, 1919-1922",
+          "content": "A violência que precedeu e preparou a Marcha sobre Roma não foi um episódio lateral da ascensão fascista, mas um de seus instrumentos centrais de destruição das organizações operárias e camponesas, de intimidação de administradores locais e de demonstração, perante proprietários, autoridades e classe média, de que o Estado liberal já não monopolizava a força. Angelo Tasca, escrevendo no exílio e a partir de documentação partidária e jornalística, já descrevia o esquadrismo como uma guerra civil de baixa intensidade travada sobretudo no vale do Pó, na Toscana e em outras áreas de forte organização socialista, com expedições punitivas contra câmaras do trabalho, cooperativas, prefeituras socialistas, jornais e sedes sindicais (TASCA, 1938). A pesquisa posterior, baseada em arquivos policiais, judiciais e locais, confirmou o caráter organizado e financiado de muitas squadre, sem reduzir o fenômeno a uma ordem única emanada de Mussolini: houve iniciativa local de ras, proprietários agrários e oficiais desmobilizados, tolerância ou colaboração de forças da ordem e uma direção nacional que ora incentivava, ora tentava disciplinar a violência conforme as necessidades da negociação política (GENTILE, 1989; REICHARDT, 2002; MILLAN, 2014).\n\nOs números de mortos desse período devem ser apresentados em faixa e com o recorte explícito. As estimativas agregadas mais citadas para a violência política em toda a Itália entre 1919 e outubro de 1922 situam-se, em ordem de grandeza, entre cerca de dois mil e três mil mortos, somando fascistas, socialistas, comunistas, populares, republicanos, policiais, militares e civis atingidos em confrontos, atentados, expedições punitivas e repressão estatal, com forte concentração em 1921 e 1922; trata-se de uma faixa reconstruída a partir de séries policiais, imprensa e levantamentos locais, não de um registro nacional homogêneo de óbitos por causa política (FABBRI, 2009; BOSWORTH, 2006). Dentro desse total, as listas fascistas de “mártires” produzidas durante o regime contavam algumas centenas de mortos atribuídos ao campo fascista até a Marcha, enquanto levantamentos antifascistas e estudos locais indicam que a maioria das vítimas identificáveis pertencia às organizações operárias e camponesas atacadas, proporção que varia conforme a província e conforme se incluam ou não mortos em confrontos armados dos dois lados (FRANZINELLI, 2003; MILLAN, 2014). Por isso, qualquer frase do tipo “o esquadrismo matou exatamente X pessoas” deve ser evitada: o que a documentação sustenta com segurança é a assimetria da violência, sua função política e sua escala de milhares de mortos e de um número muito maior de feridos, espancados, expulsos de suas cidades e privados de organizações, e não um total pontual comparável a um censo (REICHARDT, 2002; FABBRI, 2009).\n\nA divergência entre as contagens tem causas identificáveis. Primeiro, as fontes policiais do período tendiam a registrar como “confrontos” ou “incidentes” episódios em que uma expedição armada atacava uma sede desarmada, apagando a direção da agressão. Segundo, a imprensa partidária, fascista e antifascista, selecionava os mortos que serviam à própria narrativa e nem sempre distinguia mortos imediatos, mortos dias depois em hospital e desaparecidos. Terceiro, muitos episódios locais só foram reconstruídos décadas depois, por história oral e arquivos municipais, o que eleva os totais em algumas províncias e os corrige em outras (FRANZINELLI, 2003; MILLAN, 2014). Quarto, o recorte temporal altera o resultado: contar apenas até a Marcha sobre Roma, em outubro de 1922, produz um número; estender até as eleições de 1924 e ao assassinato de Matteotti, incluindo a violência contra a oposição já sob governo Mussolini, produz outro, maior; e incluir a violência fascista posterior à consolidação ditatorial mistura esquadrismo fundacional com repressão de Estado (GENTILE, 1989; TASCA, 1938). A comparação com outros países europeus do pós-Primeira Guerra, feita por Reichardt para Itália e Alemanha, mostra ainda que a letalidade italiana foi menor que a das guerras civis e contrarrevoluções da Europa centro-oriental, mas politicamente decisiva porque atingiu seletivamente a infraestrutura organizativa adversária sem provocar, até 1922, uma resposta estatal capaz de desarmar as squadre (REICHARDT, 2002; MANN, 2004).\n\nEssa violência também não terminou com a chegada de Mussolini ao governo. Entre outubro de 1922 e 1925, a Milícia Voluntária para a Segurança Nacional institucionalizou parte do esquadrismo, enquanto dissidentes fascistas, opositores e minorias linguísticas nas fronteiras continuaram expostos a agressões, demissões e intimidação; o assassinato do deputado socialista Giacomo Matteotti, em junho de 1924, após sua denúncia das violências e fraudes eleitorais, foi o episódio mais conhecido, mas não o único, dessa transição entre violência de movimento e violência de regime (TASCA, 1938; GENTILE, 1989). A historiografia debate o grau de comando direto de Mussolini sobre cada episódio, inclusive no caso Matteotti, mas converge quanto ao ambiente de impunidade criado pela proteção política aos executores e pela recusa inicial de uma ruptura com os ras mais violentos (BOSWORTH, 2006; FRANZINELLI, 2003). Para o balanço de vítimas, portanto, 1919-1922 deve ser lido como fase de uma sequência mais longa, e não como parêntese encerrado pela legalidade aparente da nomeação de Mussolini pelo rei."
+        },
+        {
+          "number": "21.2.",
+          "title": "Tribunal Especial, confino, OVRA e a repressão legalizada",
+          "content": "Depois das leis chamadas fascistíssimas de 1925-1926, a repressão deixou de depender principalmente das squadre e passou a operar por instrumentos jurídicos e administrativos: dissolução de partidos e sindicatos não fascistas, censura, lei de segurança pública, restabelecimento da pena de morte para crimes contra o Estado, criação do Tribunal Especial para a Defesa do Estado e generalização do confino di polizia, isto é, o desterro administrativo de opositores para ilhas e localidades isoladas sem processo judicial comum (AQUARONE, 1965; GENTILE, 2002). Essa legalização não significou moderação em sentido liberal; significou previsibilidade burocrática, fichamento permanente e capacidade de atingir redes inteiras por meio de informantes, interceptação de correspondência e vigilância de exilados e de suas famílias. A polícia política, reorganizada sob Arturo Bocchini e conhecida pela sigla OVRA, cuja expansão exata permanece discutida, articulou questure, carabinieri, milícia, consulados e uma rede de fiduciários dentro e fora da Itália (CANALI, 2004; FRANZINELLI, 2003).\n\nOs números do Tribunal Especial são dos mais sólidos do regime porque derivam de sentenças conservadas. Para o período de funcionamento entre 1927 e 1943, os levantamentos a partir dos registros do tribunal indicam cerca de 5.600 réus julgados, aproximadamente 4.600 condenados e perto de mil absolvidos, com penas que somaram dezenas de milhares de anos de prisão e com 31 condenações à morte, das quais a maioria foi executada, concentradas sobretudo em casos de atentados, espionagem e, depois de 1940, delitos ligados à guerra; as pequenas variações entre autores decorrem de incluir ou não processos anulados, réus julgados à revelia e a fase final de 1943 (AQUARONE, 1965; CANALI, 2004). Esses totais, contudo, subestimam a repressão total, porque a maior parte dos atingidos nunca passou pelo Tribunal Especial: foi advertida, vigiada, demitida, impedida de trabalhar, confinada administrativamente ou processada por tribunais comuns e militares sob acusações políticas disfarçadas (POESIO, 2011; CANALI, 2004). Comparar apenas execuções judiciais entre Itália fascista e Alemanha nazista, portanto, produz uma imagem enganosa de brandura se não forem incluídos confino, violência colonial, perseguição racial e guerra civil (GENTILE, 2002; MANN, 2004).\n\nO confino atingiu, entre 1926 e 1943, uma ordem de grandeza de doze a treze mil providências contra pessoas, segundo as reconstruções baseadas nos arquivos do Ministério do Interior, com duração variável de meses a cinco anos, renovável, e com destino frequente às ilhas de Lipari, Ponza, Ventotene, Ustica, Lampedusa e Tremiti ou a municípios isolados do sul; outros milhares receberam ammonizione, medida de vigilância especial que restringia circulação, horários e contatos sem desterro (POESIO, 2011; DAL PONT; CAROLINI, 1983). As categorias atingidas mudaram com o tempo: comunistas, socialistas e anarquistas predominaram nos primeiros anos; depois foram incluídos liberais, católicos antifascistas, separatistas, homossexuais enquadrados por normas de polícia, testemunhas de Jeová, eslovenos e croatas das fronteiras orientais e, após 1938 e sobretudo após 1940, judeus estrangeiros e italianos em internamento distinto, que não deve ser confundido juridicamente com o confino político clássico (CAPOGRECO, 2004; POESIO, 2011). A mortalidade direta no confino foi baixa em comparação com campos de outros regimes, mas o instrumento produziu separação familiar, ruína econômica, doença, suicídios e um efeito dissuasório muito mais amplo que o número de confinados, porque cada providência sinalizava a vizinhos, empregadores e parentes o custo da dissidência (CANALI, 2004; POESIO, 2011).\n\nA dimensão da vigilância aparece no Casellario Politico Centrale, o fichário central de opositores, cujos fascículos pessoais alcançaram a ordem de uma centena e meia de milhares ao longo do regime, número que mede fichamento e não necessariamente prisão, e que inclui mortos, exilados e pessoas vigiadas por suspeita remota (CANALI, 2004). Quanto aos informantes da OVRA, as estimativas variam de alguns milhares de fiduciários ativos em dado momento a redes muito maiores se forem contados colaboradores ocasionais, policiais, funcionários consulares e delatores espontâneos; Franzinelli e Canali, trabalhando com arquivos abertos depois da guerra, mostram pagamentos, relatórios e infiltrações em partidos clandestinos e no exílio, mas advertindo que listas póstumas de “espiões” misturam agentes, informantes ocasionais e pessoas falsamente acusadas, razão pela qual um total único de espiões não é metodologicamente defensável (CANALI, 2004; FRANZINELLI, 2003). O ponto historiográfico central não é um número de espiões, e sim a combinação de repressão seletiva, corrupção e penetração das oposições, que ajuda a explicar por que a resistência interna permaneceu fragmentada até a crise da guerra, sem que isso autorize a tese de um consenso total e espontâneo da população (GENTILE, 2002; BOSWORTH, 2006).\n\nA repressão também atingiu de modo específico as minorias nacionais incorporadas depois da Primeira Guerra Mundial, sobretudo eslovenos e croatas da Venezia Giulia e da Ístria e alemães do Alto Ádige, submetidos a italianização forçada de nomes, fechamento de escolas e associações, transferência de funcionários e violência de fronteira; o episódio da foiba de Basovizza e os massacres de 1943-1945, tratados adiante na memória dividida, não podem ser compreendidos sem essa violência anterior, embora tampouco sejam explicados apenas por ela (PAVONE, 1991; FOCARDI, 2013). Do mesmo modo, a perseguição a homossexuais, ciganos e outros grupos não seguiu, na Itália, o mesmo caminho institucional da Alemanha nazista, mas produziu fichamento, confino, internamento em campos como o de Boiano para rom e sinti depois de 1940 e vulnerabilidade extrema sob a República Social Italiana e a ocupação alemã, tema em que os números são particularmente incompletos por causa das categorias policiais usadas nas fontes (CAPOGRECO, 2004; POESIO, 2011)."
+        },
+        {
+          "number": "21.3.",
+          "title": "Líbia: reconquista da Cirenaica, Graziani e os campos de internamento",
+          "content": "A violência colonial italiana na Líbia começou antes do fascismo, com a invasão de 1911-1912 e a guerra contra a resistência líbia e otomana, mas foi sob o regime fascista que a chamada reconquista assumiu caráter de guerra de aniquilamento da base social da resistência sanussi na Cirenaica. Depois de anos de campanhas no Fezzan, na Tripolitânia e na Cirenaica, o general Rodolfo Graziani, vice-governador da Cirenaica a partir de 1930, combinou operações móveis, bombardeios, destruição de rebanhos e poços, construção de uma barreira de arame farpado na fronteira com o Egito e deportação em massa da população seminômade do Jebel Akhdar para campos de internamento na faixa costeira, com o objetivo declarado de separar os combatentes de Omar al-Mukhtar de suas redes de abastecimento e parentesco (DEL BOCA, 1988; LABANCA, 2002; AHMIDA, 2005). Omar al-Mukhtar foi capturado e enforcado em setembro de 1931, e a resistência armada organizada foi em grande parte destruída, ao custo de uma catástrofe demográfica cuja magnitude exata continua debatida por falta de censo líbio confiável anterior às operações (DEL BOCA, 1988; ROCHAT, 2005).\n\nOs números devem ser apresentados separando internados, mortos nos campos e perdas demográficas totais. As reconstruções baseadas em relatórios italianos indicam que, entre 1930 e 1932, cerca de oitenta mil a cento e dez mil pessoas foram deportadas e internadas nos campos da Cirenaica — entre eles Soluch, Sidi Ahmed el-Megrún, Agedabia e Marsa Brega —, ordem de grandeza correspondente a uma fração muito elevada da população cirenaica estimada à época, embora os denominadores variem porque os censos coloniais subcontavam populações móveis e porque as fronteiras administrativas nem sempre coincidem com as áreas de deportação (DEL BOCA, 1988; LABANCA, 2002). Para os mortos nos campos por fome, sede, doenças, exposição e violência, as estimativas historiográficas mais citadas situam-se em dezenas de milhares, frequentemente em torno de quarenta mil, com faixas que, conforme o autor e o período incluído, vão de aproximadamente trinta mil a sessenta mil; essas faixas derivam de relatórios sanitários e militares italianos, de comparação entre internados registrados e liberados e de testemunhos líbios, e não de registro nominal completo de óbitos (DEL BOCA, 1988; AHMIDA, 2005; LABANCA, 2002). Totais muito superiores, por vezes de várias centenas de milhares ou mais para todo o período colonial líbio, circulam na memória nacionalista líbia e em polêmicas políticas; a historiografia especializada os trata com cautela quando não apresentam método demográfico, sem que isso reduza a gravidade dos campos nem transforme a faixa menor em número exato (ROCHAT, 2005; AHMIDA, 2005).\n\nO debate entre especialistas não é sobre a existência da deportação e dos campos, documentada por ordens e relatórios italianos, mas sobre intenção, classificação jurídica e magnitude. Del Boca e Labanca enfatizam o caráter punitivo e demográfico da operação, a mortalidade previsível de concentrar populações pastoris em áreas áridas sem abastecimento suficiente e a responsabilidade direta de Graziani e do governo colonial, aprovada em Roma (DEL BOCA, 1988; LABANCA, 2002). Ahmida, trabalhando também com memória oral líbia, sublinha a destruição de modos de vida, de rebanhos e de redes tribais como forma de violência colonial que não se mede apenas por cadáveres contados, e critica uma historiografia italiana por vezes centrada demais nos arquivos do colonizador (AHMIDA, 2005). Rochat, por sua vez, insiste na distinção entre guerra colonial de contrainsurgência, com crimes de guerra e mortalidade em massa, e extermínio planificado nos moldes que o século XX conheceria depois, distinção analítica que não absolve os responsáveis, mas evita anacronismo classificatório (ROCHAT, 2005). Em sentido contrário, a memória oficial fascista e parte da memória colonial italiana posterior apresentaram Graziani como pacificador e os campos como medida temporária de segurança, leitura incompatível com a duração do internamento, com as condições descritas pelas próprias inspeções italianas e com a proibição de retorno às terras do planalto, destinadas também à colonização agrícola italiana (DEL BOCA, 1988; LABANCA, 2002).\n\nA Líbia mostra, além disso, por que somar vítimas coloniais e metropolitanas em um único total pode ocultar mais do que revelar. Na Cirenaica, a violência foi exercida contra uma população muçulmana e árabe-berbere considerada coletivamente suspeita, com deportação por pertencimento territorial e tribal, e não apenas por atos individuais comprovados; na Itália, a repressão política foi seletiva e burocrática, ainda que acompanhada de violência squadristica anterior e de perseguição racial posterior. Reconhecer a diferença de escala e de critério não cria uma hierarquia de sofrimento, mas permite compreender a radicalização colonial do fascismo antes da Etiópia e das leis raciais, e a continuidade de pessoal e de métodos — Graziani seria depois vice-rei da Etiópia — entre os teatros africanos (LABANCA, 2002; ROCHAT, 2005). A ausência de julgamentos italianos de Graziani por crimes na Líbia e na Etiópia, apesar de sua condenação posterior por colaboração com os alemães, tornou-se um dos exemplos centrais do debate sobre impunidade e memória colonial na Itália republicana (DEL BOCA, 1988; FOCARDI, 2013)."
+        },
+        {
+          "number": "21.4.",
+          "title": "Etiópia: guerra de conquista, gases, ocupação e represálias",
+          "content": "A invasão da Etiópia, iniciada em outubro de 1935 sem declaração formal de guerra e condenada pela Sociedade das Nações, combinou superioridade aérea e de artilharia, uso de agentes químicos, bombardeio de cidades e hospitais e uma ocupação que, depois da entrada em Adis Abeba em maio de 1936, enfrentou resistência patriótica etíope e respondeu com represálias coletivas, execuções e campos de internamento. O uso de gás mostarda, lançado sobretudo por aviação contra tropas e concentrações etíopes, foi negado ou minimizado pelo regime e por parte da historiografia italiana durante décadas, mas está documentado por ordens, relatórios de intendência, fotografias, denúncias da Cruz Vermelha e pesquisas de arquivo posteriores; o debate atual refere-se à quantidade empregada, à frequência, aos efeitos táticos e ao número de vítimas atribuíveis especificamente ao gás, e não à sua existência (DEL BOCA, 1996; ROCHAT, 2005; LABANCA, 2002). Alberto Sbacchi, trabalhando com arquivos italianos e etíopes, já sustentava a centralidade da violência na ocupação e a fragilidade do império proclamado em 1936, enquanto Angelo Del Boca reconstruiu a cadeia de decisões que ligava Mussolini, Badoglio e Graziani ao emprego de meios proibidos pelos tratados assinados pela própria Itália (SBACCHI, 1985; DEL BOCA, 1979).\n\nTambém aqui os totais exigem faixa, período e território. Para a guerra de conquista de 1935-1936, as estimativas de mortos etíopes em combate, por bombardeios, gases, fome e doenças associadas à campanha variam amplamente: levantamentos etíopes e reivindicações posteriores falaram em várias centenas de milhares, enquanto reconstruções historiográficas mais restritivas, baseadas em relatórios militares italianos e em estimativas de efetivos etíopes, situam os mortos militares e civis da campanha em uma faixa ampla, da ordem de setenta e cinco mil a duzentos e cinquenta mil, com Del Boca frequentemente citado por totais superiores aos de Sbacchi e com Rochat advertindo que os relatórios de batalha inflavam perdas inimigas e que não há censo etíope contemporâneo que permita fechar a conta (DEL BOCA, 1979; SBACCHI, 1985; ROCHAT, 2005; MOCKLER, 1984). Para todo o período da ocupação, de 1936 a 1941, incluindo represálias, execuções de patriotas, internamento, fome e combates da resistência, cifras etíopes oficiais e patrióticas de quinhentos mil a mais de setecentos mil mortos circulam como memória nacional e como base de pedidos de reparação; a historiografia especializada tende a tratá-las como não demonstradas demograficamente em seu valor pontual, ao mesmo tempo em que reconhece uma mortalidade em massa de centenas de milhares em sentido amplo quando somados guerra, ocupação e efeitos indiretos, sem que seja possível separar com precisão cada causa (LABANCA, 2002; DEL BOCA, 1979; SBACCHI, 1985). Apresentar apenas o número maior como fato, ou apenas o menor como absolvição, viola o método: o correto é indicar quem contou, com que fontes e para qual período.\n\nEpisódios específicos permitem maior precisão relativa e mostram a lógica da represália. Depois do atentado contra Graziani em Adis Abeba, em 19 de fevereiro de 1937, forças italianas e colaboradores desencadearam dias de massacres, incêndios e execuções na capital, conhecidos na memória etíope como Yekatit 12; as estimativas contemporâneas italianas falaram em pouco mais de mil mortos, reivindicações etíopes chegaram a trinta mil, e pesquisas posteriores, cruzando relatórios, fotografias, testemunhos e registros de sepultamento, situam os mortos mais plausivelmente em alguns milhares, frequentemente entre três mil e seis mil, com Ian Campbell defendendo uma reconstrução detalhada e superior às minimizações oficiais, mas ainda dependente de fontes fragmentárias (CAMPBELL, 2017; DEL BOCA, 1979; SBACCHI, 1985). Semanas depois, o massacre de monges e peregrinos ligados ao mosteiro de Debre Libanos, ordenado sob suspeita de cumplicidade com o atentado, vitimou centenas de religiosos e leigos, com listas nominais parciais e estimativas que variam conforme se incluam apenas monges executados no local ou também detidos mortos depois (CAMPBELL, 2017; LABANCA, 2002). Esses casos importam porque demonstram, em escala verificável, um padrão de punição coletiva que os grandes totais, sozinhos, não demonstram.\n\nO debate sobre os gases ilustra a diferença entre fato, escala e eficácia. Del Boca atribuiu ao gás mostarda um papel importante na quebra da resistência etíope e na produção de vítimas, inclusive civis e animais, e denunciou a longa negação italiana (DEL BOCA, 1996). Rochat e Labanca, sem negar o uso, advertiram que parte das descrições contemporâneas confundia efeitos de bombardeio convencional, incendiário e químico, que as quantidades efetivamente lançadas foram menores que as planejadas ou que as denunciadas na propaganda de guerra e que a vitória italiana se explica também por aviação, logística, divisões internas etíopes e superioridade de fogo (ROCHAT, 2005; LABANCA, 2002). Sbacchi enfatizou, por sua vez, que mesmo um uso taticamente limitado tinha significado político e jurídico desproporcional, porque violava compromissos internacionais, aterrorizava populações sem proteção antiaérea ou antigás e revelava a disposição do regime de empregar contra africanos meios que hesitaria em usar, naquele momento, contra europeus (SBACCHI, 1985). A conclusão sóbria é tripla: o uso está provado; o número de mortos especificamente por gás não é isolável com precisão das demais causas da campanha; e a responsabilidade política não depende de resolver essa última conta (DEL BOCA, 1996; ROCHAT, 2005).\n\nA ocupação também produziu segregação racial institucional antes das leis de 1938 na metrópole, com normas contra relações entre italianos e etíopes, planejamento de bairros separados, trabalho forçado em obras e repressão a elites educadas etíopes, os chamados jovens etíopes, muitos executados ou internados por serem considerados perigosos por sua formação (SBACCHI, 1985; LABANCA, 2002). Campos como Danane, na Somália italiana, receberam prisioneiros etíopes e líbios em condições de alta mortalidade, lembrando que o império fascista funcionava como sistema de circulação de prisioneiros, tropas coloniais e métodos entre Líbia, Eritreia, Somália e Etiópia, e não como episódios isolados (CAPOGRECO, 2004; LABANCA, 2002). Quando as forças britânicas e etíopes reconquistaram o país em 1941, a brevidade do império não apagou suas consequências demográficas, econômicas e memoriais, nem produziu, na Itália, um julgamento equivalente ao de outros crimes de guerra europeus (DEL BOCA, 1979; FOCARDI, 2013)."
+        },
+        {
+          "number": "21.5.",
+          "title": "Leis raciais, internamento e deportação dos judeus italianos",
+          "content": "A perseguição antissemita fascista teve duas fases que devem ser distinguidas sem serem separadas. Na primeira, de 1938 a 1943, o regime promulgou as leis raciais que definiram juridicamente quem era judeu, expulsaram judeus de escolas, universidades, forças armadas, administração pública e profissões, limitaram propriedade e atividades econômicas, proibiram casamentos mistos e revogaram cidadania concedida a judeus estrangeiros depois de 1919, produzindo exclusão civil, empobrecimento e suicídios, mas ainda sem deportação em massa para extermínio a partir da Itália (SARFATTI, 2000; DE FELICE, 1961). Na segunda, depois do armistício de 8 de setembro de 1943, com a ocupação alemã do centro-norte e a República Social Italiana, a perseguição tornou-se caça, prisão, internamento em campos italianos e deportação para Auschwitz e outros campos, com participação de autoridades, policiais e milícias italianas em prisões e transferências, ainda que a máquina de extermínio fosse alemã (SARFATTI, 2000; PICCIOTTO, 2002; ZUCCOTTI, 1987).\n\nOs denominadores são relativamente bem conhecidos graças ao censo racial de 1938 e aos arquivos das comunidades. A população judaica na Itália situava-se, no fim dos anos 1930, em torno de quarenta e seis a quarenta e oito mil judeus italianos, aos quais se somavam cerca de dez mil judeus estrangeiros presentes no país, muitos refugiados da Alemanha e da Europa central, com variações conforme o critério religioso, o critério racial do regime e a inclusão de territórios anexados; o censo de 1938 registrou um total próximo de cinquenta e oito mil pessoas classificadas como de raça judaica, número produzido pela própria máquina persecutória e, por isso, ao mesmo tempo fonte indispensável e categoria a ser criticada (SARFATTI, 2000; DE FELICE, 1961). As isenções dos chamados discriminati, concedidas por méritos fascistas, militares ou familiares, protegeram parcialmente alguns milhares de pessoas de certas medidas, mas não alteraram o princípio da exclusão e foram revogadas ou ignoradas na fase da deportação (SARFATTI, 2000; ZUCCOTTI, 1987).\n\nA partir de 1940, judeus estrangeiros e, em menor escala, italianos considerados perigosos foram internados em campos e localidades de internamento livre, entre eles Ferramonti di Tarsia, na Calábria, o maior campo italiano para judeus e outros internados civis; Capogreco reconstruiu uma rede de dezenas de campos e centenas de localidades de internamento para civis estrangeiros, judeus, eslavos e outros grupos, com condições muito variáveis e mortalidade geralmente inferior à dos campos de extermínio, mas com fome, doença e, depois de 1943, risco de entrega aos alemães nos territórios ocupados (CAPOGRECO, 2004; SARFATTI, 2000). Essa distinção é essencial: os campos italianos de 1940-1943 não eram campos de extermínio, e confundi-los com Auschwitz apaga a especificidade do genocídio; mas apresentá-los como mera residência vigiada apaga a função persecutória do internamento e o fato de que listas, registros e concentração prévia facilitaram prisões posteriores em alguns lugares (CAPOGRECO, 2004; PICCIOTTO, 2002).\n\nPara as deportações de 1943-1945, a reconstrução nominal de Liliana Picciotto, a partir de arquivos italianos, alemães, comunitários e de listas de transporte, é a referência central. Conforme o território incluído — Itália nas fronteiras de 1943, áreas anexadas ou ocupadas como a Venezia Giulia e a província de Lubiana, Dodecaneso italiano e judeus italianos deportados de outros países —, os totais variam: fala-se em cerca de sete mil e quinhentos a oito mil e quinhentos judeus deportados da Itália e dos territórios sob controle italiano, dos quais apenas algumas centenas, em torno de oitocentos a novecentos, retornaram vivos, enquanto a maioria foi assassinada em Auschwitz-Birkenau ou morreu em outros campos e durante os transportes (PICCIOTTO, 2002; SARFATTI, 2000). A variação não é arbitrariedade: incluir ou não os mais de mil e seiscentos judeus de Rodes e Cós deportados em 1944, os deportados de Trieste e da Ístria ou os mortos na Risiera di San Sabba altera o total e deve ser declarado. A Risiera, em Trieste, único campo italiano com forno crematório, vitimou judeus, partisans e outros prisioneiros, com estimativas que oscilam de cerca de dois mil a cinco mil mortos conforme o método, justamente porque muitos corpos foram incinerados e os registros destruídos (PICCIOTTO, 2002; CAPOGRECO, 2004).\n\nO debate historiográfico sobre responsabilidade italiana mudou profundamente. A obra pioneira de Renzo De Felice, publicada em 1961, documentou a perseguição e criticou o antissemitismo de Estado, mas sua interpretação posterior sobre Mussolini e sobre um fascismo supostamente não racista em essência foi contestada por pesquisadores que mostraram a preparação cultural e administrativa do racismo colonial e antissemita antes de 1938 e a autonomia das leis raciais em relação a uma simples imitação alemã (DE FELICE, 1961; SARFATTI, 2000; GENTILE, 2002). Susan Zuccotti destacou tanto os resgates por italianos comuns, religiosos e funcionários quanto a colaboração institucional depois de 1943, recusando a alternativa simplista entre um povo inteiro salvador e um povo inteiro cúmplice (ZUCCOTTI, 1987). Sarfatti e Picciotto demonstraram, com documentos e nomes, que a República Social Italiana declarou os judeus estrangeiros inimigos, ordenou prisões e confiscos e entregou pessoas aos alemães, de modo que a deportação a partir da Itália não pode ser atribuída apenas a uma ocupação externa (SARFATTI, 2000; PICCIOTTO, 2002). Ao mesmo tempo, a proporção de judeus italianos sobreviventes foi maior que em muitos países ocupados, por fatores como assimilação, redes de ajuda, geografia, timing da ocupação e fuga para o sul liberado ou para a Suíça; explicar a sobrevivência não diminui a responsabilidade pela perseguição, assim como documentar a perseguição não apaga os resgates (ZUCCOTTI, 1987; SARFATTI, 2000)."
+        },
+        {
+          "number": "21.6.",
+          "title": "RSI, guerra civil, Resistência e o método dos números divergentes",
+          "content": "Entre setembro de 1943 e abril de 1945, a Itália foi simultaneamente país ocupado, aliado cobeligerante ao lado dos anglo-americanos no sul, Estado fascista republicano no centro-norte sob proteção alemã e teatro de guerra civil entre fascistas da República Social Italiana, partisans, civis e forças de ocupação. Claudio Pavone propôs ler esse período como sobreposição de três guerras — patriótica contra o ocupante alemão, civil entre italianos e de classe, em algumas áreas e momentos —, fórmula que continua útil desde que não transforme toda violência em equivalência entre os campos (PAVONE, 1991). Santo Peli e outros historiadores da Resistência mostraram a pluralidade política das formações partisans, a importância de mulheres, operários, camponeses e militares desmobilizados e os limites de uma memória posterior centrada apenas em heróis armados (PELI, 2004; PAVONE, 1991). Do lado da RSI, Daniela Gagliani estudou as Brigadas Negras e a violência como forma de governo de um regime sem consenso estável, dependente da Alemanha e empenhado em punir desertores, partisans e civis suspeitos (GAGLIANI, 2002).\n\nOs mortos partisans são estimados, a partir de listas de associações, reconhecimentos oficiais e reconstruções locais, em uma faixa de aproximadamente trinta e cinco mil a quarenta e cinco mil, incluindo combatentes mortos em ação, executados, mortos em campos de concentração e deportados políticos que não retornaram, com variações conforme se contem apenas partisans reconhecidos, também patriotas e colaboradores, ou militares italianos mortos depois do armistício em outros teatros (PELI, 2004; PAVONE, 1991). Os civis vítimas de massacres nazistas e fascistas na Itália entre 1943 e 1945 foram mapeados pelo Atlante delle stragi naziste e fasciste, que registrou milhares de episódios e um total da ordem de vinte e três a vinte e quatro mil vítimas civis em massacres, número construído episódio a episódio a partir de arquivos, processos e memória local, e que não inclui todos os mortos por bombardeios aliados, combates, deportações ou violência individual fora de episódios classificados como strage (ISTITUTO NAZIONALE FERRUCCIO PARRI; ANPI, 2016). Episódios como as Fosse Ardeatine, em Roma, com trezentos e trinta e cinco executados em março de 1944, Sant'Anna di Stazzema, com cerca de quinhentos e sessenta mortos em agosto de 1944, e Marzabotto-Monte Sole, com cerca de setecentos e setenta mortos entre setembro e outubro de 1944, têm contagens relativamente estáveis porque houve listas, processos e investigações, ao contrário de muitos massacres menores reconstruídos tardiamente (PORTELLI, 1999; ISTITUTO NAZIONALE FERRUCCIO PARRI; ANPI, 2016).\n\nOs mortos do campo fascista e os fascistas executados durante e depois da insurreição de abril de 1945 são o terreno mais polêmico. Gianni Oliva, trabalhando com arquivos e imprensa, situou os fascistas mortos na fase final e no imediato pós-guerra em uma ordem de grandeza em torno de dez mil, com forte concentração em abril-maio de 1945 e episódios posteriores mais esparsos, distinguindo execuções após processos sumários, linchamentos, mortes em combate e desaparecidos (OLIVA, 1999). Giampaolo Pansa, em obras de grande circulação, defendeu cifras superiores e uma narrativa de violência partisan generalizada, que foi criticada por historiadores quanto ao uso de fontes, à generalização de casos locais e à ausência de denominadores comparáveis, embora o tema das execuções sumárias e dos desaparecidos de fronteira não possa ser apagado da história da guerra civil (PANSA, 2003; PAVONE, 1991; OLIVA, 1999). Também os mortos militares da RSI em combate, os policiais e os civis fascistas mortos por bombardeios ou por violência partisan devem ser separados dos executados depois da rendição, porque misturar essas categorias infla ou reduz artificialmente o balanço conforme o objetivo polêmico (OLIVA, 1999; GAGLIANI, 2002).\n\nA pergunta metodológica que fecha esta seção é, portanto, por que números aparentemente sobre o mesmo fato divergem tanto. Divergem porque as fontes foram produzidas por instituições com interesses opostos; porque censos coloniais e etíopes não têm a qualidade dos registros italianos de deportados; porque categorias como judeu, partisan, fascista, civil e combatente mudaram de definição entre 1919 e 1945; porque fronteiras mudaram e territórios como Trieste, Ístria, Dodecaneso, Líbia e Etiópia entram ou saem da conta; porque alguns totais contam apenas mortos identificados por nome e outros estimam mortalidade excedente; e porque a memória posterior selecionou números capazes de sustentar identidades nacionais, partidárias ou familiares (LABANCA, 2002; PICCIOTTO, 2002; FOCARDI, 2013). A resposta historiográfica não é escolher o número médio entre extremos, mas declarar faixa, fonte, método, período e território, e reconhecer quando a documentação permite apenas ordem de grandeza. É esse procedimento que distingue a crítica legítima a cifras exageradas — venham elas de propaganda fascista, de memórias nacionais ou de polêmica contemporânea — da negação de violências que ordens, sentenças, listas nominais e arquivos de vários países documentam de forma convergente (GENTILE, 2002; ROCHAT, 2005; SARFATTI, 2000)."
+        }
+      ]
+    },
+    {
+      "number": "22",
+      "title": "CAPÍTULO 22 — STERNHELL, ORIGENS IDEOLÓGICAS E FASCISMOS COMPARADOS",
+      "content": "Se a seção anterior tratou do fascismo como violência e governo, esta trata do fascismo como ideologia e como fenômeno comparável. As duas operações são distintas e igualmente necessárias: sem ideologia, o fascismo vira apenas oportunismo de Mussolini e violência de squadre; sem comparação, cada caso nacional vira exceção incompreensível e a palavra fascismo passa a servir como insulto genérico para qualquer autoritarismo. A historiografia das últimas décadas procurou um caminho intermediário, definindo um núcleo ideológico suficientemente preciso para distinguir fascismo de conservadorismo autoritário, de ditadura militar e de nazismo, mas suficientemente flexível para abranger Itália, Alemanha e movimentos que nunca chegaram ao poder (GRIFFIN, 1991; PAYNE, 1995; PAXTON, 2004). Nesse debate, a obra de Zeev Sternhell ocupa lugar central e controverso, porque deslocou a pergunta das origens do fascismo do pós-Primeira Guerra para a cultura política europeia anterior a 1914 e para a França, país que uma tradição historiográfica considerava imune ao fascismo (STERNHELL, 1983; RÉMOND, 1982).",
+      "subsections": [
+        {
+          "number": "22.1.",
+          "title": "Sternhell e o nascimento da ideologia fascista entre França e Itália",
+          "content": "Zeev Sternhell argumentou, primeiro em estudos sobre Maurice Barrès e o nacionalismo francês e depois, de forma sistemática, em *Ni droite ni gauche* e, com Mario Sznajder e Maia Asheri, em *Naissance de l'idéologie fasciste*, que a ideologia fascista nasceu antes da Primeira Guerra Mundial da síntese entre nacionalismo integral, antimarxismo, sindicalismo revolucionário revisionista e rejeição tanto do liberalismo quanto do socialismo materialista (STERNHELL, 1983; STERNHELL; SZNAJDER; ASHERI, 1989). Nessa leitura, pensadores e militantes como Barrès, Charles Maurras, Georges Sorel em sua recepção nacionalista, o Cercle Proudhon e correntes do sindicalismo revolucionário francês e italiano teriam fornecido os elementos de uma terceira via que prometia superar luta de classes pela nação, substituir o parlamentarismo por elites e mitos mobilizadores e transformar a violência em virtude regeneradora. A Itália, onde sindicalistas revolucionários como Arturo Labriola e Sergio Panunzio, nacionalistas como Enrico Corradini e futuristas como Filippo Tommaso Marinetti circularam por revistas como *La Voce* e *Lacerba*, teria sido o laboratório em que essa síntese encontrou um movimento de massa depois da guerra (STERNHELL; SZNAJDER; ASHERI, 1989; GENTILE, 2002).\n\nA força da tese de Sternhell está em recusar duas simplificações opostas: a de que o fascismo não tinha ideologia e era apenas reação burguesa ou aventureirismo de Mussolini, e a de que ele nasceu pronto em 1919, sem raízes na crise do liberalismo, do positivismo e do marxismo ortodoxo do fim do século XIX (STERNHELL, 1983; MOSSE, 1964). Ao seguir revistas, manifestos e trajetórias intelectuais, Sternhell mostrou que temas como decadência nacional, regeneração, mito, elite, antissemitismo em alguns contextos, culto da ação e rejeição da democracia liberal circulavam antes das trincheiras e podiam ser combinados de maneiras novas depois delas. George Mosse, por caminho distinto, também havia mostrado a importância de uma cultura völkisch e de uma política de massas estética e litúrgica para compreender o fascismo e o nazismo, sem reduzi-los a programas econômicos (MOSSE, 1964; MOSSE, 1975). Emilio Gentile, embora crítico de partes de Sternhell, convergiu ao tratar o fascismo italiano como religião política com mitos, ritos e pretensão de regeneração antropológica do italiano, e não apenas como ditadura conservadora (GENTILE, 2002).\n\nAs críticas a Sternhell foram severas e devem ser apresentadas dos dois lados. René Rémond e a historiografia francesa das direitas sustentaram que a França tinha tradições autoritárias e nacionalistas, mas que o fascismo como movimento de massa e regime não se enraizou ali como na Itália e na Alemanha, por razões institucionais, sociais e de cultura republicana; chamar de fascista toda a direita antiliberal francesa dissolveria diferenças importantes (RÉMOND, 1982; WINOCK, 1990). Michel Winock e Pierre Milza reconheceram a existência de um fascismo francês minoritário, de ligas e partidos como o Parti Populaire Français de Jacques Doriot, mas contestaram a ideia de uma França matriz do fascismo europeu e a leitura retrospectiva que transformava precursores em causa suficiente (WINOCK, 1990; MILZA, 1987). Philippe Burrin, estudando a deriva fascista de intelectuais e militantes franceses nos anos 1930, mostrou trajetórias reais de aproximação ao fascismo sem aceitar que elas estivessem predeterminadas desde Barrès ou Sorel (BURRIN, 1986). Roger Griffin e Roger Eatwell, por sua vez, aceitaram parte do diagnóstico ideológico de Sternhell, mas criticaram seu conceito excessivamente amplo e sua tendência a tratar ideologia como essência que se desdobra, subestimando guerra, crise do Estado, violência organizada e escolhas de elites conservadoras (GRIFFIN, 1991; EATWELL, 1995).\n\nO balanço mais defensável é intermediário. Sternhell demonstrou que havia, antes de 1914, um repertório ideológico antiliberal e antimarxista disponível para o fascismo e que a França participou de sua elaboração, contra o mito de uma imunidade francesa absoluta (STERNHELL, 1983; WINOCK, 1990). Não demonstrou, porém, que esse repertório tornasse o fascismo inevitável, nem que a França tivesse um movimento fascista de massa comparável ao italiano antes da derrota de 1940, nem que sindicalismo revolucionário e nacionalismo integral se combinassem sempre no mesmo sentido em todos os países (BURRIN, 1986; MILZA, 1987). Para a Itália, a lição é precisa: Mussolini, ex-socialista, leitor de Sorel, Nietzsche e Pareto em versões seletivas, não inventou do nada a linguagem da nação regenerada, do mito e da ação, mas a combinou com veteranos, esquadrismo, medo do bolchevismo, crise parlamentar e apoio de proprietários e instituições, combinação sem a qual a ideologia permaneceria revista e círculo intelectual (GENTILE, 1989; BOSWORTH, 2006; STERNHELL; SZNAJDER; ASHERI, 1989)."
+        },
+        {
+          "number": "22.2.",
+          "title": "Fascismo genérico: Griffin, Payne, Paxton e Mann",
+          "content": "A busca de uma definição de fascismo genérico ganhou forma clássica com Roger Griffin, que definiu o fascismo como ideologia cujo núcleo mítico é uma forma palingenética de ultranacionalismo populista, isto é, a promessa de renascimento da nação, entendida como comunidade orgânica ameaçada por decadência, inimigos internos e externos, por meio de uma revolução que destrua a ordem liberal e marxista e crie um homem novo e uma ordem nova (GRIFFIN, 1991). A definição tem a vantagem de distinguir fascismo de mero autoritarismo conservador, que quer preservar hierarquias tradicionais sem projeto de renascimento total, e de incluir movimentos que nunca tomaram o poder, desde que exibam esse núcleo. Sua fragilidade, apontada por críticos, é o risco de intelectualismo: se o fascismo é definido sobretudo por textos e mitos, pode-se subestimar financiamento, violência, Estado e guerra, ou classificar como fascistas grupos marginais sem relevância histórica comparável (PAYNE, 1995; PAXTON, 2004). Griffin respondeu, em trabalhos posteriores, que o núcleo ideológico deve ser estudado em suas manifestações institucionais e culturais, mas a tensão entre definição mínima e história concreta permanece produtiva (GRIFFIN, 1991; KALLIS, 2009).\n\nStanley Payne propôs uma tipologia mais descritiva, combinando negações — antiliberalismo, anticomunismo e anticonservadorismo parcial —, objetivos — Estado nacional autoritário, regulação econômica corporativa, expansão imperial — e estilo — mobilização de massas, culto do líder, violência, juventude e estética paramilitar —, permitindo comparar casos sem exigir que todos realizem todos os traços com a mesma intensidade (PAYNE, 1995). Robert Paxton deslocou o foco da essência para o comportamento e para as fases: criação de movimentos, enraizamento, tomada do poder com ajuda de elites, exercício do poder e radicalização ou entropia, insistindo que fascistas chegam ao governo não apenas por força própria, mas por convite, cálculo ou medo de conservadores, militares, monarquias e proprietários (PAXTON, 2004). Michael Mann, em perspectiva sociológica, tratou fascistas como atores que combinavam nacionalismo, estatismo, transcendência das classes e limpeza étnica ou política de inimigos, com variações conforme a força do Estado, a composição social e a guerra (MANN, 2004). Lidas em conjunto, essas abordagens corrigem-se mutuamente: Griffin nomeia o mito, Payne ordena traços, Paxton explica a passagem ao poder e Mann pergunta quem aderiu, com que recursos e contra quem (GRIFFIN, 1991; PAYNE, 1995; PAXTON, 2004; MANN, 2004).\n\nAristotle Kallis e António Costa Pinto acrescentaram a distinção entre fascismo, para-fascismo e autoritarismo que imita formas fascistas sem seu projeto revolucionário completo, distinção útil para regimes como o salazarismo português, o franquismo depois da Guerra Civil Espanhola ou ditaduras latino-americanas que adotaram corporativismo, censura e culto do chefe sem mobilização palingenética equivalente (KALLIS, 2009; COSTA PINTO; KALLIS, 2014). Essa cautela classificatória não é preciosismo: chamar todo regime repressivo de fascista impede compreender por que alguns mobilizaram massas para guerra e extermínio, outros desmobilizaram a sociedade em nome da ordem e outros combinaram elementos de ambos conforme a conjuntura. Ao mesmo tempo, recusar o termo fascismo a qualquer caso que não repita a Itália de 1922 ou a Alemanha de 1933 torna impossível comparar a Ação Integralista Brasileira, a Guarda de Ferro romena ou os ustaše croatas, movimentos diferentes entre si, mas ligados por circulação transnacional de símbolos, textos e militantes (FINCHELSTEIN, 2010; COSTA PINTO; KALLIS, 2014).\n\nPara o capítulo italiano, o conceito genérico deve ser usado como instrumento e não como molde. O fascismo de Mussolini exibiu ultranacionalismo palingenético, culto do Duce, milícia, corporativismo, império e, depois de 1938, racismo de Estado, mas também conviveu por anos com monarquia, Igreja Católica, exército, burocracia e grandes empresas, que limitaram e ao mesmo tempo sustentaram o regime (GENTILE, 2002; BOSWORTH, 2006). Sua radicalização não foi linear: houve fase movimentista e violenta, fase de normalização autoritária, aceleração imperial e racial nos anos 1930 e colapso sob a guerra, seguido de radicalização dependente na RSI (PAXTON, 2004; GAGLIANI, 2002). Uma definição que não capte essa variação temporal transforma o fascismo em bloco imóvel e perde justamente o que a história italiana ensina sobre regimes que se dizem revolucionários enquanto negociam continuamente com poderes tradicionais (DE FELICE, 1975; GENTILE, 2002)."
+        },
+        {
+          "number": "22.3.",
+          "title": "Itália e Alemanha: ponte para o capítulo do nazismo, sem confundir os regimes",
+          "content": "Comparar fascismo italiano e nazismo alemão é necessário porque os dois regimes se influenciaram, aliaram-se e travaram guerra juntos, mas a comparação só é válida se preservar diferenças de origem, ideologia racial, instituições e escala de extermínio, tema que o próximo capítulo desenvolverá para a Alemanha. O termo fascismo nasceu na Itália e Hitler estudou a Marcha sobre Roma como modelo de tomada do poder com aparência legal e pressão paramilitar, enquanto Mussolini, nos primeiros anos, tratou o nazismo com desconfiança e, em 1934, após o assassinato do chanceler austríaco Dollfuss por nazistas, chegou a posicionar tropas no Brennero para dissuadir a Alemanha (PAYNE, 1995; BOSWORTH, 2006). A aproximação posterior, do Eixo Roma-Berlim de 1936 ao Pacto de Aço de 1939, foi produto de guerra da Etiópia, sanções, Guerra Civil Espanhola e cálculo estratégico, e não identidade originária completa (ROCHAT, 2005; PAXTON, 2004).\n\nAs diferenças são estruturais. O nazismo colocou no centro, desde cedo, uma doutrina racial antissemita e antibolchevique que definia judeus como inimigo existencial e projetava conquista de espaço vital e extermínio em escala continental; o fascismo italiano, embora nacionalista, imperial e racista contra africanos e eslavos, só transformou o antissemitismo em política de Estado sistemática em 1938, depois de anos em que judeus italianos puderam ser fascistas, oficiais e dirigentes, fato que não atenua as leis raciais, mas marca trajetória distinta (SARFATTI, 2000; DE FELICE, 1961; KERSHAW, 1993). O Estado italiano fascista conviveu com rei, Vaticano e uma burocracia menos completamente nazificada que a alemã, e Mussolini nunca dispôs de um instrumento equivalente à SS como Estado dentro do Estado, embora OVRA, milícia e Partido Nacional Fascista penetrassem a sociedade (AQUARONE, 1965; CANALI, 2004; KERSHAW, 1993). A violência de extermínio alemã, com campos de extermínio e assassinato em massa de judeus, roma, prisioneiros soviéticos e outros grupos, alcançou escala e centralidade que a Itália fascista, mesmo com crimes coloniais, deportações e colaboração depois de 1943, não reproduziu por iniciativa própria equivalente (MANN, 2004; PICCIOTTO, 2002).\n\nAs semelhanças, contudo, não são superficiais. Ambos os regimes rejeitaram democracia liberal e marxismo, prometeram renascimento nacional, cultuaram o líder, militarizaram a política, perseguiram oposições, buscaram império e guerra como prova de vitalidade e trataram inimigos internos como corpos estranhos a remover (GRIFFIN, 1991; MOSSE, 1975; GENTILE, 2002). A Itália forneceu ao fascismo europeu vocabulário, estética e precedente de governo; a Alemanha levou a lógica racial e exterminadora a um ponto que retroagiu sobre a Itália, pressionando-a à radicalização antissemita e, depois de 1943, transformando-a em espaço de deportação e massacre sob ocupação (SARFATTI, 2000; FOCARDI, 2013). Por isso, a fórmula historiográfica mais precisa não é identidade nem incomparabilidade, mas família política com variantes nacionais e radicalizações desiguais, ligadas por circulação e aliança (PAYNE, 1995; KALLIS, 2009). Essa ponte prepara o estudo do nazismo sem dissolver nele o fascismo italiano, cuja responsabilidade por esquadrismo, ditadura, colonialismo, leis raciais e guerra não depende de ser igual ao regime de Hitler."
+        },
+        {
+          "number": "22.4.",
+          "title": "Fascismos europeus, América Latina e integralismo brasileiro",
+          "content": "Na Europa dos anos 1930, movimentos fascistas ou para-fascistas existiram em quase todos os países, mas só em alguns tomaram o poder por força própria ou com apoio decisivo de elites e de potências do Eixo. Na Espanha, a Falange de José Antonio Primo de Rivera forneceu linguagem nacional-sindicalista e milícias ao campo nacionalista, mas Franco subordinou falangistas, carlistas, militares e Igreja a uma ditadura que, depois da guerra civil, foi mais autoritária e desmobilizadora que fascista em sentido estrito, sem que isso apague a violência fundacional do franquismo (PRESTON, 1993; PAYNE, 1995). Em Portugal, Salazar construiu Estado Novo corporativo e repressivo, com polícia política e culto da ordem, mas a historiografia dominante o classifica como autoritarismo conservador com elementos para-fascistas, não como fascismo de mobilização palingenética, distinção debatida por Costa Pinto (COSTA PINTO; KALLIS, 2014). Na Áustria, o austrofascismo de Dollfuss e Schuschnigg reprimiu socialistas e buscou identidade católica contra o nazismo, mostrando que regimes que se chamavam fascistas podiam ser adversários de Hitler por razões nacionais (PAYNE, 1995; MANN, 2004).\n\nOutros casos revelam radicalização por guerra e ocupação. A Guarda de Ferro romena, de Corneliu Zelea Codreanu, combinou ultranacionalismo, ortodoxia, antissemitismo e culto da morte; os ustaše croatas, levados ao poder com apoio do Eixo em 1941, perpetraram massacres de sérvios, judeus e roma em escala que aproxima seu regime de um fascismo exterminador periférico; a Cruz Flechada húngara, no fim da guerra, participou da deportação e do assassinato de judeus de Budapeste sob ocupação alemã (MANN, 2004; PAYNE, 1995; KALLIS, 2009). Na França e na Grã-Bretanha, ao contrário, movimentos como Croix-de-Feu, Parti Populaire Français e British Union of Fascists de Oswald Mosley tiveram presença real, mas não tomaram o poder, por combinação de instituições, antifascismo, divisão das direitas e conjuntura internacional (MILZA, 1987; WINOCK, 1990; PAYNE, 1995). A comparação mostra que ideologia semelhante não produz resultado semelhante sem crise estatal, violência tolerada, elites dispostas a abrir a porta e, em vários casos, guerra (PAXTON, 2004; MANN, 2004).\n\nNa América Latina, o fascismo circulou por imigração europeia, nacionalismo antiliberal, anticomunismo, corporativismo católico e admiração por Mussolini como modernizador autoritário. Federico Finchelstein argumentou que houve um fascismo transatlântico, adaptado a sociedades pós-coloniais e a tradições nacionalistas locais, e não simples cópia europeia (FINCHELSTEIN, 2010). No Brasil, a Ação Integralista Brasileira, fundada em 1932 sob Plínio Salgado, adotou camisa verde, sigma, saudação, milícia e discurso de integração nacional contra liberalismo, comunismo e, em setores do movimento, antissemitismo, atraindo sobretudo classes médias urbanas, militares jovens e descendentes de imigrantes, com estimativas de filiados que variam de dezenas de milhares a mais de cem mil conforme fonte e momento, sempre abaixo das reivindicações propagandísticas integralistas (TRINDADE, 1979; DUTRA, 1999; CALIL, 2005). João Fábio Bertonha mostrou, ademais, que o fascismo italiano tentou influenciar comunidades italianas no Brasil por consulados, escolas e organizações, com sucesso parcial e conflitos com o nacionalismo brasileiro, sobretudo depois que o Estado Novo de Getúlio Vargas reprimiu integralistas em 1938 e impôs sua própria ditadura autoritária, distinta do integralismo embora também corporativa e anticomunista (BERTONHA, 2001; DUTRA, 1999).\n\nO caso brasileiro é instrutivo porque obriga a distinguir fascismo, autoritarismo varguista e conservadorismo católico sem negar suas interseções. O integralismo tinha projeto de Estado integral, mobilização uniformizada e mito de regeneração nacional que o aproximam do fascismo genérico de Griffin, ainda que Plínio Salgado enfatizasse espiritualismo cristão e rejeitasse, retoricamente, o racismo biológico nazista (GRIFFIN, 1991; TRINDADE, 1979; CALIL, 2005). Vargas, por sua vez, usou e depois esmagou os integralistas, manteve ditadura sem partido de massa fascista equivalente e entrou na Segunda Guerra ao lado dos Aliados, trajetória incompatível com uma classificação simples do Estado Novo como fascista, sem que isso o transforme em regime democrático (DUTRA, 1999; BERTONHA, 2001). Na Argentina, nacionalistas como os de Manuel Fresco e grupos católicos autoritários admiraram Mussolini e Franco, mas o peronismo posterior, com mobilização operária e liderança carismática, gerou debate classificatório próprio e não deve ser reduzido a fascismo sem mediações (FINCHELSTEIN, 2010). A comparação latino-americana, assim, amplia o conceito e ao mesmo tempo impõe disciplina: circulação transnacional é fato; identidade automática entre todos os autoritarismos, não."
+        },
+        {
+          "number": "22.5.",
+          "title": "O debate do totalitarismo: utilidade e limites de um conceito",
+          "content": "O conceito de totalitarismo nasceu no debate político dos anos 1920 e 1930, foi usado por antifascistas e, paradoxalmente, assumido em chave positiva por Mussolini e Giovanni Gentile ao falar de Estado totalitário, e ganhou forma clássica depois da guerra com Hannah Arendt e com Carl Friedrich e Zbigniew Brzezinski (ARENDT, 1951; FRIEDRICH; BRZEZINSKI, 1956; GENTILE, 2002). Arendt ligou totalitarismo a massas desenraizadas, ideologia que explica tudo, terror e campos como instituição central, tratando nazismo e stalinismo como formas de um fenômeno novo, distinto de tiranias tradicionais (ARENDT, 1951). Friedrich e Brzezinski propuseram uma lista de traços — ideologia oficial, partido único, polícia terrorista, monopólio de comunicação e de armas e economia dirigida — que permitia comparar regimes, mas corria o risco de transformar semelhanças institucionais em identidade histórica (FRIEDRICH; BRZEZINSKI, 1956). Para a Itália, a pergunta é se o fascismo foi totalitário no mesmo sentido, ou se aspirou ao totalitarismo sem realizá-lo plenamente por causa de monarquia, Igreja, burocracia, empresas e limites da penetração social (AQUARONE, 1965; GENTILE, 2002).\n\nRenzo De Felice, em sua interpretação influente e contestada, distinguiu fascismo como movimento e como regime e sustentou que o regime italiano, depois da fase inicial, buscou consenso e normalização, sendo menos totalitário que o nazismo e que o stalinismo (DE FELICE, 1975). Emilio Gentile respondeu que o fascismo italiano foi a primeira experiência de totalitarismo e religião política, com pretensão de controlar sociedade, cultura e consciência e de criar um italiano novo, ainda que sua realização fosse incompleta e negociada (GENTILE, 2002). Juan Linz, por sua vez, separou regimes totalitários, autoritários e sultanísticos, ajudando a classificar franquismo e salazarismo como autoritarismos com pluralismo limitado, sem negar sua repressão (LINZ, 2000). Enzo Traverso advertiu que o uso político do totalitarismo durante a Guerra Fria por vezes serviu para equiparar comunismo e nazismo e apagar diferenças de origem, vítimas e projeto, enquanto Ian Kershaw mostrou, para a Alemanha, como policracia, carisma e radicalização cumulativa escapam a um modelo simples de comando total (TRAVERSO, 2001; KERSHAW, 1993).\n\nO uso mais produtivo do conceito, hoje, é adjetival e comparativo, não substantivo e equivaledor. Pode-se falar de pretensão totalitária, de instituições totalitárias e de graus de penetração, perguntando em cada caso quem controlava polícia, partido, cultura, economia, igrejas e forças armadas, e com que resistência (GENTILE, 2002; LINZ, 2000; KALLIS, 2009). Aplicado assim, o conceito ilumina a ambição fascista italiana de não deixar espaço fora do Estado e do partido, e ao mesmo tempo explica por que a queda de Mussolini em julho de 1943 pôde ocorrer por decisão do rei e do Grande Conselho do Fascismo, instituições que um totalitarismo realizado teria neutralizado (BOSWORTH, 2006; AQUARONE, 1965). Também evita a equivalência preguiçosa entre fascismo, nazismo e comunismo soviético, que a comparação séria deve tratar como regimes distintos em ideologia, base social, inimigos definidos e formas de violência, ainda que todos tenham produzido ditadura, polícia política e vítimas em massa (ARENDT, 1951; TRAVERSO, 2001; MANN, 2004). Para um capítulo de Ideologias, essa disciplina conceitual é o ponto: comparar para distinguir, e não comparar para dissolver."
+        }
+      ]
+    },
+    {
+      "number": "23",
+      "title": "CAPÍTULO 23 — MEMÓRIA, NEOFASCISMO E LEGADO PÓS-1945",
+      "content": "O fascismo italiano terminou como regime em 1945, mas não terminou como problema histórico, jurídico e político. A Itália republicana nasceu de uma guerra civil, de uma ocupação alemã, de uma monarquia comprometida e de uma burocracia, uma magistratura, uma polícia e forças armadas em grande parte herdadas do regime anterior, de modo que punir, afastar, perdoar e lembrar foram operações simultâneas e contraditórias (PAVONE, 1991; WOLLER, 1996). A memória pública selecionou alguns episódios como fundadores — Resistência, 25 de abril, Constituição de 1948 — e relegou outros a segundo plano, sobretudo crimes coloniais, leis raciais como responsabilidade italiana e colaboração de instituições que sobreviveram à transição (FOCARDI, 2013; DEL BOCA, 2005). Ao mesmo tempo, um neofascismo organizado sobreviveu à proibição constitucional de reorganizar o partido fascista, adaptando-se à democracia parlamentar, à violência extraparlamentar e, depois da Guerra Fria, a novas direitas nacionalistas (IGNAZI, 1989; MAMMONE, 2015). Estudar esse legado exige sobriedade: nem transformar a Itália contemporânea em fascismo renascido por analogia fácil, nem declarar o passado encerrado porque o regime caiu há oitenta anos.",
+      "subsections": [
+        {
+          "number": "23.1.",
+          "title": "Épuration, continuidade do Estado e anistia Togliatti de 1946",
+          "content": "A palavra francesa épuration, usada também para a Itália, designa o conjunto de processos, afastamentos administrativos e sanções contra fascistas depois da queda do regime e da libertação. Na Itália, houve uma fase inicial de violência sumária e tribunais partisans em abril-maio de 1945, seguida de Cortes de Assise extraordinárias, Alta Corte de Justiça para os hierarcas do regime, comissões de depuração na administração e processos contra colaboracionistas, com resultados muito desiguais conforme região, cargo e momento político (WOLLER, 1996; CANOSA, 1999). Hans Woller mostrou que a depuração italiana foi mais ampla em intenções iniciais do que a memória posterior de impunidade total sugere, mas foi rapidamente limitada pela necessidade de governar, pela pressão aliada, pelo medo do comunismo e pela resistência corporativa de magistratura, burocracia e forças armadas (WOLLER, 1996). Romano Canosa enfatizou, em sentido complementar, a continuidade de pessoal e de cultura jurídica que permitiu a muitos magistrados e funcionários que haviam servido ao fascismo julgar, administrar e policiar a República (CANOSA, 1999).\n\nA anistia promovida pelo ministro da Justiça Palmiro Togliatti, dirigente comunista, em junho de 1946, tornou-se símbolo dessa transição negociada. O decreto anistiou grande parte dos crimes políticos e de colaboracionismo, com exceções para hierarcas, crimes particularmente graves e casos de sevizie, mas sua aplicação judicial ampliou frequentemente o benefício e reduziu penas, permitindo a libertação de muitos fascistas condenados ou processados (FRANZINELLI, 2006). Mimmo Franzinelli reconstruiu a anistia como decisão política de pacificação e de cálculo do Partido Comunista Italiano, interessado em não alienar camadas médias, ex-fascistas de base e o próprio Estado que pretendia transformar democraticamente, mas também como momento em que vítimas de tortura, deportação e massacre viram seus algozes reintegrados sem um acerto público equivalente (FRANZINELLI, 2006). Defender a anistia como necessária para evitar guerra civil permanente e criticá-la como impunidade fundadora não são posições incompatíveis em todos os pontos: a historiografia tende a reconhecer que ela ajudou a fechar a fase da violência generalizada e, ao mesmo tempo, consolidou uma memória seletiva em que a responsabilidade fascista foi concentrada em poucos hierarcas e em Mussolini (WOLLER, 1996; FOCARDI, 2013).\n\nA Constituição republicana de 1948 proibiu, em disposição transitória, a reorganização do partido fascista dissolvido, e a lei Scelba de 1952 puniu apologia e reorganização fascista, mas a aplicação dessas normas conviveu com a existência legal do Movimento Sociale Italiano e com uma magistratura frequentemente tolerante com símbolos, saudações e associações de ex-combatentes da RSI (IGNAZI, 1989; CHIARINI, 1995). A continuidade não foi apenas jurídica: prefeitos, policiais, juízes, professores universitários que haviam prestado juramento ao regime e dirigentes econômicos permaneceram ou retornaram, enquanto partisans, sobretudo comunistas, foram em alguns casos processados anos depois por atos de guerra, alimentando uma percepção de justiça invertida que a memória da Resistência registrou com amargura (CANOSA, 1999; PAVONE, 1991). Essa assimetria ajuda a explicar por que a memória antifascista italiana se tornou, ao mesmo tempo, fundamento oficial da República e memória contestada por quem se sentia excluído dela."
+        },
+        {
+          "number": "23.2.",
+          "title": "O mito dos italiani brava gente e a memória colonial e racial",
+          "content": "A expressão italiani brava gente, italianos gente boa, resume um mito nacional segundo o qual os italianos, por caráter, catolicismo e humanidade mediterrânea, teriam sido ocupantes benignos, salvadores de judeus e vítimas, mais que autores, da violência da Segunda Guerra Mundial, atribuída sobretudo aos alemães. Filippo Focardi reconstruiu a formação desse mito na diplomacia, nos processos por crimes de guerra e na cultura pública do pós-guerra, mostrando como a Itália evitou entregar muitos acusados aos países agredidos, apresentou-se como país que se libertara sozinho pelo armistício e pela Resistência e deslocou a responsabilidade para Mussolini, para poucos fascistas e para o aliado alemão (FOCARDI, 2013). Angelo Del Boca, em obra de divulgação rigorosa, confrontou o mito com os crimes na Líbia, na Etiópia, na Grécia e na Iugoslávia, sustentando que a bondade de muitos italianos comuns não apaga ordens de Graziani, gases, campos e represálias (DEL BOCA, 2005; DEL BOCA, 1988).\n\nO mito teve base parcial em fatos reais, o que explica sua força. Muitos italianos esconderam judeus, ajudaram prisioneiros aliados, recusaram ordens ou desertaram, e a ocupação italiana em algumas zonas da França, da Grécia e da Iugoslávia foi, em certos momentos, menos exterminadora que a alemã, inclusive com recusas de entregar judeus antes de 1943 (ZUCCOTTI, 1987; FOCARDI, 2013). O problema historiográfico começa quando esses fatos são generalizados em caráter nacional e usados para negar leis raciais, deportações com participação italiana, campos coloniais e massacres nos Bálcãs. Guri Schwarz mostrou como a reintegração dos judeus italianos depois da guerra foi acompanhada de silêncios e de uma memória pública que preferia celebrar resgates a enfrentar a perseguição de Estado de 1938-1943 (SCHWARZ, 2004). Michele Battini, estudando memórias de guerra e processos, advertiu que a Itália construiu uma memória de vítimas — de bombardeios, de ocupação alemã, de foibe — mais facilmente que uma memória de agressora (BATTINI, 2003).\n\nA memória colonial foi a mais tardia. Livros escolares e museus trataram por décadas a Líbia e a Etiópia como aventura, trabalho italiano e civilização, enquanto arquivos e testemunhos líbios e etíopes permaneciam fora do cânone nacional; só com Del Boca, Labanca e uma nova história colonial a partir dos anos 1980 e 1990 os campos da Cirenaica, os gases e as represálias entraram de forma estável no debate público, ainda hoje contestados por nostalgias coloniais (DEL BOCA, 1979; LABANCA, 2002; AHMIDA, 2005). A restituição da estela de Axum à Etiópia, concluída em 2005 depois de longa disputa, e os acordos de compensação com a Líbia em 2008 foram gestos diplomáticos importantes, mas não equivaleram a um reconhecimento público amplo e pedagógico dos crimes coloniais comparável ao debate alemão sobre o nazismo, comparação que deve ser feita com cautela pelas diferenças de escala e de contexto (FOCARDI, 2013; LABANCA, 2002). A persistência do mito não é apenas ignorância: é uma forma de identidade nacional que protege instituições e famílias de perguntas incômodas sobre consentimento, benefício e silêncio sob o regime."
+        },
+        {
+          "number": "23.3.",
+          "title": "Memória pública, monumentos, lugares e datas",
+          "content": "A paisagem italiana conserva o fascismo em pedra, traçado urbano e toponímia, o que obriga cada geração a decidir o que preservar como documento, o que ressignificar e o que remover. Bairros e edifícios do EUR, em Roma, projetados para a exposição universal que a guerra impediu, o Foro Italico com seu obelisco dedicado a Mussolini, estações, palácios de justiça, casas do fascio, colônias de férias e cidades novas do agro pontino, como Littoria, hoje Latina, e Sabaudia, são ao mesmo tempo patrimônio arquitetônico do racionalismo italiano e propaganda material de um regime ditatorial e imperial (STONE, 1998; BEN-GHIAT, 2001). Marla Stone e Ruth Ben-Ghiat mostraram que arte, arquitetura e cultura sob o fascismo não foram apenas fachada: foram instrumentos de modernização autoritária e de formação de consenso, e por isso sua preservação sem explicação histórica pode normalizar o regime, enquanto sua destruição sumária apagaria evidência material de como ele governou (STONE, 1998; BEN-GHIAT, 2001; BEREZIN, 1997). Mabel Berezin, estudando rituais e cerimônias, acrescentou que a memória do fascismo também vive em gestos, datas e sociabilidades locais, e não apenas em monumentos oficiais (BEREZIN, 1997).\n\nPredappio, cidade natal de Mussolini, com sua cripta familiar e peregrinações neofascistas, tornou-se o caso mais conhecido de memória disputada, com propostas recorrentes de museu do fascismo que geram debate entre historiadores, antifascistas, moradores e autoridades sobre o risco de transformar lugar de culto em centro de estudo crítico (MAMMONE, 2015; FOCARDI, 2013). Ruas e praças com nomes de hierarcas, datas fascistas ou conquistas coloniais foram renomeadas em muitos municípios depois de 1945, mas outros nomes permaneceram, e campanhas recentes de renomeação ou de instalação de placas explicativas revelam que a toponímia continua sendo política de memória, e não resíduo neutro (DOGLIANI, 2008). Patrizia Dogliani reconstruiu como o fascismo educou italianos por escola, organizações juvenis, cinema, rádio e rituais, herança que a República precisou desmontar sem apagar a experiência de quem crescera dentro dela (DOGLIANI, 2008).\n\nAs datas oficiais condensam a memória dividida. O 25 de abril, aniversário da insurreição e da libertação em 1945, é festa nacional fundada na Resistência e na Constituição, mas foi contestado por neofascistas e, em alguns momentos, esvaziado por celebrações genéricas de pacificação que evitam nomear fascismo e antifascismo (PAVONE, 1991; DE LUNA, 2011). Giovanni De Luna descreveu uma República da dor em que vítimas de diferentes violências disputam reconhecimento público, por vezes sem uma hierarquia histórica compartilhada (DE LUNA, 2011). O Giorno della Memoria, em 27 de janeiro, dedicado às vítimas do Holocausto e das leis raciais, e o Giorno del Ricordo, em 10 de fevereiro, dedicado às vítimas das foibe e ao êxodo istriano-dálmata, instituídos no início dos anos 2000, ampliaram o calendário memorial, mas também geraram polêmica quando apresentados como memórias equivalentes ou concorrentes, sem contextualizar agressão fascista nos Bálcãs, ocupação alemã, violência comunista iugoslava e deportações (BATTINI, 2003; FOCARDI, 2013). Para as foibe, como para outros massacres, os números devem ser dados em faixa e por período e território: as vítimas italianas e de outras nacionalidades mortas em foibe e campos iugoslavos entre 1943 e 1945 são estimadas pela historiografia em alguns milhares, com faixas que variam conforme se incluam apenas foibe da Venezia Giulia, também campos e execuções, enquanto cifras muito superiores circulam em memória política sem método demográfico equivalente (BATTINI, 2003; PAVONE, 1991). Reconhecer essas vítimas e reconhecer crimes fascistas anteriores são operações compatíveis e ambas necessárias."
+        },
+        {
+          "number": "23.4.",
+          "title": "MSI, neofascismo, violência política e transformação da direita",
+          "content": "O Movimento Sociale Italiano, fundado em dezembro de 1946 por ex-fascistas e ex-combatentes da RSI, entre eles Giorgio Almirante, nasceu sob o signo da continuidade e da adaptação: defendia memória de Mussolini e da RSI, anticomunismo, nacionalismo e ordem, mas aceitava disputar eleições na República que proibia reorganizar o partido fascista (IGNAZI, 1989; CHIARINI, 1995). Piero Ignazi descreveu o MSI como polo excluído, presente no parlamento, por vezes decisivo em votos locais e nacionais, mas mantido fora de governos pela convenção antifascista dos partidos do arco constitucional (IGNAZI, 1989). Roberto Chiarini mostrou a tensão interna entre uma ala nostálgica e revolucionária, ligada ao fascismo-movimento e à RSI, e uma ala conservadora e institucional, disposta a alianças com a direita democrática (CHIARINI, 1995). Essa tensão acompanhou toda a história do neofascismo italiano e explica tanto sua sobrevivência quanto suas cisões.\n\nFora e nas bordas do MSI, grupos como Ordine Nuovo, Avanguardia Nazionale e, nos anos 1970, formações armadas neofascistas participaram da chamada estratégia da tensão, com atentados, infiltrações e conivências de setores do Estado que processos e comissões parlamentares reconstruíram de forma parcial e ainda debatida. O massacre da estação de Bolonha, em 2 de agosto de 1980, com oitenta e cinco mortos, foi atribuído judicialmente a militantes neofascistas dos Nuclei Armati Rivoluzionari, com condenações por despistamento de oficiais ligados aos serviços secretos, tornando-se símbolo da violência neofascista na República e das zonas opacas entre extremismo e aparatos estatais (FERRARESI, 1996; CENTO BULL, 2007). Franco Ferraresi e Anna Cento Bull, por caminhos distintos, mostraram que o neofascismo italiano não foi apenas resíduo de velhos fascistas, mas rede transnacional de militantes, editoras, música, campos de formação e contatos com outras extremas-direitas europeias (FERRARESI, 1996; MAMMONE, 2015; CENTO BULL, 2007). Ao mesmo tempo, reduzir toda a violência dos anos de chumbo ao neofascismo apagaria o terrorismo de esquerda, e reduzir o neofascismo a folclore nostálgico apagaria suas vítimas republicanas.\n\nA virada dos anos 1990 transformou esse campo. Com o fim da Guerra Fria, a crise dos partidos tradicionais e a ascensão de Silvio Berlusconi, o MSI, sob Gianfranco Fini, transformou-se em Alleanza Nazionale no congresso de Fiuggi, em 1995, declarando superado o fascismo e buscando legitimidade como direita nacional conservadora, o que provocou cisões de setores que fundaram Fiamma Tricolore e mantiveram referência explícita ao fascismo (IGNAZI, 1989; CHIARINI, 1995). Andrea Mammone mostrou que, paralelamente, redes neofascistas transnacionais e movimentos como CasaPound, surgido em Roma em 2003 em torno de ocupações habitacionais e cultura militante, e Forza Nuova, fundada em 1997, mantiveram linguagem fascista, antissemita ou xenófoba em escala menor que o MSI histórico, mas com capacidade de violência local e de circulação digital (MAMMONE, 2015). A distinção entre direita conservadora democrática, direita radical populista e neofascismo militante é, portanto, indispensável: elas podem compartilhar temas como imigração, segurança e identidade nacional, mas diferem quanto a democracia, violência, memória de Mussolini e projeto de Estado (MUDDE, 2007; MAMMONE, 2015)."
+        },
+        {
+          "number": "23.5.",
+          "title": "Historiografia, memória dividida e Itália contemporânea: debate sóbrio",
+          "content": "A historiografia do fascismo italiano foi, ela mesma, campo de batalha de memória. A interpretação de Renzo De Felice, com sua monumental biografia de Mussolini e a distinção entre fascismo-movimento e fascismo-regime, deslocou o debate de uma condenação moral genérica para análise de consenso, instituições e modernização, mas foi criticada por minimizar racismo, violência colonial e caráter totalitário do regime (DE FELICE, 1975; TRANFAGLIA, 1995). Nicola Tranfaglia e Enzo Collotti defenderam uma leitura que mantivesse centralidade da violência, do imperialismo e da aliança com o nazismo, sem retornar a uma história apenas denunciatória (TRANFAGLIA, 1995; COLLOTTI, 2000). Salvatore Lupo e Emilio Gentile, com ênfases diferentes, recolocaram política, partido, mito e Estado no centro, mostrando um regime que não foi parêntese estranho à história italiana, mas produto de crises liberais, guerra mundial, medo do socialismo e escolhas de elites e de massas (LUPO, 2000; GENTILE, 2002). Essa pluralidade é sinal de maturidade historiográfica, desde que divergências de interpretação não sejam confundidas com negação de fatos documentados como leis raciais, gases na Etiópia ou campos na Líbia (DEL BOCA, 1996; SARFATTI, 2000; LABANCA, 2002).\n\nA memória dividida persiste porque famílias, regiões e tradições políticas transmitiram experiências incompatíveis: partisans e deportados, ex-fascistas e famílias de executados em 1945, italianos da Ístria e eslovenos italianizados à força, judeus perseguidos e vizinhos que os esconderam ou denunciaram, líbios e etíopes para quem a Itália foi potência colonial e italianos para quem África foi trabalho e juventude (PAVONE, 1991; BATTINI, 2003; DE LUNA, 2011). Alessandro Portelli, ao estudar a memória das Fosse Ardeatine em Roma, mostrou como mesmo um massacre com responsáveis e vítimas bem documentados gerou narrativas familiares e políticas divergentes sobre culpa, resistência e represália alemã (PORTELLI, 1999). Reconhecer pluralidade de memórias não significa aceitar todas como igualmente verdadeiras em seus fatos: significa distinguir experiência, interpretação e prova, e submeter afirmações quantitativas e de responsabilidade ao mesmo método aplicado nesta parte (FOCARDI, 2013; GENTILE, 2002).\n\nNa Itália contemporânea, o debate sobre fascismo reaparece em torno de símbolos, saudações, comemorações da Marcha sobre Roma, declarações de dirigentes políticos, ensino de história e tratamento de imigrantes e minorias. A historiografia e a ciência política recomendam cautela analítica: partidos de direita radical populista que disputam eleições, aceitam formalmente a Constituição e governam em coalizão não são, por isso só, o regime fascista de 1922-1945, e chamá-los assim sem critérios enfraquece a crítica e a comparação histórica (MUDDE, 2007; MAMMONE, 2015). Ao mesmo tempo, a presença de dirigentes formados em tradições pós-fascistas, a relutância em declarar-se antifascista, a relativização de leis raciais ou da RSI e a tolerância com grupos que exibem símbolos fascistas são fatos políticos que historiadores podem documentar e discutir sem panfleto, perguntando por continuidades de pessoal, linguagem, memória e redes, e não apenas por semelhanças retóricas (CHIARINI, 1995; MAMMONE, 2015; FOCARDI, 2013). Cas Mudde, ao definir a direita radical populista europeia por nativismo, autoritarismo e populismo, oferece instrumento para distinguir esse fenômeno do fascismo histórico, que acrescentava milícia, partido único, destruição da democracia e projeto palingenético de Estado total (MUDDE, 2007; GRIFFIN, 1991).\n\nO legado mais duradouro do fascismo italiano talvez seja essa dupla herança: uma República fundada contra ele, com Constituição, 25 de abril e proibição de reorganização fascista, e uma sociedade que nem sempre fez as contas com consentimento, colonialismo, racismo e impunidade. A tarefa da história, neste capítulo, não é distribuir culpas hereditárias nem absolvições nacionais, mas reconstruir, com fontes e faixas honestas, como um movimento nascido da crise do liberalismo e da guerra destruiu a democracia, governou por ditadura e império, perseguiu judeus e opositores, arrastou a Itália a uma guerra catastrófica e deixou memórias que ainda disputam o espaço público (GENTILE, 2002; PAVONE, 1991; FOCARDI, 2013). Encerrar o fascismo como objeto de estudo exigiria que essas perguntas perdessem relevância; enquanto monumentos, datas, partidos e famílias continuarem a respondê-las de modos opostos, a memória permanecerá parte da história, e não seu apêndice."
         }
       ]
     }
   ],
-  conclusion: `CONCLUSÃO GERAL — O FASCISMO COMO PROJETO DE REGENERAÇÃO NACIONAL E DOMINAÇÃO POLÍTICA
-
-A ascensão do fascismo italiano resultou de uma conjuntura histórica excepcional, mas não inevitável.
-
-A Primeira Guerra Mundial produziu uma crise econômica, social e institucional que enfraqueceu a legitimidade do Estado liberal.
-
-A experiência dos ex-combatentes, o nacionalismo intervencionista, a frustração diplomática do pós-guerra e a radicalização do movimento operário contribuíram para criar um ambiente de instabilidade.
-
-O fascismo conseguiu transformar essa crise em oportunidade política.
-
-Sua expansão esteve relacionada à capacidade de mobilizar setores sociais diferentes, utilizar a violência paramilitar e conquistar o apoio de grupos que temiam uma transformação socialista da sociedade.
-
-O esquadrismo foi decisivo nesse processo.
-
-A destruição das organizações operárias, a intimidação das administrações locais e a colaboração de setores proprietários enfraqueceram a resistência ao movimento.
-
-A Marcha sobre Roma representou o momento de ruptura institucional, mas a conquista do governo dependeu fundamentalmente da decisão da monarquia de nomear Mussolini.
-
-A ditadura não foi estabelecida integralmente em outubro de 1922.
-
-Ela foi construída progressivamente, por meio da eliminação do pluralismo, da concentração do poder executivo, da repressão política e da reorganização das instituições.
-
-O assassinato de Matteotti e a crise de 1924–1925 constituíram um momento decisivo nessa transformação.
-
-As Leis Fascistíssimas consolidaram o Estado de partido único.
-
-O corporativismo destruiu a autonomia sindical e subordinou a representação dos trabalhadores ao Estado.
-
-A doutrina fascista apresentou a nação e o Estado como princípios superiores à liberdade individual.
-
-A religião política procurou transformar o pertencimento nacional em uma experiência de fé, sacrifício e devoção.
-
-A expansão imperial, o racismo colonial e as leis antissemitas de 1938 demonstraram a dimensão excludente e hierárquica desse projeto.
-
-A Segunda Guerra Mundial expôs os limites militares e econômicos do regime.
-
-A derrota, a crise da monarquia e a resistência antifascista contribuíram para seu colapso.
-
-A experiência italiana demonstra que o fascismo não pode ser compreendido apenas como uma reação conservadora ao socialismo, embora o antissocialismo tenha sido central em sua expansão.
-
-Ele também foi um movimento revolucionário nacionalista, que prometia produzir uma nova ordem política e social.
-
-Seu projeto procurava superar o liberalismo parlamentar, eliminar o conflito de classes como forma legítima de organização política e subordinar os indivíduos a uma comunidade nacional hierarquizada.
-
-A principal contradição histórica do fascismo italiano esteve na tentativa de construir uma nova ordem totalizante por meio de alianças com instituições e elites tradicionais que não desapareceram.
-
-O regime aspirava ao controle integral da sociedade, mas permaneceu condicionado pela monarquia, pela Igreja, pelos interesses econômicos e pelas estruturas administrativas herdadas.
-
-O fascismo italiano deve, portanto, ser compreendido simultaneamente como movimento, ideologia, regime e experiência histórica de transformação autoritária do Estado e da sociedade.
-
-Confrontadas com esse veredito, as duas teses refutadas na abertura do capítulo não se sustentam. O fascismo italiano não foi mero fantoche do grande capital: setores proprietários financiaram e apoiaram o esquadrismo contra o socialismo, mas o movimento tinha base social, ideologia e dinâmica próprias, e o regime subordinou sindicatos e representação dos trabalhadores ao Estado sem se reduzir a comitê executivo da burguesia, como demonstram, por vias distintas, Robert O. Paxton e Stanley G. Payne em suas análises comparativas do fascismo como processo político e prática de poder (PAXTON, 2004; PAYNE, 1995). Tampouco foi um parêntese de loucura coletiva: Roger Griffin o define como ideologia de renascimento nacional ultranacionalista e Emilio Gentile evidencia sua religião política institucionalizada, com liturgia, mito e sacralização do Estado (GRIFFIN, 1991; GENTILE, 1996). R. J. B. Bosworth, ao reconstruir a vida sob a ditadura, mostra ainda a adesão, a acomodação e o consentimento que sustentaram o regime no cotidiano (BOSWORTH, 2005). O consenso historiográfico é, portanto, o que a conclusão acima formula: um projeto totalizante real, construído por alianças com monarquia, Igreja e elites que limitaram sua ambição sem anular sua natureza — e é essa combinação, e não as simplificações refutadas, que explica sua ascensão, sua duração e seu colapso.`,
-  bibliographicReferences: [
-    "REFERÊNCIAS BIBLIOGRÁFICAS FUNDAMENTAIS",
-    "1. Historiografia especializada sobre o fascismo",
+  "conclusion": "CONCLUSÃO GERAL — O FASCISMO COMO PROJETO DE REGENERAÇÃO NACIONAL E DOMINAÇÃO POLÍTICA\n\nA ascensão do fascismo italiano resultou de uma conjuntura histórica excepcional, mas não inevitável.\n\nA Primeira Guerra Mundial produziu uma crise econômica, social e institucional que enfraqueceu a legitimidade do Estado liberal.\n\nA experiência dos ex-combatentes, o nacionalismo intervencionista, a frustração diplomática do pós-guerra e a radicalização do movimento operário contribuíram para criar um ambiente de instabilidade.\n\nO fascismo conseguiu transformar essa crise em oportunidade política.\n\nSua expansão esteve relacionada à capacidade de mobilizar setores sociais diferentes, utilizar a violência paramilitar e conquistar o apoio de grupos que temiam uma transformação socialista da sociedade.\n\nO esquadrismo foi decisivo nesse processo.\n\nA destruição das organizações operárias, a intimidação das administrações locais e a colaboração de setores proprietários enfraqueceram a resistência ao movimento.\n\nA Marcha sobre Roma representou o momento de ruptura institucional, mas a conquista do governo dependeu fundamentalmente da decisão da monarquia de nomear Mussolini.\n\nA ditadura não foi estabelecida integralmente em outubro de 1922.\n\nEla foi construída progressivamente, por meio da eliminação do pluralismo, da concentração do poder executivo, da repressão política e da reorganização das instituições.\n\nO assassinato de Matteotti e a crise de 1924–1925 constituíram um momento decisivo nessa transformação.\n\nAs Leis Fascistíssimas consolidaram o Estado de partido único.\n\nO corporativismo destruiu a autonomia sindical e subordinou a representação dos trabalhadores ao Estado.\n\nA doutrina fascista apresentou a nação e o Estado como princípios superiores à liberdade individual.\n\nA religião política procurou transformar o pertencimento nacional em uma experiência de fé, sacrifício e devoção.\n\nA expansão imperial, o racismo colonial e as leis antissemitas de 1938 demonstraram a dimensão excludente e hierárquica desse projeto.\n\nA Segunda Guerra Mundial expôs os limites militares e econômicos do regime.\n\nA derrota, a crise da monarquia e a resistência antifascista contribuíram para seu colapso.\n\nA experiência italiana demonstra que o fascismo não pode ser compreendido apenas como uma reação conservadora ao socialismo, embora o antissocialismo tenha sido central em sua expansão.\n\nEle também foi um movimento revolucionário nacionalista, que prometia produzir uma nova ordem política e social.\n\nSeu projeto procurava superar o liberalismo parlamentar, eliminar o conflito de classes como forma legítima de organização política e subordinar os indivíduos a uma comunidade nacional hierarquizada.\n\nA principal contradição histórica do fascismo italiano esteve na tentativa de construir uma nova ordem totalizante por meio de alianças com instituições e elites tradicionais que não desapareceram.\n\nO regime aspirava ao controle integral da sociedade, mas permaneceu condicionado pela monarquia, pela Igreja, pelos interesses econômicos e pelas estruturas administrativas herdadas.\n\nO fascismo italiano deve, portanto, ser compreendido simultaneamente como movimento, ideologia, regime e experiência histórica de transformação autoritária do Estado e da sociedade.\n\nConfrontadas com esse veredito, as duas teses refutadas na abertura do capítulo não se sustentam. O fascismo italiano não foi mero fantoche do grande capital: setores proprietários financiaram e apoiaram o esquadrismo contra o socialismo, mas o movimento tinha base social, ideologia e dinâmica próprias, e o regime subordinou sindicatos e representação dos trabalhadores ao Estado sem se reduzir a comitê executivo da burguesia, como demonstram, por vias distintas, Robert O. Paxton e Stanley G. Payne em suas análises comparativas do fascismo como processo político e prática de poder (PAXTON, 2004; PAYNE, 1995). Tampouco foi um parêntese de loucura coletiva: Roger Griffin o define como ideologia de renascimento nacional ultranacionalista e Emilio Gentile evidencia sua religião política institucionalizada, com liturgia, mito e sacralização do Estado (GRIFFIN, 1991; GENTILE, 1996). R. J. B. Bosworth, ao reconstruir a vida sob a ditadura, mostra ainda a adesão, a acomodação e o consentimento que sustentaram o regime no cotidiano (BOSWORTH, 2005). O consenso historiográfico é, portanto, o que a conclusão acima formula: um projeto totalizante real, construído por alianças com monarquia, Igreja e elites que limitaram sua ambição sem anular sua natureza — e é essa combinação, e não as simplificações refutadas, que explica sua ascensão, sua duração e seu colapso.\n\nO fascismo italiano não foi um parêntese acidental na história da Itália, nem foi o destino inevitável de um país condenado ao autoritarismo. Foi um projeto político totalitário, nascido de fraturas reais — a unidade frágil, a guerra, a crise do Estado liberal, o medo da revolução social —, que conquistou o poder com a cumplicidade das instituições, construiu um regime de partido único, mobilizou as massas, disciplinou os corpos e as consciências e conduziu o país à guerra colonial, às leis raciais e à catástrofe de 1943-1945. Julgar esse projeto exige manter juntas, sem as confundir, as suas dimensões: a violência fundadora do esquadrismo e a repressão legal do Tribunal Especial; o consenso, real mas condicional, de milhões de italianos; a mobilização das mulheres como mães do império e o fracasso da batalha demográfica diante das decisões privadas das famílias; a colaboração da Igreja, que ganhou proteção e legitimou o regime, e os seus conflitos, encíclicas e silêncios; e a oposição de quem, durante vinte anos, disse não ao custo da prisão, do exílio ou da vida (DE FELICE, 1975; GENTILE, 2002; PAVONE, 1991; DE GRAZIA, 1992; POLLARD, 2008).\n\nA tese que este capítulo sustenta, agora com o antifascismo, as mulheres e a Igreja incorporados, é que o fascismo foi um totalitarismo com limites — não por moderação dos seus fins, mas pela resistência, aberta ou silenciosa, da sociedade que pretendia regenerar. O regime quis criar um homem novo e uma mulher nova, uma fé política exclusiva e uma nação racialmente purificada; encontrou, em vez disso, operários que mantiveram redes clandestinas, mães que limitaram os nascimentos, jovens católicos formados numa organização que não controlava, intelectuais que escreveram na prisão ou no exílio e, no fim, partigiani e staffette que pegaram em armas. Esses limites não absolvem o regime nem diminuem as suas vítimas: os assassinados pelo esquadrismo, os condenados pelo Tribunal Especial, os confinados, os etíopes mortos na guerra colonial, os judeus excluídos em 1938 e deportados depois de 1943, os civis massacrados nas represálias e os italianos mortos numa guerra de agressão. Os números dessas vítimas, trabalhados em faixas e com método ao longo do capítulo, são a medida concreta do que o projeto totalitário custou (CANALI, 2004; SARFATTI, 2000; PAVONE, 1991; CORNER, 2002).\n\nO veredito historiográfico deve, por isso, recusar duas simplificações simétricas. A primeira é a do fascismo como simples ditadura conservadora, um regime autoritário entre outros, cuja violência teria sido episódica e cujo consenso provaria a sua normalidade: essa leitura não resiste ao projeto de regeneração antropológica documentado por Gentile, à religião política, à batalha demográfica, às leis raciais e à guerra de conquista. A segunda é a do fascismo como mal absoluto imposto a um povo inocente e unanimemente resistente: essa leitura não resiste ao consenso dos anos 1930, à colaboração das elites e de grande parte da Igreja, à adesão de milhões de homens e mulheres às organizações do regime e à zona cinzenta de quem, em 1943-1945, apenas tentou sobreviver. Entre o parêntese e o destino, a história documenta uma escolha coletiva e desigual, feita por instituições, classes, igrejas, famílias e indivíduos, com responsabilidades muito diferentes que cabe ao historiador distinguir sem as dissolver (DE FELICE, 1981; GENTILE, 2008; PAXTON, 2004; BOSWORTH, 2005).\n\nA memória desse passado permanece disputada na Itália e fora dela, e essa disputa é parte do objeto, não um ruído exterior. A República nasceu antifascista, com uma Constituição escrita por quem resistira e por quem, como os católicos democráticos, fora afastado da política pelo acordo de Latrão; as mulheres votaram pela primeira vez em 1946, depois de sustentarem o país na guerra; a Igreja manteve, pela concordata, um estatuto que só seria revisto em 1984. Ao mesmo tempo, a relativização do fascismo, a equiparação entre partigiani e repubblichini e o uso político da história mostram que nenhuma memória fundadora se sustenta sem trabalho contínuo de prova. É esse trabalho — arquivo, número com faixa e método, citação verificável, debate entre especialistas — que este capítulo procurou fazer, ampliando sem resumir e julgando sem caricatura. O fascismo italiano, estudado assim, deixa de ser apenas um episódio do passado: torna-se um instrumento para reconhecer, em qualquer época, como um projeto de regeneração total da sociedade se constrói com violência e consenso, como ele disciplina mulheres e minorias, como negocia com as igrejas e como, mesmo então, há quem lhe diga não (PAVONE, 1991; LUZZATTO, 2004; TRANFAGLIA, 1996; GINSBORG, 1990).\n\nEsse juízo tem, finalmente, uma consequência metodológica que atravessa todo o capítulo ampliado. Nenhuma das grandes interpretações do fascismo — consenso, totalitarismo, religião política, modernização autoritária — dá conta sozinha da experiência de quem viveu o regime como operária têxtil, como mãe assistida pela ONMI, como jovem da Ação Católica, como judeu expulso da escola, como exilado em Paris ou como partigiana nas montanhas. Cruzar essas experiências não relativiza a responsabilidade do regime; pelo contrário, mostra com precisão onde o seu poder foi mais denso, onde encontrou negociação e onde foi recusado. É nessa precisão, e não nas fórmulas gerais, que reside a força de uma história do fascismo capaz de julgar sem simplificar e de lembrar sem sacralizar (DE GRAZIA, 1992; PAVONE, 1991; KERTZER, 2014).",
+  "bibliographicReferences": [
+    "REFERÊNCIAS BIBLIOGRÁFICAS — FONTES PRIMÁRIAS, DOCUMENTOS E HISTORIOGRAFIA (ABNT)",
+    "AHMIDA, Ali Abdullatif. *Forgotten Voices: Power and Agency in Colonial and Postcolonial Libya*. New York: Routledge, 2005.",
+    "AQUARONE, Alberto. *L'organizzazione dello Stato totalitario*. Torino: Einaudi, 1965.",
+    "ARENDT, Hannah. *The Origins of Totalitarianism*. New York: Harcourt, Brace and Company, 1951.",
+    "BATTAGLIA, Roberto. *Storia della Resistenza italiana*. Torino: Einaudi, 1964.",
+    "BATTINI, Michele. *Peccati di memoria: la mancata Norimberga italiana*. Roma-Bari: Laterza, 2003.",
+    "BEN-GHIAT, Ruth. *Fascist Modernities: Italy, 1922-1945*. Berkeley: University of California Press, 2001.",
+    "BEREZIN, Mabel. *Making the Fascist Self: The Political Culture of Interwar Italy*. Ithaca: Cornell University Press, 1997.",
+    "BERTONHA, João Fábio. *O fascismo e os imigrantes italianos no Brasil*. Porto Alegre: EDIPUCRS, 2001.",
+    "BOBBIO, Norberto. *Italia civile: ritratti e testimonianze*. Firenze: Passigli, 1986.",
+    "BOSWORTH, Richard J. B. *Mussolini's Italy: Life Under the Dictatorship, 1915-1945*. London: Penguin, 2006.",
+    "BOSWORTH, R. J. B. Italy and the Wider World, 1860–1960. London: Routledge, 1996.",
+    "BOSWORTH, R. J. B. *Mussolini's Italy: life under the dictatorship, 1915-1945*. London: Allen Lane, 2005.",
     "BOSWORTH, R. J. B. Mussolini's Italy: Life Under the Fascist Dictatorship, 1915–1945. London: Allen Lane, 2005.",
-    "DE FELICE, Renzo. Mussolini il rivoluzionario, 1883–1920. Torino: Einaudi, 1965.",
+    "BRAVO, Anna; BRUZZONE, Anna Maria. *In guerra senza armi: storie di donne, 1940-1945*. Roma-Bari: Laterza, 1995.",
+    "BURRIN, Philippe. *La dérive fasciste: Doriot, Déat, Bergery, 1933-1945*. Paris: Seuil, 1986.",
+    "CALIL, Gilberto Grassi. *O integralismo no pós-guerra: a formação do PRP (1945-1950)*. Porto Alegre: EDIPUCRS, 2005.",
+    "CAMPBELL, Ian. *The Addis Ababa Massacre: Italy's National Shame*. London: Hurst, 2017.",
+    "CANALI, Mauro. *Le spie del regime*. Bologna: Il Mulino, 2004.",
+    "CANOSA, Romano. *Storia dell'epurazione in Italia: le sanzioni contro il fascismo, 1943-1948*. Milano: Baldini & Castoldi, 1999.",
+    "CAPOGRECO, Carlo Spartaco. *I campi del duce: l'internamento civile nell'Italia fascista (1940-1943)*. Torino: Einaudi, 2004.",
+    "CENTO BULL, Anna. *Italian Neofascism: The Strategy of Tension and the Politics of Nonreconciliation*. New York: Berghahn, 2007.",
+    "CHIARINI, Roberto. *Destra italiana: dall'Unità d'Italia a Alleanza Nazionale*. Venezia: Marsilio, 1995.",
+    "COLLOTTI, Enzo. *Fascismo, fascismi*. Firenze: Sansoni, 2000.",
+    "CORNER, Paul. *The Fascist Party and popular opinion in Mussolini's Italy*. Oxford: Oxford University Press, 2002.",
+    "COSTA PINTO, António; KALLIS, Aristotle (org.). *Rethinking Fascism and Dictatorship in Europe*. Basingstoke: Palgrave Macmillan, 2014.",
+    "CROCE, Benedetto. Manifesto degli intellettuali antifascisti. *Il Mondo*, Roma, 1 maio 1925.",
+    "DAL PONT, Adriano; CAROLINI, Simonetta. *L'Italia dissidente e antifascista: le ordinanze, le sentenze istruttorie e le sentenze in Camera di consiglio emesse dal Tribunale speciale fascista contro gli imputati di antifascismo e di antinazismo*. Milano: La Pietra, 1983.",
+    "DE FELICE, Renzo. Interpretations of Fascism. Cambridge, MA: Harvard University Press, 1977.",
+    "DE FELICE, Renzo. *Intervista sul fascismo*. Roma-Bari: Laterza, 1975.",
+    "DE FELICE, Renzo. *Mussolini il duce*. v. 1: Gli anni del consenso, 1929-1936. Torino: Einaudi, 1975.",
+    "DE FELICE, Renzo. *Mussolini il duce*. v. 2: Lo Stato totalitario, 1936-1940. Torino: Einaudi, 1981.",
     "DE FELICE, Renzo. Mussolini il fascista: La conquista del potere, 1921–1925. Torino: Einaudi, 1966.",
     "DE FELICE, Renzo. Mussolini il fascista: L'organizzazione dello Stato fascista, 1925–1929. Torino: Einaudi, 1968.",
-    "DE FELICE, Renzo. Interpretations of Fascism. Cambridge, MA: Harvard University Press, 1977.",
+    "DE FELICE, Renzo. *Mussolini il fascista*. v. 1: La conquista del potere, 1921-1925. Torino: Einaudi, 1966.",
+    "DE FELICE, Renzo. Mussolini il rivoluzionario, 1883–1920. Torino: Einaudi, 1965.",
+    "DE FELICE, Renzo. *Storia degli ebrei italiani sotto il fascismo*. Torino: Einaudi, 1961.",
+    "DE GRAND, Alexander. “Mussolini's Follies: Fascism in Its Imperial and Racist Phase, 1935–1940.” Contemporary European History, v. 13, n. 2, 2004.",
+    "DE GRAZIA, Victoria. *How fascism ruled women: Italy, 1922-1945*. Berkeley: University of California Press, 1992.",
+    "DEL BOCA, Angelo. Gli italiani in Africa Orientale. Roma-Bari: Laterza, 1976–1984.",
+    "DEL BOCA, Angelo. *Gli italiani in Africa Orientale*. Roma-Bari: Laterza, 1979.",
+    "DEL BOCA, Angelo. *Gli italiani in Libia*. Roma-Bari: Laterza, 1988.",
+    "DEL BOCA, Angelo. *I gas di Mussolini: il fascismo e la guerra d'Etiopia*. Roma: Editori Riuniti, 1996.",
+    "DEL BOCA, Angelo. *Italiani, brava gente? Un mito duro a morire*. Vicenza: Neri Pozza, 2005.",
+    "DE LUNA, Giovanni. *La Repubblica del dolore: le memorie di un'Italia divisa*. Milano: Feltrinelli, 2011.",
+    "DOGLIANI, Patrizia. *Il fascismo degli italiani: una storia sociale*. Torino: UTET, 2008.",
+    "DUTRA, Eliana Regina de Freitas. *O ardil totalitário: imaginário político no Brasil dos anos 30*. Belo Horizonte: Editora UFMG, 1999.",
+    "EATWELL, Roger. *Fascism: A History*. London: Chatto & Windus, 1995.",
+    "EBNER, Michael H. Ordinary Violence in Mussolini's Italy. Cambridge: Cambridge University Press, 2011.",
+    "FABBRI, Fabio. *Le origini della guerra civile: l'Italia dalla Grande Guerra al fascismo, 1918-1921*. Torino: UTET, 2009.",
+    "FASCI ITALIANI DI COMBATTIMENTO. Programma di San Sepolcro. 1919.",
+    "FATTORINI, Emma. *Pio XI, Hitler e Mussolini: la solitudine di un papa*. Torino: Einaudi, 2007.",
+    "FERRARESI, Franco. *Threats to Democracy: The Radical Right in Italy After the War*. Princeton: Princeton University Press, 1996.",
+    "FINCHELSTEIN, Federico. *Transatlantic Fascism: Ideology, Violence, and the Sacred in Argentina and Italy, 1919-1945*. Durham: Duke University Press, 2010.",
+    "FIORI, Giuseppe. *Vita di Antonio Gramsci*. Bari: Laterza, 1966.",
+    "FOCARDI, Filippo. *Il cattivo tedesco e il bravo italiano: la rimozione delle colpe della seconda guerra mondiale*. Roma-Bari: Laterza, 2013.",
+    "FOOT, John. Milan Since the Miracle: City, Culture and Identity. Oxford: Berg, 2001.",
+    "FOOT, John. “The March on Rome Revisited: Silences, Historians and the Power of the Counter-factual.” Modern Italy, v. 28, n. 2, 2023.",
+    "FRANZINELLI, Mimmo. *L'amnistia Togliatti: 22 giugno 1946: colpo di spugna sui crimini fascisti*. Milano: Mondadori, 2006.",
+    "FRANZINELLI, Mimmo. Squadristi: Protagonisti e tecniche della violenza fascista, 1919–1922. Milano: Mondadori, 2003.",
+    "FRIEDRICH, Carl J.; BRZEZINSKI, Zbigniew K. *Totalitarian Dictatorship and Autocracy*. Cambridge: Harvard University Press, 1956.",
+    "GAGLIANI, Dianella. *Brigate nere: Mussolini e la militarizzazione del Partito fascista repubblicano*. Torino: Bollati Boringhieri, 2002.",
+    "GENTILE, Emilio. Fascismo: Storia e interpretazione. Roma-Bari: Laterza, 2002.",
+    "GENTILE, Emilio. *La Grande Italia: il mito della nazione nel XX secolo*. Roma-Bari: Laterza, 2008.",
+    "GENTILE, Emilio. *Storia del partito fascista, 1919-1922: movimento e milizia*. Roma-Bari: Laterza, 1989.",
     "GENTILE, Emilio. The Sacralization of Politics in Fascist Italy. Cambridge, MA: Harvard University Press, 1996.",
     "GENTILE, Emilio. The Struggle for Modernity: Nationalism, Futurism, and Fascism. Westport: Praeger, 2003.",
-    "GENTILE, Emilio. Fascismo: Storia e interpretazione. Roma-Bari: Laterza, 2002.",
+    "GENTILE, Giovanni. Manifesto degli intellettuali fascisti. *Il Popolo d'Italia*, Milano, 21 abr. 1925.",
+    "GINSBORG, Paul. *A history of contemporary Italy: society and politics, 1943-1988*. London: Penguin, 1990.",
+    "GOBETTI, Piero. *La rivoluzione liberale: saggio sulla lotta politica in Italia*. Bologna: Cappelli, 1924.",
+    "GRAMSCI, Antonio. *Quaderni del carcere*. Edizione critica a cura di Valentino Gerratana. Torino: Einaudi, 1975.",
     "GRIFFIN, Roger. The Nature of Fascism. London: Routledge, 1991.",
-    "LYTTELTON, Adrian. The Seizure of Power: Fascism in Italy, 1919–1929. London: Weidenfeld & Nicolson, 1973.",
-    "PAXTON, Robert O. The Anatomy of Fascism. New York: Alfred A. Knopf, 2004.",
-    "PAYNE, Stanley G. A History of Fascism, 1914–1945. Madison: University of Wisconsin Press, 1995.",
-    "STERNHELL, Zeev; SZNAJDER, Mario; ASHERI, Maia. The Birth of Fascist Ideology: From Cultural Rebellion to Political Revolution. Princeton: Princeton University Press, 1994.",
-    "2. História política e social da Itália",
-    "BOSWORTH, R. J. B. Italy and the Wider World, 1860–1960. London: Routledge, 1996.",
-    "MORGAN, Philip. Italian Fascism, 1915–1945. 2. ed. Basingstoke: Palgrave Macmillan, 2004.",
-    "MACK SMITH, Denis. Mussolini. London: Weidenfeld & Nicolson, 1981.",
-    "LYTTELTON, Adrian (org.). Liberal and Fascist Italy: 1900–1945. Oxford: Oxford University Press, 2002.",
-    "FOOT, John. Milan Since the Miracle: City, Culture and Identity. Oxford: Berg, 2001.",
-    "3. Violência, esquadrismo e repressão",
-    "FRANZINELLI, Mimmo. Squadristi: Protagonisti e tecniche della violenza fascista, 1919–1922. Milano: Mondadori, 2003.",
-    "EBNER, Michael H. Ordinary Violence in Mussolini's Italy. Cambridge: Cambridge University Press, 2011.",
-    "MILLAN, Matteo. The Armed Forces and the Development of Fascist Paramilitarism in Italy. London: Routledge, 2014.",
-    "FOOT, John. “The March on Rome Revisited: Silences, Historians and the Power of the Counter-factual.” Modern Italy, v. 28, n. 2, 2023.",
-    "4. Imperialismo, colonialismo e racismo",
-    "DE GRAND, Alexander. “Mussolini's Follies: Fascism in Its Imperial and Racist Phase, 1935–1940.” Contemporary European History, v. 13, n. 2, 2004.",
-    "DEL BOCA, Angelo. Gli italiani in Africa Orientale. Roma-Bari: Laterza, 1976–1984.",
-    "LABANCA, Nicola. Oltremare: Storia dell'espansione coloniale italiana. Bologna: Il Mulino, 2002.",
-    "5. Igreja, religião política e fascismo",
-    "GENTILE, Emilio. The Sacralization of Politics in Fascist Italy. Cambridge, MA: Harvard University Press, 1996.",
-    "POLLARD, John F. The Vatican and Italian Fascism, 1929–32: A Study in Conflict. Cambridge: Cambridge University Press, 1985.",
-    "POLLARD, John F. The Fascist Experience in Italy. London: Routledge, 1998.",
-    "6. Fontes primárias",
-    "MUSSOLINI, Benito. La dottrina del fascismo. 1932.",
-    "MUSSOLINI, Benito. Il Popolo d'Italia. Periódico fundado em 1914.",
-    "FASCI ITALIANI DI COMBATTIMENTO. Programma di San Sepolcro. 1919.",
+    "HORN, David G. *Social bodies: science, reproduction, and Italian modernity*. Princeton: Princeton University Press, 1994.",
+    "IGNAZI, Piero. *Il polo escluso: profilo storico del Movimento Sociale Italiano*. Bologna: Il Mulino, 1989.",
+    "IPSEN, Carl. *Dictating demography: the problem of population in Fascist Italy*. Cambridge: Cambridge University Press, 1996.",
+    "ISTITUTO NAZIONALE FERRUCCIO PARRI; ANPI. *Atlante delle stragi naziste e fasciste in Italia, 1943-1945*. Roma: Istituto Nazionale Ferruccio Parri; ANPI, 2016.",
     "ITALIA. Carta del Lavoro. 1927.",
     "ITALIA. Patti Lateranensi. 1929.",
     "ITALIA. Regio Decreto-Legge 17 novembre 1938, n. 1728. Provvedimenti per la difesa della razza italiana.",
+    "ITÁLIA. *Carta del Lavoro*. Roma: Governo Italiano, 1927.",
+    "ITÁLIA. *Constituição da República Italiana*. Roma: Assembleia Constituinte, 1948.",
+    "ITÁLIA. *Decreto legislativo presidencial de 22 de junho de 1946: anistia para crimes políticos e de colaboracionismo*. Roma: Governo Italiano, 1946.",
+    "ITÁLIA. *Leis de defesa da raça: decretos-leis de 1938 sobre escola, casamentos mistos, propriedade e cidadania de judeus*. Roma: Governo Italiano, 1938.",
+    "ITÁLIA; SANTA SÉ. *Pactos de Latrão*. Roma: Governo Italiano; Santa Sé, 1929.",
+    "KALLIS, Aristotle A. *Genocide and Fascism: The Eliminationist Drive in Fascist Europe*. New York: Routledge, 2009.",
+    "KERSHAW, Ian. *The Nazi Dictatorship: Problems and Perspectives of Interpretation*. London: Edward Arnold, 1993.",
+    "KERTZER, David I. *The Pope and Mussolini: the secret history of Pius XI and the rise of fascism in Europe*. New York: Random House, 2014.",
+    "KERTZER, David I. *The Pope at war: the secret history of Pius XII, Mussolini, and Hitler*. New York: Random House, 2022.",
+    "LABANCA, Nicola. Oltremare: Storia dell'espansione coloniale italiana. Bologna: Il Mulino, 2002.",
+    "LINZ, Juan J. *Totalitarian and Authoritarian Regimes*. Boulder: Lynne Rienner, 2000.",
+    "LUPO, Salvatore. *Il fascismo: la politica in un regime totalitario*. Roma: Donzelli, 2000.",
+    "LUZZATTO, Sergio. *La crisi dell'antifascismo*. Torino: Einaudi, 2004.",
+    "LYTTELTON, Adrian (org.). Liberal and Fascist Italy: 1900–1945. Oxford: Oxford University Press, 2002.",
+    "LYTTELTON, Adrian. *The seizure of power: fascism in Italy, 1919-1929*. London: Weidenfeld and Nicolson, 1973.",
+    "LYTTELTON, Adrian. The Seizure of Power: Fascism in Italy, 1919–1929. London: Weidenfeld & Nicolson, 1973.",
+    "MACK SMITH, Denis. Mussolini. London: Weidenfeld & Nicolson, 1981.",
+    "MAMMONE, Andrea. *Transnational Neofascism in France and Italy*. Cambridge: Cambridge University Press, 2015.",
+    "MANIFESTO DA RAÇA. *Manifesto degli scienziati razzisti*. Roma: Governo Italiano, 1938.",
+    "MANN, Michael. *Fascists*. Cambridge: Cambridge University Press, 2004.",
+    "MATTEOTTI, Giacomo. *Discurso à Câmara dos Deputados sobre as eleições de 1924*. Roma: Câmara dos Deputados, 1924.",
+    "MELDINI, Piero. *Sposa e madre esemplare: ideologia e politica della donna e della famiglia durante il fascismo*. Firenze: Guaraldi, 1975.",
+    "MILLAN, Matteo. *Squadrismo e squadristi nella dittatura fascista*. Roma: Viella, 2014.",
+    "MILLAN, Matteo. The Armed Forces and the Development of Fascist Paramilitarism in Italy. London: Routledge, 2014.",
+    "MILZA, Pierre. *Fascisme français: passé et présent*. Paris: Flammarion, 1987.",
+    "MOCKLER, Anthony. *Haile Selassie's War: The Italian-Ethiopian Campaign, 1935-1941*. Oxford: Oxford University Press, 1984.",
+    "MORGAN, Philip. Italian Fascism, 1915–1945. 2. ed. Basingstoke: Palgrave Macmillan, 2004.",
+    "MOSSE, George L. *The Crisis of German Ideology: Intellectual Origins of the Third Reich*. New York: Grosset & Dunlap, 1964.",
+    "MOSSE, George L. *The Nationalization of the Masses: Political Symbolism and Mass Movements in Germany from the Napoleonic Wars Through the Third Reich*. New York: Howard Fertig, 1975.",
+    "MUDDE, Cas. *Populist Radical Right Parties in Europe*. Cambridge: Cambridge University Press, 2007.",
+    "MUSSOLINI, Benito. *Discurso à Câmara dos Deputados de 3 de janeiro de 1925*. Roma: Câmara dos Deputados, 1925.",
+    "MUSSOLINI, Benito. *Discurso de declaração de guerra de 10 de junho de 1940*. Roma: Governo Italiano, 1940.",
+    "MUSSOLINI, Benito. Il Popolo d'Italia. Periódico fundado em 1914.",
+    "MUSSOLINI, Benito. La dottrina del fascismo. 1932.",
+    "OLIVA, Gianni. *I vinti e i liberati: 8 settembre 1943-25 aprile 1945*. Milano: Mondadori, 2003.",
+    "OLIVA, Gianni. *La resa dei conti: aprile-maggio 1945: foibe, piazzale Loreto e giustizia partigiana*. Milano: Mondadori, 1999.",
+    "PANSA, Giampaolo. *Il sangue dei vinti: quello che accadde in Italia dopo il 25 aprile*. Milano: Sperling & Kupfer, 2003.",
+    "PAVONE, Claudio. *Una guerra civile: saggio storico sulla moralità nella Resistenza*. Torino: Bollati Boringhieri, 1991.",
+    "PAXTON, Robert O. The Anatomy of Fascism. New York: Alfred A. Knopf, 2004.",
+    "PAXTON, Robert O. *The anatomy of fascism*. New York: Knopf, 2004.",
+    "PAYNE, Stanley G. A History of Fascism, 1914–1945. Madison: University of Wisconsin Press, 1995.",
+    "PELI, Santo. *La Resistenza in Italia: storia e critica*. Torino: Einaudi, 2004.",
+    "PICCIOTTO, Liliana. *Il libro della memoria: gli ebrei deportati dall'Italia (1943-1945)*. Milano: Mursia, 2002.",
+    "PIO XI. *Casti connubii*: lettera enciclica sul matrimonio cristiano. Città del Vaticano: Libreria Editrice Vaticana, 1930.",
+    "PIO XI. *Divini Redemptoris*: lettera enciclica sul comunismo ateo. Città del Vaticano: Libreria Editrice Vaticana, 1937.",
+    "PIO XI. *Mit brennender Sorge*: lettera enciclica sulla situazione della Chiesa cattolica nel Reich germanico. Città del Vaticano: Libreria Editrice Vaticana, 1937.",
+    "PIO XI. *Non abbiamo bisogno*: lettera enciclica sull'Azione Cattolica italiana. Città del Vaticano: Libreria Editrice Vaticana, 1931.",
+    "PIO XI. *Non abbiamo bisogno*. Roma: Santa Sé, 1931.",
+    "POESIO, Camilla. *Il confino fascista: l'arma silenziosa del regime*. Roma-Bari: Laterza, 2011.",
+    "POLLARD, John F. The Fascist Experience in Italy. London: Routledge, 1998.",
+    "POLLARD, John F. *The papacy in the age of totalitarianism, 1914-1958*. Oxford: Oxford University Press, 2008.",
+    "POLLARD, John F. The Vatican and Italian Fascism, 1929–32: A Study in Conflict. Cambridge: Cambridge University Press, 1985.",
+    "PORTELLI, Alessandro. *L'ordine è già stato eseguito: Roma, le Fosse Ardeatine, la memoria*. Roma: Donzelli, 1999.",
+    "PRESTON, Paul. *Franco: A Biography*. London: HarperCollins, 1993.",
+    "REICHARDT, Sven. *Faschistische Kampfbünde: Gewalt und Gemeinschaft im italienischen Squadrismus und in der deutschen SA*. Köln: Böhlau, 2002.",
+    "RÉMOND, René. *Les droites en France*. Paris: Aubier, 1982.",
+    "ROCHAT, Giorgio. *Le guerre italiane, 1935-1943: dall'impero d'Etiopia alla disfatta*. Torino: Einaudi, 2005.",
+    "ROSSELLI, Carlo. *Socialismo liberale*. Paris: Éditions de la Librairie Valois, 1930.",
+    "SARACENO, Chiara. *Mutamenti della famiglia e politiche sociali in Italia*. Bologna: Il Mulino, 2003.",
+    "SARFATTI, Michele. *Gli ebrei nell'Italia fascista: vicende, identità, persecuzione*. Torino: Einaudi, 2000.",
+    "SBACCHI, Alberto. *Ethiopia Under Mussolini: Fascism and the Colonial Experience*. London: Zed Books, 1985.",
+    "SCHWARZ, Guri. *Ritrovare se stessi: gli ebrei nell'Italia postfascista*. Roma-Bari: Laterza, 2004.",
+    "SPRIANO, Paolo. *Storia del Partito comunista italiano*. v. 2: Gli anni della clandestinità. Torino: Einaudi, 1969.",
+    "STERNHELL, Zeev. *Ni droite ni gauche: l'idéologie fasciste en France*. Paris: Seuil, 1983.",
+    "STERNHELL, Zeev; SZNAJDER, Mario; ASHERI, Maia. *Naissance de l'idéologie fasciste*. Paris: Fayard, 1989.",
+    "STERNHELL, Zeev; SZNAJDER, Mario; ASHERI, Maia. The Birth of Fascist Ideology: From Cultural Rebellion to Political Revolution. Princeton: Princeton University Press, 1994.",
+    "STONE, Marla. *The Patron State: Culture and Politics in Fascist Italy*. Princeton: Princeton University Press, 1998.",
+    "TASCA, Angelo. *Naissance du fascisme: l'Italie de l'armistice à la Marche sur Rome*. Paris: Gallimard, 1938.",
+    "TRANFAGLIA, Nicola. *Carlo Rosselli dall'interventismo a Giustizia e Libertà*. Bari: Laterza, 1968.",
+    "TRANFAGLIA, Nicola. *Un passato scomodo: fascismo e postfascismo*. Roma-Bari: Laterza, 1996.",
+    "TRANFAGLIA, Nicola. *Un passato scomodo: fascismo e postfascismo*. Roma-Bari: Laterza, 1995.",
+    "TRAVERSO, Enzo. *Il totalitarismo: storia di un dibattito*. Milano: Bruno Mondadori, 2001.",
+    "TRINDADE, Hélgio. *Integralismo: o fascismo brasileiro na década de 30*. São Paulo: Difel, 1979.",
+    "VENTRESCA, Robert A. *Soldier of Christ: the life of Pope Pius XII*. Cambridge, MA: Harvard University Press, 2013.",
+    "WILLSON, Perry. *Peasant women and politics in Fascist Italy: the Massaie Rurali*. London: Routledge, 2002.",
+    "WILLSON, Perry. *Women in twentieth-century Italy*. Basingstoke: Palgrave Macmillan, 2010.",
+    "WINOCK, Michel. *Nationalisme, antisémitisme et fascisme en France*. Paris: Seuil, 1990.",
+    "WOLF, Hubert. *Pope and devil: the Vatican's archives and the Third Reich*. Cambridge, MA: Harvard University Press, 2010.",
+    "WOLLER, Hans. *I conti con il fascismo: l'epurazione in Italia, 1943-1948*. Bologna: Il Mulino, 1996.",
+    "ZUCCOTTI, Susan. *The Italians and the Holocaust: Persecution, Rescue, and Survival*. New York: Basic Books, 1987.",
     "NOTA DE MÉTODO: O fascismo italiano será estudado como fenômeno histórico específico, sem confundir suas características com as de todos os regimes autoritários.",
     "A análise distingue: 1. O movimento fascista de 1919–1922. 2. A conquista do governo em 1922. 3. A construção da ditadura entre 1925 e 1926. 4. A consolidação institucional e social do regime. 5. O projeto totalitário e seus limites. 6. O imperialismo e o racismo fascistas. 7. O colapso do regime entre 1943 e 1945.",
     "As fontes primárias serão analisadas como documentos produzidos em contextos políticos específicos. Os textos doutrinários não serão tratados como descrições neutras da realidade, mas como expressões dos objetivos e das representações do próprio regime.",
