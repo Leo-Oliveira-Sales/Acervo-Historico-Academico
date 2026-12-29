@@ -388,5 +388,628 @@ Para registrar o feito perante a Federação Aeronáutica Internacional (FAI) co
     archivalSource: 'Arquivo Estatal da Federação Russa (GARF Fundo R-9527) / Arquivos Históricos de Roscosmos',
     historianReference: 'Asif Siddiqi (Sputnik and the Soviet Space Challenge) & Colin Burgess (First Man in Space)',
     relatedTopicId: 15
+  },
+
+  // ==========================================================================
+  // COLEÇÃO II — IDEOLOGIAS POLÍTICAS (acrescentadas em 2026-12-29)
+  // 2 curiosidades por capítulo expandido, para o conteúdo novo aparecer
+  // na Roleta ao lado das 20 curiosidades da Coleção I.
+  // ==========================================================================
+{
+    id: 21,
+    shortLabel: 'Haiti e o Iluminismo',
+    title: 'O Haiti Levou os Direitos Universais a Sério Antes da Europa (1791–1804)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: 'Século XVIII · Iluminismo e Revoluções Atlânticas',
+    year: '1791',
+    teaser: 'Como pessoas escravizadas em Saint-Domingue transformaram a linguagem dos direitos do homem numa revolução que aboliu a escravidão e fundou o Haiti?',
+    fullStory: `Em 1791, a colônia francesa de Saint-Domingue, na ilha de Hispaniola, era uma das economias açucareiras mais lucrativas do mundo, sustentada pelo trabalho de cerca de meio milhão de pessoas escravizadas. Quando a Revolução Francesa proclamou os direitos do homem e do cidadão, colonos brancos, livres de cor e escravizados disputaram o alcance real dessas palavras: valiam também para quem vivia sob a escravidão colonial?
+
+A insurreição iniciada em agosto de 1791 no norte da colônia transformou essa disputa em guerra. Lideranças como Toussaint Louverture negociaram e combateram sucessivamente espanhóis, britânicos e franceses, enquanto o comissário republicano Léger-Félicité Sonthonax aboliu a escravidão na colônia em 1793, medida confirmada pela Convenção Nacional em Paris em 1794. Quando Napoleão tentou restaurar a ordem colonial e a escravidão nas Antilhas, a resistência liderada por Jean-Jacques Dessalines derrotou as forças francesas.
+
+Em 1º de janeiro de 1804 foi proclamada a independência do Haiti, o primeiro Estado independente fundado por pessoas que haviam sido escravizadas. O episódio expõe uma tensão central do Iluminismo: muitos pensadores europeus defendiam a liberdade em termos universais e, ao mesmo tempo, aceitavam ou justificavam a escravidão colonial. No Caribe, foram os próprios escravizados que forçaram a aplicação mais consequente do princípio universal.`,
+    shockFact: 'A França revolucionária aboliu a escravidão em suas colônias em 1794 sob pressão direta da insurreição de Saint-Domingue, e o Haiti independente nasceu dessa luta em 1804.',
+    archivalSource: 'Proclamação de independência do Haiti (1804) e decretos de abolição de Sonthonax (1793) e da Convenção Nacional (1794)',
+    historianReference: 'Laurent Dubois (Avengers of the New World, 2004) & C. L. R. James (The Black Jacobins, 1938)',
+    relatedTopicId: 101
+  },
+  {
+    id: 22,
+    shortLabel: 'Wollstonecraft',
+    title: 'Mary Wollstonecraft Respondeu a Rousseau e a Burke (1792)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: 'Século XVIII · Iluminismo e Revoluções Atlânticas',
+    year: '1792',
+    teaser: 'Por que a defesa iluminista da razão foi usada por Wollstonecraft contra a educação que preparava as mulheres apenas para agradar?',
+    fullStory: `Mary Wollstonecraft publicou em 1790 uma resposta a Edmund Burke, que criticara a Revolução Francesa, e dois anos depois lançou Uma Reivindicação dos Direitos da Mulher, obra dedicada ao político francês Talleyrand, então envolvido nos debates sobre educação pública na França revolucionária. O alvo principal não era apenas a monarquia, mas um modelo de feminilidade construído pela educação.
+
+Wollstonecraft argumentou que, se a razão é o fundamento dos direitos dos homens, não há justificativa coerente para negar às mulheres instrução séria e autonomia moral. Ela criticou autores respeitados do Iluminismo, em especial Jean-Jacques Rousseau, cuja obra Emílio defendia para Sophie uma educação voltada a agradar e obedecer ao marido. Para Wollstonecraft, mulheres mantidas na ignorância e na dependência não poderiam exercer bem nem a maternidade nem a cidadania.
+
+O livro teve recepção dividida e a reputação da autora foi atacada após sua morte em 1797, quando detalhes de sua vida pessoal foram publicados pelo marido, William Godwin. No século XIX, movimentos sufragistas recuperaram sua obra como texto fundador do feminismo moderno, e sua filha Mary Shelley se tornaria a autora de Frankenstein.`,
+    shockFact: 'Wollstonecraft dedicou sua obra de 1792 a Talleyrand para cobrar que a França revolucionária incluísse as mulheres no projeto de educação pública.',
+    archivalSource: 'Mary Wollstonecraft, A Vindication of the Rights of Woman (Londres, 1792), obra primária',
+    historianReference: 'Barbara Taylor (Mary Wollstonecraft and the Feminist Imagination, 2003)',
+    relatedTopicId: 101
+  },
+  {
+    id: 23,
+    shortLabel: 'Fisiocracia',
+    title: 'O Quadro Econômico de Quesnay e a Fisiocracia na França (1758)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1715–1789 · França do Antigo Regime',
+    year: '1758',
+    teaser: 'Como um médico da corte de Luís XV tentou desenhar, numa única tabela, a circulação de toda a riqueza de um reino?',
+    fullStory: `François Quesnay era médico de Madame de Pompadour e do rei Luís XV quando publicou, em 1758, as primeiras versões do Tableau économique, o Quadro Econômico. A tabela representava, com linhas em zigue-zague entre classes sociais, como a renda gerada pela agricultura circulava entre agricultores, proprietários de terra e artesãos e comerciantes.
+
+Para Quesnay e seus discípulos, os fisiocratas, somente a agricultura produzia um excedente líquido real, o produit net; indústria e comércio apenas transformavam ou deslocavam riqueza já criada. Daí defendiam um imposto único sobre a renda da terra, o fim das restrições internas ao comércio de grãos e a liberdade de exportação. A fórmula associada ao grupo, laissez faire, laissez passer, resume essa defesa de menor intervenção estatal na circulação econômica.
+
+As ideias fisiocratas influenciaram ministros reformadores como Turgot, controlador-geral das finanças em 1774–1776, que tentou liberalizar o comércio de grãos e abolir corporações de ofício, enfrentando forte resistência. Embora a tese da agricultura como única fonte de excedente tenha sido abandonada, o Quadro de Quesnay é reconhecido como um dos primeiros modelos de circulação econômica e inspirou, um século depois, os esquemas de reprodução de Karl Marx.`,
+    shockFact: 'O Quadro Econômico de 1758 é considerado um dos primeiros modelos formais de como a renda circula entre os setores de uma economia inteira.',
+    archivalSource: 'François Quesnay, Tableau économique (Versalhes, 1758), obra primária',
+    historianReference: 'Liana Vardi (The Physiocrats and the World of the Enlightenment, 2012)',
+    relatedTopicId: 112
+  },
+  {
+    id: 24,
+    shortLabel: 'Olympe de Gouges',
+    title: 'A Declaração dos Direitos da Mulher de Olympe de Gouges (1791)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1789–1799 · Revolução Francesa',
+    year: '1791',
+    teaser: 'O que aconteceu quando uma escritora reescreveu, artigo por artigo, a Declaração dos Direitos do Homem incluindo as mulheres?',
+    fullStory: `Em setembro de 1791, a escritora e dramaturga Olympe de Gouges publicou a Declaração dos Direitos da Mulher e da Cidadã, texto que espelhava a estrutura da Declaração dos Direitos do Homem e do Cidadão de 1789, substituindo o sujeito masculino universal pela mulher. O documento defendia, entre outros pontos, a igualdade jurídica, o acesso a cargos públicos e a liberdade de expressão das mulheres.
+
+De Gouges já era conhecida por peças contra a escravidão e por panfletos políticos. Durante a Revolução, ela se opôs à execução de Luís XVI e criticou a violência do período do Terror, o que a colocou em rota de colisão com os jacobinos no poder. Presa em 1793, foi julgada pelo Tribunal Revolucionário e guilhotinada em 3 de novembro de 1793, poucos dias depois da execução de outra figura feminina célebre da Revolução, Marie-Antoinette.
+
+Na mesma semana, a Convenção proibiu os clubes políticos de mulheres, encerrando a breve experiência de participação feminina organizada na Revolução. A Declaração de Gouges foi em grande parte esquecida ao longo do século XIX e só recuperada por historiadoras e movimentos feministas no século XX, quando passou a ser lida como um dos documentos fundadores da reivindicação de igualdade política entre os sexos.`,
+    shockFact: 'Na mesma semana da execução de Olympe de Gouges, no início de novembro de 1793, a Convenção revolucionária proibiu os clubes políticos de mulheres na França.',
+    archivalSource: 'Olympe de Gouges, Déclaration des droits de la femme et de la citoyenne (Paris, 1791), obra primária',
+    historianReference: 'Joan Wallach Scott (Only Paradoxes to Offer, 1996) & Olivier Blanc (Marie-Olympe de Gouges, 1981)',
+    relatedTopicId: 112
+  },
+  {
+    id: 25,
+    shortLabel: 'Padrão de vida',
+    title: 'A Revolução Industrial Melhorou ou Piorou a Vida dos Trabalhadores?',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1760–1850 · Revolução Industrial britânica',
+    year: '1830',
+    teaser: 'Por que historiadores ainda debatem, com séries de salários e de altura de recrutas, se o padrão de vida subiu ou caiu nas primeiras décadas da industrialização?',
+    fullStory: `O chamado debate sobre o padrão de vida opõe, desde o século XX, leituras otimistas e pessimistas da Revolução Industrial britânica. As otimistas destacam o crescimento da renda nacional e a queda posterior dos preços de manufaturados; as pessimistas apontam jornadas longas, trabalho infantil, moradia precária nas cidades industriais e a perda de autonomia dos artesãos.
+
+Os números dependem fortemente do método. Estimativas de salários reais variam conforme o índice de preços usado, o peso dado a alimentos e aluguel e a inclusão ou não de mulheres e crianças na renda familiar. Séries de altura média de recrutas e prisioneiros, usadas como indicador de nutrição na infância, sugerem estagnação ou queda para coortes nascidas no início do século XIX, mesmo quando alguns salários monetários subiam. Charles Feinstein, ao revisar as séries salariais, concluiu por ganhos reais muito modestos para trabalhadores britânicos entre o fim do século XVIII e meados do XIX, com melhora mais clara apenas depois.
+
+O consenso atual tende a ser intermediário e regional: houve ganhos materiais de longo prazo, mas distribuídos de forma desigual, com décadas de sacrifício para muitos grupos e melhora mais consistente a partir da segunda metade do século XIX. Por isso, qualquer número único sobre o período deve ser lido com sua faixa, sua região e seu método.`,
+    shockFact: 'Séries de altura de recrutas indicam que a nutrição de coortes nascidas no início do século XIX pode ter piorado mesmo em anos de crescimento econômico.',
+    archivalSource: 'Registros de alistamento e séries salariais britânicas analisados na literatura econômica histórica',
+    historianReference: 'Charles H. Feinstein (Pessimism Perpetuated, 1998) & Robert C. Allen (The British Industrial Revolution in Global Perspective, 2009)',
+    relatedTopicId: 103
+  },
+  {
+    id: 26,
+    shortLabel: 'Divulgadoras',
+    title: 'Jane Marcet e Harriet Martineau Ensinaram Economia a Multidões (1816–1834)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1760–1850 · Revolução Industrial britânica',
+    year: '1816',
+    teaser: 'Como duas escritoras se tornaram, no início do século XIX, as principais divulgadoras da economia política para o público comum?',
+    fullStory: `Em 1816, Jane Marcet publicou anonimamente Conversations on Political Economy, diálogos entre uma professora e uma aluna que explicavam temas como salários, moeda, comércio e população a leitores sem formação técnica. O livro fez sucesso, teve muitas edições e foi lido por economistas e políticos; Marcet também escreveu obras de divulgação de química e filosofia natural, sempre em formato de conversa acessível.
+
+Harriet Martineau seguiu caminho semelhante e mais ambicioso: entre 1832 e 1834 publicou em fascículos mensais as Illustrations of Political Economy, contos que dramatizavam princípios econômicos para um público amplo, incluindo trabalhadores e mulheres. As vendas foram expressivas para a época e Martineau tornou-se uma das jornalistas e escritoras mais conhecidas da Grã-Bretanha, escrevendo também sobre a escravidão nos Estados Unidos e sobre a condição das mulheres.
+
+As duas mostram que a difusão das ideias econômicas do período industrial não passou só pelos tratados de Adam Smith, Ricardo e Malthus. Passou também por escritoras que traduziram a teoria para a linguagem cotidiana, num tempo em que as universidades britânicas ainda não admitiam mulheres como estudantes regulares.`,
+    shockFact: 'As Illustrations of Political Economy de Martineau, vendidas em fascículos mensais entre 1832 e 1834, tornaram a autora uma das escritoras mais lidas da Grã-Bretanha de seu tempo.',
+    archivalSource: 'Jane Marcet, Conversations on Political Economy (1816), e Harriet Martineau, Illustrations of Political Economy (1832–1834), obras primárias',
+    historianReference: 'Bette Polkinghorn e Dorothy Lampen Thomson (Adam Smith\'s Daughters, 1998)',
+    relatedTopicId: 103
+  },
+  {
+    id: 27,
+    shortLabel: 'Espanha anarquista',
+    title: 'Coletivizações e Mujeres Libres na Espanha de 1936',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1936–1939 · Guerra Civil Espanhola',
+    year: '1936',
+    teaser: 'O que aconteceu quando sindicatos anarquistas assumiram fábricas e terras na Catalunha e em Aragão, e mulheres criaram sua própria organização?',
+    fullStory: `Após o golpe militar de julho de 1936 contra a República espanhola, a resistência popular em cidades como Barcelona deixou sindicatos, sobretudo a confederação anarcossindicalista CNT, em posição de força. Em partes da Catalunha, de Aragão e do Levante, fábricas, transportes, serviços e terras foram coletivizados: assembleias de trabalhadores passaram a gerir empresas e fazendas, em alguns lugares com abolição do dinheiro e uso de vales de consumo.
+
+As estimativas de quantas pessoas viveram sob coletivizações variam bastante conforme a fonte e o critério, de centenas de milhares a alguns milhões, e a experiência foi desigual: houve adesões voluntárias e também coerção sobre pequenos proprietários e dissidentes. Ao mesmo tempo, mulheres anarquistas fundaram a organização Mujeres Libres, que defendia que a emancipação feminina não viria automaticamente da revolução social e exigia educação, formação profissional e igualdade dentro do próprio movimento libertário.
+
+A experiência foi sendo desfeita a partir de 1937, com a repressão aos anarquistas e ao POUM pelo governo republicano apoiado pelos comunistas, e terminou com a vitória franquista em 1939. Continua sendo o caso histórico mais estudado de tentativa de organizar a produção segundo princípios anarquistas em larga escala.`,
+    shockFact: 'Em partes de Aragão e da Catalunha em 1936, assembleias de trabalhadores geriram fábricas e terras coletivizadas, e em algumas localidades o dinheiro foi substituído por vales.',
+    archivalSource: 'Atas e imprensa da CNT e da organização Mujeres Libres (1936–1938), preservadas em arquivos do movimento libertário espanhol',
+    historianReference: 'Martha A. Ackelsberg (Free Women of Spain, 1991) & Helen Graham (The Spanish Republic at War, 2002)',
+    relatedTopicId: 104
+  },
+  {
+    id: 28,
+    shortLabel: 'Flora Tristán',
+    title: 'Flora Tristán Propôs a União Operária Antes de Marx (1843)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1800–1848 · Socialismo utópico e origens do movimento operário',
+    year: '1843',
+    teaser: 'Como uma escritora franco-peruana ligou, já em 1843, a emancipação dos trabalhadores à emancipação das mulheres?',
+    fullStory: `Flora Tristán, escritora nascida em Paris, filha de pai peruano, publicou em 1843 o livro Union ouvrière, no qual propunha que trabalhadores de todos os ofícios se unissem numa única organização, com fundos comuns para educação, assistência e defesa de seus direitos. A proposta antecede em cinco anos o Manifesto Comunista de Marx e Engels, de 1848.
+
+Tristán vinha de uma trajetória marcada pela pobreza após a separação do marido, por viagens ao Peru relatadas em Peregrinações de uma Pária (1838) e pela observação direta das condições de trabalho em Londres e nas cidades industriais francesas. Em sua obra, a opressão das mulheres e a exploração dos operários aparecem como problemas ligados: ela defendia instrução para as mulheres e denunciava a dupla jornada e a falta de direitos civis femininos.
+
+Doente, morreu em 1844 durante uma viagem de propaganda de suas ideias pelo interior da França. Sua obra foi redescoberta no século XX por historiadoras do feminismo e do socialismo, que a situam entre as pontes do socialismo utópico para o movimento operário organizado.`,
+    shockFact: 'A proposta de uma união de todos os trabalhadores de Flora Tristán foi publicada em 1843, cinco anos antes do Manifesto Comunista.',
+    archivalSource: 'Flora Tristán, Union ouvrière (Paris, 1843), obra primária',
+    historianReference: 'Susan Grogan (Flora Tristan: Life Stories, 1998)',
+    relatedTopicId: 104
+  },
+  {
+    id: 29,
+    shortLabel: 'Grundrisse',
+    title: 'Os Grundrisse: os Cadernos de Marx Publicados Oitenta Anos Depois (1857–1858)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1848–1883 · Marx e a crítica da economia política',
+    year: '1857',
+    teaser: 'Por que manuscritos que Marx escreveu para si mesmo em 1857–1858 só foram publicados integralmente quase um século depois?',
+    fullStory: `Entre 1857 e 1858, em meio à crise financeira internacional daquele ano, Karl Marx encheu cadernos de anotações de trabalho em Londres, preparando a obra de crítica da economia política que resultaria, anos depois, em O Capital. Esses manuscritos, conhecidos pelo título editorial Grundrisse, não foram escritos para publicação: são esboços, com trechos densos, repetições e mudanças de direção.
+
+O texto só foi publicado integralmente em Moscou em 1939–1941, em edição de circulação limitada em plena Segunda Guerra Mundial, e ganhou difusão ampla a partir da reimpressão de Berlim Oriental em 1953. Traduções para línguas ocidentais vieram ainda mais tarde. Neles, Marx desenvolve temas como a relação entre produção e consumo, o papel das máquinas e do conhecimento na produção, no trecho conhecido como Fragmento sobre as Máquinas, e formulações sobre o indivíduo e a comunidade.
+
+Os Grundrisse tornaram-se peça central dos debates do século XX sobre o pensamento de Marx, justamente por mostrarem um laboratório de ideias anterior à forma final de O Capital. Sua leitura exige cuidado: são rascunhos de trabalho, não uma obra acabada e revisada pelo autor.`,
+    shockFact: 'Os cadernos dos Grundrisse, escritos em 1857–1858, só tiveram publicação integral em 1939–1941 e difusão ampla a partir de 1953.',
+    archivalSource: 'Manuscritos dos Grundrisse de Karl Marx (1857–1858), preservados no arquivo do Instituto Internacional de História Social, em Amsterdã',
+    historianReference: 'Marcello Musto, organizador (Karl Marx\'s Grundrisse, 2008)',
+    relatedTopicId: 105
+  },
+  {
+    id: 30,
+    shortLabel: 'Eleanor Marx',
+    title: 'Eleanor Marx, Tradutora e Organizadora do Movimento Operário (1884–1898)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1848–1883 · Marx, Engels e a Primeira Internacional',
+    year: '1884',
+    teaser: 'Quem foi a filha de Marx que traduziu Madame Bovary para o inglês e ajudou a organizar sindicatos em Londres?',
+    fullStory: `Eleanor Marx, a filha mais nova de Karl Marx, cresceu no exílio londrino da família e tornou-se, após a morte do pai em 1883, uma das guardiãs de seu legado intelectual, ao lado de Friedrich Engels. Ela ajudou a preparar edições e traduções das obras paternas e participou da fundação da Liga Socialista na Grã-Bretanha em 1884.
+
+Sua atuação foi além do trabalho editorial. Eleanor traduziu para o inglês o romance Madame Bovary, de Gustave Flaubert, publicado em 1886, e a peça Um Inimigo do Povo, de Henrik Ibsen. Como militante, apoiou a organização de trabalhadores pouco qualificados e greves como a grande greve dos estivadores de Londres em 1889, ajudando a organizar sindicatos de trabalhadores pouco qualificados e defendendo a participação das mulheres no movimento operário e no socialismo internacional.
+
+Eleanor morreu em 1898, aos 43 anos. Sua correspondência e seus escritos, recuperados por biógrafas no século XX, mostram uma intelectual e organizadora com voz própria, e não apenas uma figura à sombra do pai.`,
+    shockFact: 'A primeira tradução inglesa de Madame Bovary, publicada em 1886, foi obra de Eleanor Marx, filha de Karl Marx.',
+    archivalSource: 'Correspondência e escritos de Eleanor Marx, preservados no Instituto Internacional de História Social, em Amsterdã',
+    historianReference: 'Yvonne Kapp (Eleanor Marx: A Biography, 1972–1976) & Rachel Holmes (Eleanor Marx: A Life, 2014)',
+    relatedTopicId: 105
+  },
+  {
+    id: 31,
+    shortLabel: 'Kollontai',
+    title: 'Alexandra Kollontai e os Direitos das Mulheres na Rússia Revolucionária (1917–1920)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1917–1924 · Revolução Russa e primeiros anos soviéticos',
+    year: '1917',
+    teaser: 'Como a primeira mulher a ocupar um cargo de ministra no mundo moderno tentou transformar casamento, divórcio e maternidade na Rússia de 1917?',
+    fullStory: `Alexandra Kollontai, militante bolchevique e escritora, tornou-se em 1917 comissária do povo para a Assistência Social no primeiro governo soviético, sendo frequentemente citada como a primeira mulher a ocupar um posto equivalente ao de ministra num governo moderno. Ela defendia que a emancipação das mulheres exigia mudanças jurídicas e também serviços coletivos, como creches e lavanderias públicas, que reduzissem o trabalho doméstico não remunerado.
+
+Nos primeiros anos soviéticos, a legislação de família foi profundamente alterada: o casamento civil substituiu o religioso, o divórcio foi facilitado, filhos nascidos fora do casamento tiveram direitos reconhecidos e, em 1920, a Rússia soviética tornou-se o primeiro Estado a legalizar o aborto a pedido em hospitais públicos, medida revertida em 1936 sob Stalin. Kollontai também atuou no Zhenotdel, o departamento do Partido voltado ao trabalho entre as mulheres, criado em 1919.
+
+Sua posição enfraqueceu ao longo dos anos 1920, em meio às disputas internas do Partido e à oposição operária, da qual participou. Kollontai passou grande parte das décadas seguintes como diplomata soviética no exterior, inclusive como embaixadora na Suécia durante a Segunda Guerra Mundial.`,
+    shockFact: 'Em 1920, a Rússia soviética foi o primeiro Estado a legalizar o aborto a pedido em hospitais públicos; a medida foi revertida em 1936.',
+    archivalSource: 'Código de Leis sobre Atos de Estado Civil, Casamento, Família e Tutela da RSFSR (1918) e decreto sobre o aborto (1920)',
+    historianReference: 'Barbara Evans Clements (Bolshevik Feminist: The Life of Aleksandra Kollontai, 1979) & Cathy Porter (Alexandra Kollontai: A Biography, 1980)',
+    relatedTopicId: 106
+  },
+  {
+    id: 32,
+    shortLabel: 'Holodomor',
+    title: 'O Holodomor e o Debate sobre os Números da Fome Ucraniana (1932–1933)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1929–1939 · Stalinismo, coletivização e fomes',
+    year: '1932',
+    teaser: 'Por que as estimativas de mortos na fome ucraniana de 1932–1933 variam em milhões, e o que os demógrafos conseguem afirmar com segurança?',
+    fullStory: `A fome de 1932–1933 atingiu várias regiões da União Soviética, com impacto particularmente severo na Ucrânia, onde é conhecida como Holodomor. Ela ocorreu após a coletivização forçada da agricultura, a requisição estatal de grãos em cotas elevadas, a proibição de deslocamento de camponeses em busca de comida e punições contra quem escondia alimentos ou colhia restos nos campos coletivos.
+
+Os números de mortos são disputados porque dependem de método: reconstruções demográficas a partir dos censos de 1926 e 1937 e dos registros de mortalidade produzem, para a Ucrânia, estimativas geralmente situadas entre cerca de 3,3 e 5 milhões de mortes em excesso, conforme hipóteses sobre sub-registro, migração e perdas de nascimentos. Estimativas mais altas, herdadas de relatos da época e de cálculos antigos, tendem a não resistir ao exame dos dados censitários hoje disponíveis. Também se debate, entre historiadores, o grau de intencionalidade da política de Stalin em relação especificamente aos ucranianos, sem que isso altere o fato documentado das requisições e das restrições que agravaram a fome.
+
+Vários países e o Parlamento Europeu reconheceram o Holodomor como genocídio, enquanto parte da historiografia prefere categorias como crime contra a humanidade ou fome induzida por políticas estatais. O ponto comum do debate sério é a escala milionária das mortes e o papel central das decisões do regime.`,
+    shockFact: 'Reconstruções demográficas baseadas nos censos soviéticos situam as mortes em excesso na Ucrânia em 1932–1933, em geral, entre cerca de 3,3 e 5 milhões, conforme o método.',
+    archivalSource: 'Registros demográficos e censos soviéticos de 1926 e 1937 e documentação partidária sobre requisições de grãos, abertos após 1991',
+    historianReference: 'Anne Applebaum (Red Famine, 2017) & Timothy Snyder (Bloodlands, 2010)',
+    relatedTopicId: 106
+  },
+  {
+    id: 33,
+    shortLabel: 'Igreja e fascismo',
+    title: 'Os Pactos de Latrão e a Relação entre Igreja Católica e Fascismo (1929)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1922–1945 · Itália fascista',
+    year: '1929',
+    teaser: 'Por que o Vaticano assinou um acordo com Mussolini em 1929, e por que a relação se deteriorou já em 1931?',
+    fullStory: `Desde a unificação italiana e a tomada de Roma em 1870, o papado se considerava prisioneiro no Vaticano e não reconhecia o Estado italiano. Em fevereiro de 1929, os Pactos de Latrão, assinados entre a Santa Sé e o governo de Benito Mussolini, encerraram a chamada Questão Romana: foi criado o Estado da Cidade do Vaticano, o catolicismo foi reconhecido como religião do Estado italiano e uma concordata regulou casamento, ensino religioso e organizações católicas.
+
+Para Mussolini, o acordo rendia legitimidade interna e prestígio internacional. Para Pio XI, garantia independência jurídica à Santa Sé e espaço para a Ação Católica. A harmonia, porém, foi curta: em 1931, o regime tentou fechar organizações juvenis católicas que competiam com as da juventude fascista, e o papa respondeu com a encíclica Non Abbiamo Bisogno, que criticou o culto ao Estado e a educação totalitária da juventude.
+
+A relação seguiu ambígua nos anos seguintes, com cooperação anticomunista e atritos crescentes, agravados pelas leis raciais italianas de 1938, que Pio XI criticou em discursos e na encíclica Mit Brennender Sorge, de 1937, dirigida à Alemanha nazista. O caso mostra como instituições religiosas negociaram com regimes autoritários, entre acomodação, defesa de seus espaços e protestos pontuais.`,
+    shockFact: 'Os Pactos de Latrão de 1929 criaram o Estado da Cidade do Vaticano e encerraram quase sessenta anos de não reconhecimento entre papado e Estado italiano.',
+    archivalSource: 'Pactos de Latrão (1929) e encíclica Non Abbiamo Bisogno de Pio XI (1931), documentos primários',
+    historianReference: 'David I. Kertzer (The Pope and Mussolini, 2014) & John F. Pollard (The Vatican and Italian Fascism, 1985)',
+    relatedTopicId: 107
+  },
+  {
+    id: 34,
+    shortLabel: 'Caso Matteotti',
+    title: 'O Assassinato de Matteotti e a Crise que Quase Derrubou Mussolini (1924)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1922–1945 · Itália fascista',
+    year: '1924',
+    teaser: 'Como o sequestro e assassinato de um deputado socialista em 1924 expôs a violência do fascismo e abriu caminho para a ditadura aberta?',
+    fullStory: `Giacomo Matteotti, deputado e secretário do Partido Socialista Unitário, denunciou no Parlamento italiano, em 30 de maio de 1924, as fraudes e violências das eleições daquele ano, vencidas pela lista governamental de Mussolini. Poucos dias depois, em 10 de junho, Matteotti foi sequestrado em Roma por um grupo de squadristi fascistas e assassinado; seu corpo só foi encontrado em agosto, fora da cidade.
+
+O crime provocou uma crise nacional. Deputados da oposição abandonaram o Parlamento em protesto, na chamada secessão do Aventino, esperando que o rei Vittorio Emanuele III demitisse Mussolini. O rei não o fez, e a oposição, dividida e sem apoio das instituições, foi perdendo força. Mussolini, após meses de hesitação, assumiu em janeiro de 1925 a responsabilidade política pelo clima de violência e iniciou a construção da ditadura: leis de exceção, proibição dos partidos de oposição, censura e o Tribunal Especial para a Defesa do Estado.
+
+O caso Matteotti é um marco do estudo do fascismo porque mostra o momento em que a violência de esquadrões, antes tolerada como instrumento, foi incorporada ao próprio Estado, transformando um governo autoritário em regime ditatorial.`,
+    shockFact: 'Após o assassinato de Matteotti, a oposição abandonou o Parlamento esperando a queda de Mussolini; em vez disso, em janeiro de 1925 ele iniciou a ditadura aberta.',
+    archivalSource: 'Atas da Câmara dos Deputados italiana (maio–junho de 1924) e autos do processo pelo assassinato de Matteotti',
+    historianReference: 'Mauro Canali (Il delitto Matteotti, 1997) & R. J. B. Bosworth (Mussolini, 2002)',
+    relatedTopicId: 107
+  },
+  {
+    id: 35,
+    shortLabel: 'Vítimas por grupo',
+    title: 'As Vítimas do Nazismo por Grupo: o que os Números Significam (1933–1945)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1933–1945 · Alemanha nazista e Segunda Guerra Mundial',
+    year: '1945',
+    teaser: 'Além dos cerca de seis milhões de judeus assassinados, quais outros grupos foram perseguidos e mortos pelo regime nazista, e com que estimativas?',
+    fullStory: `O extermínio dos judeus europeus, o Holocausto, vitimou cerca de seis milhões de pessoas, estimativa sustentada por documentação alemã, registros demográficos e investigações do pós-guerra. O regime nazista perseguiu e assassinou também outros grupos definidos por critérios raciais, políticos ou de eugenia, e os números de cada grupo têm graus diferentes de precisão.
+
+Entre as estimativas mais citadas por museus e historiadores estão: centenas de milhares de ciganos roma e sinti assassinados, com estimativas que variam amplamente, em geral entre 250 mil e 500 mil; cerca de 3,3 milhões de prisioneiros de guerra soviéticos mortos em cativeiro alemão, por fome, doença e execuções; aproximadamente 1,8 a 2 milhões de civis poloneses não judeus mortos sob a ocupação; dezenas de milhares de pessoas com deficiência assassinadas no programa Aktion T4 e em suas continuações, com totais que chegam a cerca de 275 mil quando incluídos os assassinatos em instituições até 1945; além de opositores políticos, testemunhas de Jeová, homossexuais e outros perseguidos, mortos em campos e prisões em números menores, mas documentados.
+
+As faixas variam porque os registros foram destruídos, as categorias dos perpetradores nem sempre correspondem às identidades das vítimas e os métodos demográficos diferem. Apresentar os números por grupo, com suas faixas, evita tanto a minimização quanto a soma apressada de categorias sobrepostas.`,
+    shockFact: 'Cerca de 3,3 milhões de prisioneiros de guerra soviéticos morreram em cativeiro alemão, um dos maiores grupos de vítimas do regime nazista.',
+    archivalSource: 'Documentação dos julgamentos de Nuremberg e acervos do Museu Memorial do Holocausto dos Estados Unidos e dos Arquivos Arolsen',
+    historianReference: 'Richard J. Evans (The Third Reich at War, 2008) & Christopher R. Browning (The Origins of the Final Solution, 2004)',
+    relatedTopicId: 108
+  },
+  {
+    id: 36,
+    shortLabel: 'Rosa Branca',
+    title: 'Sophie Scholl e a Rosa Branca: Panfletos contra o Regime (1942–1943)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1933–1945 · Alemanha nazista e resistência interna',
+    year: '1943',
+    teaser: 'Como um grupo de estudantes de Munique distribuiu panfletos contra Hitler em plena guerra e pagou com a própria vida?',
+    fullStory: `A Rosa Branca foi um grupo de resistência formado sobretudo por estudantes da Universidade de Munique, entre eles Hans Scholl, sua irmã Sophie Scholl, Alexander Schmorell, Willi Graf e Christoph Probst, com apoio do professor Kurt Huber. Entre junho de 1942 e fevereiro de 1943, o grupo redigiu e distribuiu seis panfletos que denunciavam os crimes do regime, a guerra de extermínio no Leste e a perseguição aos judeus, e chamavam os alemães à resistência passiva.
+
+Os panfletos eram deixados em cabines telefônicas, enviados pelo correio a endereços escolhidos e levados a outras cidades. Em 18 de fevereiro de 1943, Hans e Sophie foram surpreendidos distribuindo panfletos no prédio principal da universidade e presos pela Gestapo. Julgados sumariamente pelo Tribunal do Povo, presidido por Roland Freisler, foram condenados à morte junto com Christoph Probst e executados em 22 de fevereiro de 1943; outros membros e apoiadores foram executados ou presos nos meses seguintes.
+
+Um dos panfletos foi levado clandestinamente para fora da Alemanha e reproduzido pelos Aliados, sendo lançado sobre cidades alemãs por aviões. Após a guerra, a Rosa Branca tornou-se um dos símbolos mais conhecidos da resistência alemã ao nazismo, num país em que a maioria da população não se opôs abertamente ao regime.`,
+    shockFact: 'Hans e Sophie Scholl foram presos, julgados e executados em apenas quatro dias, entre 18 e 22 de fevereiro de 1943.',
+    archivalSource: 'Panfletos da Rosa Branca (1942–1943) e autos do Tribunal do Povo, preservados em arquivos federais alemães',
+    historianReference: 'Annette E. Dumbach e Jud Newborn (Sophie Scholl and the White Rose, 2006)',
+    relatedTopicId: 108
+  },
+  {
+    id: 37,
+    shortLabel: 'Folkhemmet',
+    title: 'Folkhemmet: a Casa do Povo e o Estado de Bem-Estar Sueco (1928)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1928–1976 · Social-democracia escandinava',
+    year: '1928',
+    teaser: 'Como a metáfora de uma casa comum virou o programa de décadas de governo social-democrata na Suécia?',
+    fullStory: `Em 1928, Per Albin Hansson, líder do Partido Social-Democrata sueco, apresentou no Parlamento a imagem do folkhemmet, a casa do povo: assim como numa boa casa não há privilegiados nem negligenciados, a sociedade deveria garantir segurança e igualdade de condições a todos os cidadãos. A metáfora ajudou a deslocar o socialismo sueco da linguagem da luta de classes para a da comunidade nacional e das reformas graduais.
+
+A partir dos anos 1930, governos social-democratas, que permaneceriam no poder por décadas, construíram um sistema amplo de bem-estar: pensões universais, seguro de saúde, moradia pública, educação gratuita e políticas ativas de emprego negociadas com sindicatos fortes. Intelectuais como Alva Myrdal defenderam políticas de família e de cuidado infantil que, ao longo do século XX, ampliaram a participação das mulheres no mercado de trabalho, com creches públicas e licenças parentais.
+
+O modelo sueco foi financiado por impostos elevados e sustentado por alto crescimento no pós-guerra. Crises econômicas, mudanças demográficas e reformas a partir dos anos 1990 alteraram parte do desenho original, mas a ideia de serviços universais de qualidade continua central no debate escandinavo sobre o Estado de bem-estar.`,
+    shockFact: 'Os social-democratas suecos governaram o país, com breves interrupções, por cerca de meio século a partir dos anos 1930.',
+    archivalSource: 'Discurso de Per Albin Hansson no Riksdag sobre o folkhemmet (1928), documento primário',
+    historianReference: 'Mary Hilson (The Nordic Model, 2008)',
+    relatedTopicId: 109
+  },
+  {
+    id: 38,
+    shortLabel: 'Bad Godesberg',
+    title: 'Bad Godesberg: Quando a Social-Democracia Alemã Abandonou o Marxismo (1959)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1945–1989 · Social-democracia europeia no pós-guerra',
+    year: '1959',
+    teaser: 'Por que o partido de Marx e Engels aprovou, em 1959, um programa que aceitava a economia de mercado e a propriedade privada?',
+    fullStory: `O Partido Social-Democrata da Alemanha, o SPD, era o partido histórico do marxismo europeu, fundado no século XIX e herdeiro direto de Marx e Engels. Após a Segunda Guerra Mundial, porém, o partido perdeu três eleições seguidas na Alemanha Ocidental para os democratas-cristãos de Konrad Adenauer, num contexto de prosperidade crescente e de descrédito do comunismo soviético.
+
+Em novembro de 1959, o congresso do SPD reunido em Bad Godesberg aprovou um novo programa fundamental. O texto abandonou o marxismo como doutrina oficial, aceitou a economia social de mercado e a propriedade privada dos meios de produção, e definiu o socialismo democrático como tarefa permanente fundada em valores como liberdade, justiça e solidariedade, não como etapa inevitável da história. O partido também se reconciliou com as igrejas e com a defesa nacional dentro da aliança ocidental.
+
+Bad Godesberg é considerado o marco da transformação dos partidos social-democratas europeus em partidos populares de governo, voltados a reformas dentro do capitalismo. O caminho abriu as portas para a chegada do SPD ao poder em 1969, com Willy Brandt, e influenciou partidos irmãos em outros países nas décadas seguintes.`,
+    shockFact: 'Em 1959, o partido fundado na tradição de Marx e Engels aprovou um programa que aceitava explicitamente a economia de mercado e a propriedade privada.',
+    archivalSource: 'Programa Fundamental do SPD de Bad Godesberg (1959), documento primário',
+    historianReference: 'Donald Sassoon (One Hundred Years of Socialism, 1996)',
+    relatedTopicId: 109
+  },
+  {
+    id: 39,
+    shortLabel: '21 condições',
+    title: 'As 21 Condições do Komintern para Aceitar Partidos Comunistas (1920)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1919–1943 · Internacional Comunista',
+    year: '1920',
+    teaser: 'O que um partido precisava aceitar para entrar na Internacional Comunista fundada por Lenin em Moscou?',
+    fullStory: `A Internacional Comunista, o Komintern, foi fundada em Moscou em março de 1919, com o objetivo declarado de coordenar partidos revolucionários em todo o mundo após a Revolução Russa. No segundo congresso, em 1920, foram aprovadas as chamadas 21 condições de admissão, redigidas com forte participação de Lenin.
+
+As condições exigiam, entre outros pontos, que os partidos adotassem o nome de partido comunista, rompessem com reformistas e centristas, organizassem células nos sindicatos e nas forças armadas, combinassem trabalho legal e ilegal e aceitassem como obrigatórias as decisões dos congressos e do comitê executivo da Internacional. Na prática, isso subordinava os partidos nacionais à direção sediada em Moscou, dominada pelos bolcheviques.
+
+O efeito imediato foi rachar partidos socialistas em vários países entre alas que aceitavam e alas que recusavam as condições, consolidando a divisão entre comunistas e social-democratas que marcaria a esquerda do século XX. Com a abertura dos arquivos do Komintern após 1991, historiadores puderam estudar em detalhe como Moscou financiava, orientava e, por vezes, expurgava as direções dos partidos filiados.`,
+    shockFact: 'Para entrar no Komintern, um partido precisava aceitar como obrigatórias as decisões de uma direção sediada em Moscou.',
+    archivalSource: 'Atas do II Congresso da Internacional Comunista e texto das 21 condições (1920), preservados nos arquivos do Komintern em Moscou',
+    historianReference: 'Kevin McDermott e Jeremy Agnew (The Comintern: A History of International Communism from Lenin to Stalin, 1996)',
+    relatedTopicId: 111
+  },
+  {
+    id: 40,
+    shortLabel: 'Fim do Komintern',
+    title: 'Stalin Dissolveu o Komintern em Plena Guerra Mundial (1943)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1919–1943 · Internacional Comunista',
+    year: '1943',
+    teaser: 'Por que a União Soviética dissolveu, em 1943, a organização que coordenava os partidos comunistas do mundo inteiro?',
+    fullStory: `Em maio de 1943, em meio à Segunda Guerra Mundial e após a vitória soviética em Stalingrado, o presidium do comitê executivo da Internacional Comunista anunciou a dissolução da organização. A justificativa oficial era que as condições da guerra e a diversidade das situações nacionais tornavam inadequada uma direção central única para os partidos comunistas.
+
+A decisão também tinha um destinatário diplomático: os aliados ocidentais, Estados Unidos e Grã-Bretanha, a quem Stalin queria demonstrar que Moscou não exportava revolução e que os partidos comunistas atuariam dentro de frentes nacionais antifascistas. Nos anos seguintes, partidos comunistas europeus participaram de governos de coalizão no pós-guerra e moderaram seus programas, seguindo a linha de unidade nacional.
+
+A dissolução não significou o fim da coordenação soviética sobre o movimento comunista. Em 1947, com o início da Guerra Fria, foi criado o Kominform, escritório de informação que reunia partidos comunistas europeus sob forte influência de Moscou, até sua dissolução em 1956. A trajetória mostra como os instrumentos do comunismo internacional mudaram conforme as necessidades da política externa soviética.`,
+    shockFact: 'A dissolução do Komintern em 1943 foi também um sinal diplomático de Stalin aos aliados ocidentais em plena Segunda Guerra Mundial.',
+    archivalSource: 'Comunicado de dissolução do comitê executivo da Internacional Comunista (maio de 1943), documento primário',
+    historianReference: 'Silvio Pons (The Global Revolution, 2014)',
+    relatedTopicId: 111
+  },
+  {
+    id: 41,
+    shortLabel: 'Mão invisível',
+    title: 'A Mão Invisível Aparece Só Três Vezes na Obra de Adam Smith',
+    category: 'Ideologias & Pensamento',
+    periodLabel: 'Século XVIII · Iluminismo escocês e economia política',
+    year: '1776',
+    teaser: 'Em quais contextos Adam Smith realmente usou a metáfora da mão invisível, e o que ela significava em cada um?',
+    fullStory: `A expressão mão invisível tornou-se o símbolo mais conhecido de Adam Smith, mas ela aparece apenas três vezes em seus escritos publicados e póstumos. A primeira ocorrência está no ensaio sobre a História da Astronomia, escrito na juventude e publicado postumamente, onde Smith fala da mão invisível de Júpiter ao discutir como povos antigos explicavam fenômenos irregulares da natureza.
+
+A segunda está em A Teoria dos Sentimentos Morais, de 1759, em que proprietários ricos, ao buscar satisfazer seus próprios desejos, acabam distribuindo indiretamente meios de subsistência, como se conduzidos por uma mão invisível. A terceira, a mais famosa, está em A Riqueza das Nações, de 1776, no capítulo sobre restrições à importação: ao preferir empregar seu capital no próprio país, cada indivíduo promove, sem pretender, um fim que não fazia parte de sua intenção.
+
+Historiadores do pensamento econômico observam que a metáfora, em Smith, é um recurso retórico pontual, e não o nome de um teorema sobre mercados perfeitos. A leitura posterior, que transformou a mão invisível em doutrina geral do laissez-faire, diz tanto sobre os séculos XIX e XX quanto sobre o próprio Smith, que defendia também funções importantes para o Estado, como justiça, defesa e obras públicas.`,
+    shockFact: 'A metáfora da mão invisível aparece apenas três vezes em toda a obra de Adam Smith, e a primeira delas trata da mão invisível de Júpiter.',
+    archivalSource: 'Adam Smith, A Teoria dos Sentimentos Morais (1759), A Riqueza das Nações (1776) e ensaio sobre a História da Astronomia, obras primárias',
+    historianReference: 'Emma Rothschild (Economic Sentiments, 2001) & Gavin Kennedy (Adam Smith: A Moral Philosopher and His Political Economy, 2008)',
+    relatedTopicId: 113
+  },
+  {
+    id: 42,
+    shortLabel: 'Smith contra monopólios',
+    title: 'Adam Smith Contra a Escravidão e os Monopólios das Companhias (1776)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: 'Século XVIII · Iluminismo escocês e economia política',
+    year: '1776',
+    teaser: 'Por que o autor de A Riqueza das Nações criticava tanto a escravidão quanto as grandes companhias privilegiadas de comércio?',
+    fullStory: `Em A Riqueza das Nações, publicada em 1776, Adam Smith argumentou que o trabalho escravizado era, no fim das contas, mais caro que o trabalho livre, porque pessoas escravizadas não tinham incentivo para produzir além do mínimo necessário à sobrevivência e porque os custos de vigilância e reposição recaíam sobre o senhor. A crítica era econômica e também moral: Smith registrou a injustiça da escravidão e o orgulho dos senhores como obstáculos à sua abolição.
+
+Smith dirigiu críticas igualmente duras aos monopólios concedidos pelo Estado, em especial às companhias privilegiadas de comércio, como a Companhia Britânica das Índias Orientais. Para ele, comerciantes e fabricantes tendiam a conspirar contra o público quando podiam restringir a concorrência, e governos que concediam monopólios prejudicavam consumidores e a própria riqueza nacional.
+
+Essas posições mostram um pensador distante da caricatura de defensor irrestrito de qualquer interesse privado. Smith defendia mercados competitivos justamente contra privilégios estatais e corporativos, e atribuía ao Estado tarefas como administração da justiça, defesa, educação básica e obras de infraestrutura.`,
+    shockFact: 'Smith sustentou em 1776 que o trabalho escravizado saía mais caro que o trabalho livre, além de injusto.',
+    archivalSource: 'Adam Smith, A Riqueza das Nações (Londres, 1776), obra primária',
+    historianReference: 'Nicholas Phillipson (Adam Smith: An Enlightened Life, 2010)',
+    relatedTopicId: 113
+  },
+  {
+    id: 43,
+    shortLabel: 'Seguros de Bismarck',
+    title: 'Bismarck Criou o Seguro Social para Conter os Socialistas (1883–1889)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '1871–1914 · Império Alemão e origens do Estado social',
+    year: '1883',
+    teaser: 'Como o chanceler conservador Otto von Bismarck lançou as bases do Estado de bem-estar moderno reprimindo, ao mesmo tempo, o movimento operário?',
+    fullStory: `Na Alemanha recém-unificada, o chanceler Otto von Bismarck combinou repressão e reforma social. Em 1878, após atentados contra o imperador Guilherme I, foi aprovada a Lei Antissocialista, que proibiu organizações e publicações do Partido Social-Democrata. Ao mesmo tempo, Bismarck concluiu que o Estado precisava oferecer proteção aos trabalhadores para reduzir o apelo do socialismo.
+
+Entre 1883 e 1889 foram aprovadas as leis que criaram o seguro de doença, o seguro contra acidentes de trabalho e o seguro de velhice e invalidez, financiados por contribuições de empregados, empregadores e, no caso das pensões, também do Estado. A Alemanha tornou-se assim o primeiro país a implantar um sistema nacional de seguro social obrigatório, modelo estudado e adaptado por outros países europeus nas décadas seguintes.
+
+A estratégia não eliminou o movimento operário: mesmo sob a Lei Antissocialista, revogada em 1890, os social-democratas continuaram crescendo nas eleições. Mas as leis de Bismarck marcaram uma virada histórica: a proteção social deixou de ser apenas caridade ou assistência aos pobres e passou a ser direito vinculado ao trabalho e à contribuição.`,
+    shockFact: 'O primeiro sistema nacional de seguro social obrigatório do mundo foi criado por um governo conservador que, ao mesmo tempo, proibia o partido socialista.',
+    archivalSource: 'Leis alemãs do seguro de doença (1883), de acidentes de trabalho (1884) e de velhice e invalidez (1889), documentos primários',
+    historianReference: 'E. P. Hennock (British Social Reform and German Precedents, 1987) & Peter Baldwin (The Politics of Social Solidarity, 1990)',
+    relatedTopicId: 114
+  },
+  {
+    id: 44,
+    shortLabel: 'Bolsa Família',
+    title: 'Bolsa Família: Transferência de Renda com Titularidade Feminina (2003)',
+    category: 'Ideologias & Pensamento',
+    periodLabel: '2003–presente · Proteção social no Brasil contemporâneo',
+    year: '2003',
+    teaser: 'Como a unificação de programas sociais em 2003 criou um dos maiores programas de transferência condicionada de renda do mundo?',
+    fullStory: `O Bolsa Família foi criado em 2003 e regulamentado pela Lei nº 10.836, de 2004, unificando programas federais anteriores de transferência de renda, como Bolsa Escola, Bolsa Alimentação e Auxílio Gás. O desenho combinava benefício monetário mensal a famílias em situação de pobreza e extrema pobreza com condicionalidades nas áreas de educação e saúde, como frequência escolar das crianças e acompanhamento pré-natal e de vacinação.
+
+Uma característica central do programa é a titularidade preferencial das mulheres no recebimento do benefício, sob o entendimento, apoiado por estudos de avaliação, de que a renda administrada pelas mães tende a ser mais direcionada à alimentação e às crianças. Na década de 2010, o programa alcançou mais de 13 milhões de famílias, tornando-se referência internacional em transferência condicionada de renda e objeto de ampla literatura de avaliação sobre pobreza, frequência escolar e saúde infantil.
+
+O programa passou por mudanças de nome, valores e regras em governos posteriores, incluindo sua substituição temporária pelo Auxílio Brasil entre 2021 e 2023 e o retorno do nome Bolsa Família em 2023, com novo desenho de benefícios. Sua trajetória ilustra debates duradouros do assistencialismo moderno: focalização ou universalidade, condicionalidades, valor do benefício e efeitos sobre o trabalho.`,
+    shockFact: 'Na década de 2010, o Bolsa Família alcançou mais de 13 milhões de famílias, com titularidade preferencial das mulheres no recebimento do benefício.',
+    archivalSource: 'Lei nº 10.836, de 9 de janeiro de 2004, que cria o Programa Bolsa Família, documento primário',
+    historianReference: 'Lena Lavinas (The Takeover of Social Policy by Financialization, 2017)',
+    relatedTopicId: 114
+  },
+
+  // ==========================================================================
+  // COLEÇÃO III — GUERRAS MUNDIAIS (acrescentadas em 2026-12-29)
+  // 1 curiosidade por capítulo já escrito (1 a 10).
+  // ==========================================================================
+{
+    id: 45,
+    shortLabel: 'O Dreadnought',
+    title: 'O Navio que Aposentou Todas as Frotas do Mundo em Um Ano (1906)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1871–1914 · Origens da Primeira Guerra Mundial',
+    year: '1906',
+    teaser: 'Como um único encouraçado britânico tornou obsoletos, de um dia para o outro, todos os navios de guerra existentes — inclusive os da própria Grã-Bretanha?',
+    fullStory: `Em dezembro de 1906, a Marinha Real britânica incorporou o HMS Dreadnought, construído em tempo recorde de pouco mais de um ano. O navio rompia com o desenho tradicional dos encouraçados ao concentrar dez canhões de 12 polegadas em cinco torres — o dobro da artilharia pesada dos navios anteriores, que misturavam calibres — e ao usar turbinas a vapor, que lhe davam velocidade superior à de qualquer encouraçado em serviço. A ideia, defendida pelo Primeiro Lorde do Mar, o almirante John Fisher, era que os combates navais futuros se decidiriam a longa distância, apenas com os canhões maiores.
+
+O efeito foi paradoxal. Ao lançar um navio tão superior, a Grã-Bretanha zerou a própria vantagem: todos os encouraçados construídos antes de 1906, britânicos inclusive, passaram a valer pouco diante do novo padrão, e a contagem da corrida naval recomeçou quase do zero. A Alemanha respondeu com suas próprias classes de encouraçados do tipo dreadnought e com as leis navais suplementares de 1906 e 1908, acelerando a rivalidade anglo-alemã no Mar do Norte.
+
+Historiadores debatem quanto a corrida naval pesou na eclosão da guerra em 1914, mas há consenso de que ela envenenou as relações entre Londres e Berlim e empurrou a Grã-Bretanha para o entendimento com a França e a Rússia. O nome do navio virou substantivo comum em várias línguas: dreadnought passou a designar toda uma geração de encouraçados.`,
+    shockFact: 'Ao lançar o navio mais poderoso do mundo, a Grã-Bretanha tornou obsoleta a própria frota e reiniciou do zero a corrida naval com a Alemanha.',
+    archivalSource: 'The National Archives (Reino Unido), registros do Almirantado relativos ao HMS Dreadnought',
+    historianReference: 'Robert K. Massie (Dreadnought: Britain, Germany, and the Coming of the Great War) & Christopher Clark (The Sleepwalkers)',
+    relatedTopicId: 201
+  },
+  {
+    id: 46,
+    shortLabel: 'Ultimato a Sérvia',
+    title: 'O Ultimato Redigido para Ser Recusado: Áustria-Hungria e Sérvia (1914)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1914 · A Crise de Julho',
+    year: '1914',
+    teaser: 'A Sérvia aceitou quase todas as exigências austro-húngaras em 1914. Por que, mesmo assim, a guerra foi declarada três dias depois?',
+    fullStory: `Após o assassinato do arquiduque Francisco Ferdinando em Sarajevo, em 28 de junho de 1914, o governo austro-húngaro, assegurado do apoio alemão na chamada missão Hoyos de 5 e 6 de julho — o famoso “cheque em branco” de Berlim —, preparou um ultimato à Sérvia entregue em 23 de julho, com prazo de apenas 48 horas para resposta. As dez exigências incluíam a repressão a organizações nacionalistas, a demissão de oficiais e funcionários indicados por Viena e a participação de agentes austro-húngaros nas investigações sobre o atentado dentro do território sérvio.
+
+A resposta sérvia, entregue dentro do prazo, aceitou a maior parte das exigências, com reservas de redação em alguns pontos. O item recusado em sua forma literal foi justamente o que previa a atuação de funcionários austro-húngaros em solo sérvio, considerado incompatível com a soberania e com a Constituição do país; Belgrado propôs submeter a divergência ao Tribunal de Haia. Viena tratou a resposta como insatisfatória, rompeu relações diplomáticas e declarou guerra em 28 de julho, dando início à cadeia de mobilizações que transformou uma crise balcânica em guerra europeia.
+
+A documentação diplomática publicada pelos próprios governos em 1914 e a pesquisa posterior mostram que setores influentes em Viena preferiam a guerra a uma humilhação diplomática da Sérvia, embora os historiadores divirjam sobre quanto cada capital desejou, previu ou simplesmente aceitou o risco de um conflito geral.`,
+    shockFact: 'A Sérvia aceitou quase tudo em 48 horas e propôs Haia para o ponto restante; a Áustria-Hungria declarou guerra mesmo assim, em 28 de julho de 1914.',
+    archivalSource: 'Livro Vermelho austro-húngaro (documentos diplomáticos publicados em 1914) e a resposta oficial do governo sérvio de 25 de julho de 1914',
+    historianReference: 'Christopher Clark (The Sleepwalkers) & Sean McMeekin (July 1914: Countdown to War)',
+    relatedTopicId: 202
+  },
+  {
+    id: 47,
+    shortLabel: 'Edith Cavell',
+    title: 'A Enfermeira Edith Cavell, Fuzilada na Bruxelas Ocupada (1915)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1914–1918 · Trincheiras e Frente Ocidental',
+    year: '1915',
+    teaser: 'Por que a execução de uma enfermeira britânica de 49 anos se tornou um dos episódios de propaganda mais duradouros da Primeira Guerra Mundial?',
+    fullStory: `Edith Cavell era uma enfermeira britânica que dirigia uma escola de enfermagem em Bruxelas quando a Alemanha ocupou a Bélgica, em 1914. Permanecendo na cidade, ela passou a abrigar soldados aliados feridos ou isolados atrás das linhas alemãs e a ajudá-los a atravessar a fronteira para os Países Baixos neutros, integrando uma rede de fuga organizada por belgas e britânicos. As estimativas do número de soldados auxiliados variam, mas situam-se em torno de duas centenas.
+
+Presa em agosto de 1915, Cavell admitiu diante da corte marcial alemã ter ajudado soldados a escapar. Condenada à morte com base na legislação militar de ocupação, foi fuzilada em 12 de outubro de 1915, apesar dos pedidos de clemência de diplomatas neutros. Para as autoridades alemãs, tratava-se de punir um ato de traição em tempo de guerra; para a imprensa aliada, a execução de uma enfermeira que cuidara também de feridos alemães tornou-se símbolo da brutalidade da ocupação.
+
+O caso foi explorado intensamente pela propaganda britânica no recrutamento e, depois da guerra, Cavell foi homenageada com estátuas e memoriais em Londres e Bruxelas. Historiadoras e biógrafos ressaltam que, por trás do mito, havia uma mulher que tomou uma decisão consciente e assumiu seus riscos, sem se apresentar como heroína.`,
+    shockFact: 'Uma enfermeira que tratava feridos dos dois lados foi fuzilada por ajudar cerca de duzentos soldados aliados a fugir da Bélgica ocupada.',
+    archivalSource: 'Imperial War Museum (Londres), coleção de documentos e objetos relativos a Edith Cavell; registros do julgamento militar alemão de 1915',
+    historianReference: 'Diana Souhami (Edith Cavell) & Katie Pickles (Transnational Outrage: The Death and Commemoration of Edith Cavell)',
+    relatedTopicId: 203
+  },
+  {
+    id: 48,
+    shortLabel: 'Batalhão Feminino',
+    title: 'O Batalhão Feminino da Morte de Maria Bochkareva (1917)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1914–1918 · Frente Oriental e Colapso Russo',
+    year: '1917',
+    teaser: 'Como uma camponesa siberiana convenceu o Governo Provisório russo a autorizar uma unidade de combate formada só por mulheres?',
+    fullStory: `Maria Bochkareva, camponesa da Sibéria, alistou-se no exército russo em 1914 e serviu na frente oriental, sendo ferida em combate. Após a Revolução de Fevereiro de 1917, com a disciplina militar em desagregação e deserções em massa, ela propôs ao Governo Provisório a criação de uma unidade de voluntárias que servisse de exemplo moral aos soldados que abandonavam as trincheiras. A proposta foi aprovada, e Bochkareva selecionou algumas centenas de mulheres entre as muitas que se apresentaram.
+
+O 1º Batalhão Feminino da Morte passou por treinamento rigoroso e foi enviado à frente no verão de 1917, participando dos combates da Ofensiva de Julho na região de Smorgon, onde sofreu baixas e capturou prisioneiros alemães. A experiência, porém, não reverteu o colapso do exército: com a radicalização política, a hostilidade de parte dos soldados e a queda do Governo Provisório, as unidades femininas foram desfeitas no fim de 1917.
+
+Bochkareva deixou suas memórias ditadas em 1919, fonte valiosa e ao mesmo tempo parcial, que os historiadores leem em confronto com documentos militares e relatos de outras voluntárias. O batalhão mostra que a participação feminina na guerra não se limitou à retaguarda, ainda que tenha sido excepcional e breve.`,
+    shockFact: 'Em 1917, a Rússia enviou à linha de frente um batalhão de combate formado só por mulheres voluntárias, comandado por uma camponesa siberiana.',
+    archivalSource: 'Maria Bochkareva, Yashka: My Life as Peasant, Exile and Soldier (memórias publicadas em 1919); documentos do Governo Provisório russo sobre as unidades femininas',
+    historianReference: 'Laurie S. Stoff (They Fought for the Motherland: Russia’s Women Soldiers in World War I and the Revolution)',
+    relatedTopicId: 204
+  },
+  {
+    id: 49,
+    shortLabel: 'Genocídio Armênio',
+    title: 'As Deportações dos Armênios Otomanos e o Debate sobre os Números (1915)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1914–1918 · Guerra Global e Império Otomano',
+    year: '1915',
+    teaser: 'Por que as estimativas de mortos armênios em 1915 variam de centenas de milhares a mais de um milhão — e o que os historiadores concluem disso?',
+    fullStory: `Em 24 de abril de 1915, autoridades otomanas prenderam centenas de intelectuais e líderes armênios em Constantinopla. Nas semanas seguintes, sob o pretexto de necessidades militares em plena guerra contra a Rússia, o governo dos Jovens Turcos ordenou a deportação em massa da população armênia da Anatólia em direção ao deserto sírio, formalizada pela chamada Lei de Deportação de maio de 1915. As colunas de deportados — em grande parte mulheres, crianças e idosos, pois muitos homens já haviam sido desarmados, presos ou mortos — foram submetidas a massacres, fome, sede e doenças ao longo do caminho.
+
+As estimativas do número de mortos variam amplamente, de cerca de 600 mil a 1,5 milhão, conforme a base demográfica adotada para a população armênia pré-guerra, o tratamento dos sobreviventes e refugiados e a delimitação do período considerado. Essa divergência numérica é comum em catástrofes sem registros completos e não altera a conclusão predominante entre os especialistas: as deportações foram conduzidas com a intenção de eliminar a presença armênia no império, o que caracteriza genocídio. O Estado turco contesta essa caracterização e sustenta números menores, atribuindo as mortes às condições gerais da guerra.
+
+Entre as fontes contemporâneas mais citadas estão os despachos do embaixador norte-americano Henry Morgenthau e de cônsules de vários países, além de documentos otomanos estudados por historiadores turcos e armênios nas últimas décadas.`,
+    shockFact: 'As estimativas de mortos variam de 600 mil a 1,5 milhão conforme o método demográfico, mas o consenso dos especialistas reconhece as deportações de 1915 como genocídio.',
+    archivalSource: 'Despachos do embaixador Henry Morgenthau ao Departamento de Estado dos Estados Unidos (1915), preservados nos National Archives norte-americanos',
+    historianReference: 'Raymond Kévorkian (The Armenian Genocide: A Complete History), Taner Akçam (A Shameful Act) & Ronald Grigor Suny (They Can Live in the Desert but Nowhere Else)',
+    relatedTopicId: 205
+  },
+  {
+    id: 50,
+    shortLabel: 'Garotas Canário',
+    title: 'As “Garotas Canário”: Mulheres nas Fábricas de Munição Britânicas (1914–1918)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1914–1918 · Guerra Total, Economia e Sociedade',
+    year: '1916',
+    teaser: 'Por que milhares de operárias britânicas ficaram com a pele amarela durante a Primeira Guerra Mundial?',
+    fullStory: `Com milhões de homens mobilizados, a indústria de guerra britânica recrutou centenas de milhares de mulheres para fábricas de munição, onde elas enchiam projéteis e manipulavam explosivos como o TNT. A exposição prolongada à substância tingia pele e cabelos de amarelo, o que rendeu às operárias o apelido de “garotas canário”. O amarelecimento podia ser apenas um efeito superficial, mas em parte dos casos indicava icterícia tóxica, uma lesão do fígado que causou mortes registradas entre as trabalhadoras.
+
+O trabalho era perigoso também por explosões acidentais e exigia disciplina rígida, turnos longos e vigilância sobre objetos que pudessem provocar faíscas. Ao mesmo tempo, os salários eram superiores aos dos empregos femininos tradicionais, e a presença maciça das mulheres na indústria tornou-se um argumento central no debate sobre o voto feminino. Historiadoras observam, contudo, que o sufrágio não foi simplesmente uma recompensa pelo esforço de guerra: o movimento sufragista já era forte antes de 1914, e a lei de 1918 concedeu o voto apenas a mulheres com 30 anos ou mais que cumprissem requisitos de propriedade, enquanto os homens votavam a partir dos 21.
+
+A memória dessas operárias foi preservada em grande parte pelo trabalho de coleta iniciado ainda durante a guerra, que reuniu fotografias, uniformes e depoimentos das trabalhadoras.`,
+    shockFact: 'O TNT tingia de amarelo a pele das operárias de munição e, nos casos graves, destruía o fígado: o apelido “garotas canário” escondia um envenenamento ocupacional.',
+    archivalSource: 'Imperial War Museum (Londres), Women’s Work Collection, reunida a partir de 1917',
+    historianReference: 'Angela Woollacott (On Her Their Lives Depend: Munitions Workers in the Great War)',
+    relatedTopicId: 206
+  },
+  {
+    id: 51,
+    shortLabel: 'Telegrama Zimmermann',
+    title: 'O Telegrama Zimmermann: a Proposta Alemã ao México (1917)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1917–1918 · Entrada dos EUA e Armistício',
+    year: '1917',
+    teaser: 'Como uma mensagem secreta decifrada em Londres ofereceu ao México recuperar Texas, Novo México e Arizona em troca de guerra contra os Estados Unidos?',
+    fullStory: `Em janeiro de 1917, a Alemanha decidiu retomar a guerra submarina irrestrita, sabendo que isso poderia arrastar os Estados Unidos para o conflito. Como precaução, o secretário de Relações Exteriores alemão, Arthur Zimmermann, enviou um telegrama cifrado ao seu embaixador no México propondo uma aliança: se os Estados Unidos entrassem na guerra, o México deveria declarar guerra aos norte-americanos, com apoio financeiro alemão e a promessa de recuperar os territórios perdidos no século XIX — Texas, Novo México e Arizona. A proposta incluía ainda sondar o Japão para mudar de lado.
+
+A mensagem foi interceptada e decifrada pela inteligência naval britânica, a chamada Sala 40, que enfrentou um dilema: revelar o texto denunciaria que Londres lia os códigos alemães. A solução foi obter uma cópia por vias que mascarassem a fonte e entregá-la ao governo norte-americano no fim de fevereiro. Publicado na imprensa em 1º de março de 1917, o telegrama causou indignação nos Estados Unidos — agravada quando o próprio Zimmermann confirmou publicamente sua autenticidade, em vez de negá-la.
+
+Somado aos torpedeamentos de navios norte-americanos após a retomada da guerra submarina, o episódio ajudou a vencer a resistência interna à guerra. Em 6 de abril de 1917, os Estados Unidos declararam guerra à Alemanha, alterando decisivamente o equilíbrio de forças no ano seguinte.`,
+    shockFact: 'O ministro alemão confirmou em público a autenticidade do telegrama secreto que propunha ao México invadir os Estados Unidos em troca de três estados.',
+    archivalSource: 'National Archives dos Estados Unidos, texto do telegrama de Arthur Zimmermann de janeiro de 1917 e correspondência diplomática correlata',
+    historianReference: 'Barbara W. Tuchman (The Zimmermann Telegram) & Thomas Boghardt (The Zimmermann Telegram: Intelligence, Diplomacy, and America’s Entry into World War I)',
+    relatedTopicId: 207
+  },
+  {
+    id: 52,
+    shortLabel: 'Conta de Versalhes',
+    title: 'A Conta de Versalhes que Só Foi Quitada em 2010',
+    category: 'Guerras Mundiais',
+    periodLabel: '1919 · O Tratado de Versalhes',
+    year: '1919',
+    teaser: 'Como a Alemanha fez, em outubro de 2010, um pagamento ligado às reparações da Primeira Guerra Mundial encerrada 92 anos antes?',
+    fullStory: `O Tratado de Versalhes, assinado em 1919, não fixou o valor total das reparações alemãs: criou uma comissão para calculá-lo. Em 1921, o chamado Plano de Pagamentos de Londres estabeleceu a soma de 132 bilhões de marcos-ouro, embora historiadores ressaltem que boa parte desse total correspondia a títulos cuja cobrança efetiva era considerada improvável até pelos credores. O artigo 231, que fundamentava juridicamente as reparações na responsabilidade alemã pela guerra, foi lido na Alemanha como uma cláusula de culpa moral e alimentou ressentimento político por toda a República de Weimar.
+
+Na prática, a Alemanha pagou apenas uma fração do montante nominal. Os planos Dawes (1924) e Young (1929) renegociaram prazos e valores, financiados em parte por empréstimos internacionais, e a Conferência de Lausanne, em 1932, encerrou de fato as reparações em meio à Grande Depressão. Restaram, porém, dívidas de juros referentes aos empréstimos contraídos nos anos 1920 para viabilizar os pagamentos.
+
+Após a reunificação, a Alemanha assumiu essas obrigações remanescentes e fez o pagamento final, de cerca de 70 milhões de euros em juros, em 3 de outubro de 2010. Não era uma parcela nova das reparações de 1919, mas o encerramento financeiro de uma cadeia de dívidas originada nelas — um fecho tardio para uma das questões mais explosivas do pós-guerra.`,
+    shockFact: 'O último pagamento ligado às reparações de Versalhes ocorreu em 2010: eram juros de empréstimos dos anos 1920, não uma nova cobrança de 1919.',
+    archivalSource: 'Texto oficial do Tratado de Versalhes (1919) e Plano de Pagamentos de Londres de 5 de maio de 1921',
+    historianReference: 'Margaret MacMillan (Paris 1919) & Sally Marks (estudos sobre o mito e a realidade das reparações alemãs)',
+    relatedTopicId: 208
+  },
+  {
+    id: 53,
+    shortLabel: 'Marcha sobre Roma',
+    title: 'A Marcha sobre Roma: Mussolini Chegou de Trem (1922)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1919–1939 · Crise das Democracias e Autoritarismo',
+    year: '1922',
+    teaser: 'A “marcha” que levou Mussolini ao poder terminou com o líder fascista viajando de trem para Roma a convite do rei. Como isso aconteceu?',
+    fullStory: `Em outubro de 1922, esquadrões fascistas convergiram de várias regiões da Itália em direção a Roma, numa demonstração de força destinada a pressionar o governo liberal de Luigi Facta. As colunas, mal armadas e sob chuva, dificilmente venceriam o exército regular em combate aberto. O governo preparou um decreto de estado de sítio que autorizaria a repressão militar do movimento, mas o rei Vítor Emanuel III recusou-se a assiná-lo em 28 de outubro, temendo uma guerra civil e calculando que poderia absorver os fascistas no sistema político.
+
+Sem o estado de sítio, o governo Facta caiu. Mussolini, que aguardava os acontecimentos em Milão, foi convidado pelo rei a formar um novo governo e viajou de trem para Roma, onde tomou posse como primeiro-ministro em 30 de outubro. Só então os esquadrões desfilaram pela capital, numa encenação posterior que a propaganda do regime transformou no mito da conquista revolucionária do poder.
+
+Historiadores enfatizam que a Marcha sobre Roma foi menos uma tomada militar do Estado do que uma combinação de violência paramilitar, crise do liberalismo italiano e decisão da Coroa e das elites conservadoras de entregar o governo a Mussolini, que inicialmente governou em coalizão antes de construir a ditadura nos anos seguintes.`,
+    shockFact: 'Mussolini não tomou Roma à força: o rei recusou o estado de sítio contra os fascistas e o convidou a governar; ele chegou de trem, como um político chamado ao poder.',
+    archivalSource: 'Archivio Centrale dello Stato (Roma), documentação do governo italiano sobre os acontecimentos de outubro de 1922',
+    historianReference: 'Adrian Lyttelton (The Seizure of Power: Fascism in Italy 1919–1929) & R. J. B. Bosworth (Mussolini)',
+    relatedTopicId: 209
+  },
+  {
+    id: 54,
+    shortLabel: 'Etiópia e a Liga',
+    title: 'A Invasão da Etiópia, o Gás Mostarda e a Falência da Segurança Coletiva (1935)',
+    category: 'Guerras Mundiais',
+    periodLabel: '1931–1939 · Expansão do Eixo e Segurança Coletiva',
+    year: '1935',
+    teaser: 'Por que as sanções da Liga das Nações contra a Itália fascista excluíram justamente o petróleo, do qual a máquina de guerra italiana dependia?',
+    fullStory: `Em 3 de outubro de 1935, tropas italianas invadiram a Etiópia a partir da Eritreia e da Somália italiana, sem declaração formal de guerra. O imperador Haile Selassie apelou à Liga das Nações, da qual a Etiópia era membro, e a organização reconheceu a Itália como agressora, impondo sanções econômicas. As sanções, porém, foram desenhadas para não romper definitivamente com Mussolini: excluíram o petróleo e outros materiais estratégicos, e países fora da Liga continuaram a comerciar com a Itália.
+
+Durante a campanha, a aviação italiana empregou gás mostarda, lançado em bombas e pulverizado sobre tropas e aldeias etíopes, em violação do Protocolo de Genebra de 1925, do qual a Itália era signatária. O uso foi documentado por observadores estrangeiros, médicos e pelo Comitê Internacional da Cruz Vermelha, embora o regime fascista o negasse oficialmente por décadas. As estimativas de mortos etíopes variam muito entre as fontes e não há consenso numérico; o fato do emprego de armas químicas, ao contrário, está solidamente documentado.
+
+Com a queda de Adis Abeba em maio de 1936, Haile Selassie discursou pessoalmente em Genebra, em 30 de junho de 1936, advertindo que a agressão impune ameaçava todos os pequenos Estados. As sanções foram suspensas semanas depois. Para os historiadores, o episódio expôs os limites da segurança coletiva e encorajou novas agressões do Eixo na segunda metade dos anos 1930.`,
+    shockFact: 'A Liga das Nações puniu a invasão da Etiópia com sanções que excluíam o petróleo, enquanto aviões italianos pulverizavam gás mostarda em violação ao Protocolo de Genebra.',
+    archivalSource: 'Liga das Nações, atas e relatórios sobre o conflito ítalo-etíope; discurso de Haile Selassie em Genebra, 30 de junho de 1936',
+    historianReference: 'Angelo Del Boca (The Ethiopian War, 1935–1941) & Alberto Sbacchi (Ethiopia under Mussolini: Fascism and the Colonial Experience)',
+    relatedTopicId: 210
   }
 ];

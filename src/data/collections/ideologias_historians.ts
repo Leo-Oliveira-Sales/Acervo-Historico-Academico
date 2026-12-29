@@ -10,8 +10,9 @@ export interface IdeologiaHistorian {
     | 'Fascismo, nazismo e regimes totalitários'
     | 'Social-democracia, economia política e Estado de bem-estar'
     | 'Teoria do autoritarismo e regimes políticos'
-    | 'História soviética, teoria política e pensamento moderno';
-  categoryRoman: 'I' | 'II' | 'III' | 'IV' | 'V' | 'VI' | 'VII';
+    | 'História soviética, teoria política e pensamento moderno'
+    | 'Novas coleções: mulheres, bem-estar e Guerras Mundiais';
+  categoryRoman: 'I' | 'II' | 'III' | 'IV' | 'V' | 'VI' | 'VII' | 'VIII';
   expertise: string;
   referenceWorks: string[];
   mainContribution: string;
@@ -923,3 +924,120 @@ export const getHistoriansByCategory = (category: IdeologiaHistorian['category']
 export const getHistoriansForChapter = (chapterNumber: number): IdeologiaHistorian[] => {
   return IDEOLOGIAS_40_HISTORIANS.filter(h => h.relatedChapters.includes(chapterNumber));
 };
+
+// ==========================================================================
+// VIII. NOVAS COLEÇÕES E CONTEÚDO EXPANDIDO (acrescentados em 2026-12-29)
+// Mulheres historiadoras, Estado de bem-estar/assistencialismo e Guerras
+// Mundiais, ao lado dos 60 especialistas de referência, sem excluir nenhum.
+// relatedChapters usa o número do capítulo de Ideologias (1 a 12).
+// ==========================================================================
+export const NOVOS_ESPECIALISTAS_ACERVO: IdeologiaHistorian[] = [
+  {
+    id: 'hunt-lynn', number: 61, name: 'Lynn Hunt', lifespan: '1945–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Revolução Francesa, cultura política, direitos humanos e gênero.',
+    referenceWorks: ['Inventing Human Rights: A History (2007)', 'The Family Romance of the French Revolution (1992)', 'Politics, Culture, and Class in the French Revolution (1984)'],
+    mainContribution: 'Mostrou como a cultura política revolucionária e a leitura de romances epistolares ajudaram a inventar a empatia e os direitos humanos, ligando Iluminismo, França revolucionária e a exclusão das mulheres dos direitos proclamados.',
+    keyQuote: 'Síntese interpretativa: os direitos humanos foram inventados historicamente quando novas práticas de leitura e empatia tornaram imaginável a igualdade de pessoas antes consideradas naturalmente desiguais.',
+    relatedChapters: [1, 2]
+  },
+  {
+    id: 'scott-joan-wallach', number: 62, name: 'Joan Wallach Scott', lifespan: '1941–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'História das mulheres, gênero como categoria de análise e França moderna.',
+    referenceWorks: ['Gender and the Politics of History (1988)', 'Only Paradoxes to Offer: French Feminists and the Rights of Man (1996)', 'Parité! Sexual Equality and the Crisis of French Universalism (2005)'],
+    mainContribution: 'Formulou gênero como categoria útil de análise histórica e examinou o paradoxo das feministas francesas, de Olympe de Gouges em diante, que reivindicavam direitos universais a partir da diferença sexual que as excluía.',
+    keyQuote: 'Síntese interpretativa: gênero é uma forma primária de significar relações de poder, e não apenas um tema acrescentado à história política.',
+    relatedChapters: [1, 2, 3, 9]
+  },
+  {
+    id: 'herzog-dagmar', number: 63, name: 'Dagmar Herzog', lifespan: '1961–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Nazismo, sexualidade, religião e memória na Alemanha do século XX.',
+    referenceWorks: ['Sex after Fascism: Memory and Morality in Twentieth-Century Germany (2005)', 'Brutality and Desire: War and Sexuality in Europe’s Twentieth Century (ed., 2009)', 'Cold War Freud (2017)'],
+    mainContribution: 'Renovou o estudo do nazismo ao ligar moral sexual, igrejas e memória do pós-guerra, mostrando como a repressão e a liberalização da sexualidade foram mobilizadas politicamente antes e depois de 1945.',
+    keyQuote: 'Síntese interpretativa: a memória alemã do nazismo foi também uma disputa sobre moral sexual, e não apenas sobre culpa política.',
+    relatedChapters: [7, 8]
+  },
+  {
+    id: 'grossmann-atina', number: 64, name: 'Atina Grossmann', lifespan: '1950–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Mulheres, gênero, Alemanha de Weimar, Holocausto e pós-guerra.',
+    referenceWorks: ['Reforming Sex: The German Movement for Birth Control and Abortion Reform, 1920–1950 (1995)', 'Jews, Germans, and Allies: Close Encounters in Occupied Germany (2007)'],
+    mainContribution: 'Estudou as mulheres como agentes e vítimas na Alemanha de Weimar, no nazismo e na ocupação aliada, incluindo reforma sexual, aborto, sobreviventes do Holocausto e violência sexual em 1945.',
+    keyQuote: 'Síntese interpretativa: a história das mulheres na Alemanha do século XX revela continuidades de controle do corpo que atravessam regimes rivais.',
+    relatedChapters: [8, 9]
+  },
+  {
+    id: 'esping-andersen-gosta', number: 65, name: 'Gøsta Esping-Andersen', lifespan: '1947–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Regimes de Estado de bem-estar, desmercantilização e família.',
+    referenceWorks: ['The Three Worlds of Welfare Capitalism (1990)', 'Social Foundations of Postindustrial Economies (1999)', 'Why We Need a New Welfare State (ed., 2002)'],
+    mainContribution: 'Classificou os regimes de bem-estar em liberal, conservador-corporativo e social-democrata, mostrando que a proteção social moderna resultou de coalizões políticas distintas, e não de uma única ideologia.',
+    keyQuote: 'Síntese interpretativa: o grau de desmercantilização, isto é, de independência do mercado para viver, distingue os regimes de bem-estar mais do que o gasto total.',
+    relatedChapters: [9, 12]
+  },
+  {
+    id: 'skocpol-theda', number: 66, name: 'Theda Skocpol', lifespan: '1947–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Estado, revoluções, política social e associações cívicas nos Estados Unidos.',
+    referenceWorks: ['States and Social Revolutions (1979)', 'Protecting Soldiers and Mothers: The Political Origins of Social Policy in the United States (1992)', 'Diminished Democracy (2003)'],
+    mainContribution: 'Mostrou que a política social americana nasceu também de pensões de veteranos e de campanhas de mulheres organizadas, e que instituições estatais moldam o que os movimentos sociais conseguem conquistar.',
+    keyQuote: 'Síntese interpretativa: políticas anteriores criam públicos e instituições que condicionam as reformas seguintes.',
+    relatedChapters: [9, 12]
+  },
+  {
+    id: 'pierson-paul', number: 67, name: 'Paul Pierson', lifespan: '1959–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Política social comparada, retrenchment e dependência de trajetória.',
+    referenceWorks: ['Dismantling the Welfare State? Reagan, Thatcher, and the Politics of Retrenchment (1994)', 'The New Politics of the Welfare State (ed., 2001)', 'Politics in Time (2004)'],
+    mainContribution: 'Explicou por que governos neoliberais tiveram dificuldade de desmontar o Estado de bem-estar: programas criam beneficiários organizados e custos políticos de corte, gerando dependência de trajetória.',
+    keyQuote: 'Síntese interpretativa: cortar benefícios existentes é politicamente mais custoso do que nunca tê-los criado.',
+    relatedChapters: [9, 12]
+  },
+  {
+    id: 'clark-christopher', number: 68, name: 'Christopher Clark', lifespan: '1960–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Origens da Primeira Guerra Mundial e história europeia do século XIX.',
+    referenceWorks: ['The Sleepwalkers: How Europe Went to War in 1914 (2012)', 'Iron Kingdom: The Rise and Fall of Prussia, 1600–1947 (2006)'],
+    mainContribution: 'Reexaminou a crise de julho de 1914 como cadeia de decisões de vários governos, sem absolver nenhum deles, renovando o debate sobre responsabilidade pelas origens da Primeira Guerra Mundial.',
+    keyQuote: 'Síntese interpretativa: os governantes de 1914 foram sonâmbulos vigilantes, conscientes dos riscos, mas incapazes de imaginar a catástrofe que produziam.',
+    relatedChapters: [6, 10]
+  },
+  {
+    id: 'macmillan-margaret', number: 69, name: 'Margaret MacMillan', lifespan: '1943–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Primeira Guerra Mundial, Conferência de Paz de Paris e história diplomática.',
+    referenceWorks: ['Paris 1919: Six Months That Changed the World (2001)', 'The War That Ended Peace (2013)', 'War: How Conflict Shaped Us (2020)'],
+    mainContribution: 'Reconstruiu a Conferência de Paz de 1919 e as decisões que redesenharam Europa e Oriente Médio, mostrando como Versalhes combinou princípios de autodeterminação com interesses imperiais.',
+    keyQuote: 'Síntese interpretativa: os estadistas de 1919 tentaram refazer o mundo sob pressão de multidões, impérios em colapso e promessas contraditórias.',
+    relatedChapters: [6, 9]
+  },
+  {
+    id: 'strachan-hew', number: 70, name: 'Hew Strachan', lifespan: '1949–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'História militar da Primeira Guerra Mundial e estratégia.',
+    referenceWorks: ['The First World War: Volume I, To Arms (2001)', 'The First World War: A New Illustrated History (2003)', 'The Direction of War (2013)'],
+    mainContribution: 'Escreveu a síntese de referência sobre a mobilização e o primeiro ano da Primeira Guerra Mundial, integrando estratégia, economia de guerra e sociedade dos países beligerantes.',
+    keyQuote: 'Síntese interpretativa: a guerra de 1914 tornou-se total porque os Estados mobilizaram sociedades inteiras antes de compreender a escala do conflito.',
+    relatedChapters: [6]
+  },
+  {
+    id: 'winter-jay', number: 71, name: 'Jay Winter', lifespan: '1945–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Primeira Guerra Mundial, memória, luto e história cultural da guerra.',
+    referenceWorks: ['Sites of Memory, Sites of Mourning (1995)', 'The Great War and the British People (1985)', 'The Cambridge History of the First World War (coed., 2014)'],
+    mainContribution: 'Estudou como sociedades europeias elaboraram o luto de milhões de mortos, ligando memória de guerra, demografia e cultura, e coeditou a história de referência da Primeira Guerra Mundial.',
+    keyQuote: 'Síntese interpretativa: os memoriais da Grande Guerra foram lugares de luto coletivo antes de serem monumentos de triunfo.',
+    relatedChapters: [6, 8]
+  },
+  {
+    id: 'becker-annette', number: 72, name: 'Annette Becker', lifespan: '1953–',
+    category: 'Novas coleções: mulheres, bem-estar e Guerras Mundiais', categoryRoman: 'VIII',
+    expertise: 'Primeira Guerra Mundial, ocupação, violência contra civis e genocídio armênio.',
+    referenceWorks: ['Les cicatrices rouges, 1914–1918: France et Belgique occupées (2010)', 'Messagers du désastre: Raphaël Lemkin, Jan Karski et les génocides (2018)', 'La Grande Guerre: une histoire franco-allemande (com Gerd Krumeich, 2008)'],
+    mainContribution: 'Documentou a violência contra civis sob ocupação na Primeira Guerra Mundial e ligou essa experiência à formulação posterior do conceito de genocídio por Raphael Lemkin.',
+    keyQuote: 'Síntese interpretativa: a violência contra civis ocupados em 1914–1918 antecipou práticas e conceitos centrais das guerras seguintes.',
+    relatedChapters: [6, 8]
+  }
+];

@@ -1058,5 +1058,519 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     correctIndex: 1,
     explanation: 'Aleksandr Soljenítsin, ex-prisioneiro do Gulag, reuniu testemunhos de mais de duas centenas de sobreviventes em "O Arquipélago Gulag". Publicada no Ocidente em 1973, a obra resultou em sua prisão e expulsão forçada da URSS pela KGB em 1974.',
     sourceDoc: 'Memorando da KGB ao Politburo sobre Soljenítsin (RGANI, 1974)'
+  },
+
+  // Coleção II — Ideologias Políticas: 2 perguntas por capítulo expandido (2026-12-29)
+{
+    id: 9,
+    topicId: 101,
+    question: 'O que a Revolução de Saint-Domingue (atual Haiti) revelou sobre os limites do universalismo iluminista?',
+    options: [
+      'Que os filósofos iluministas haviam abolido a escravidão colonial já na Declaração de 1789',
+      'Que os escravizados rejeitaram qualquer linguagem de direitos e lutaram apenas por vingança',
+      'Que escravizados invocaram os direitos universais contra a própria França, levando a Convenção a abolir a escravidão nas colônias em 1794 — medida depois revertida por Napoleão em 1802',
+      'Que a independência do Haiti, em 1804, foi concedida pacificamente pela França em nome dos direitos do homem'
+    ],
+    correctIndex: 2,
+    explanation: 'A partir de 1791, os escravizados de Saint-Domingue apropriaram-se da linguagem universal dos direitos para contestar uma ordem colonial que os excluía. Sob pressão da revolta e da guerra, a Convenção Nacional decretou em 4 de fevereiro de 1794 a abolição da escravidão nas colônias francesas; Napoleão restaurou o regime escravista em 1802, e o Haiti tornou-se independente em 1804. Como mostra Laurent Dubois, o episódio expõe a tensão entre a universalidade proclamada e sua aplicação seletiva.',
+    sourceDoc: 'Decreto da Convenção Nacional de 16 pluvioso do Ano II (4 de fevereiro de 1794), que aboliu a escravidão nas colônias francesas',
+    historianRef: 'Laurent Dubois, Avengers of the New World: The Story of the Haitian Revolution (2004)'
+  },
+  {
+    id: 10,
+    topicId: 101,
+    question: 'Qual é o argumento central de Mary Wollstonecraft em "Reivindicação dos Direitos da Mulher" (1792)?',
+    options: [
+      'Que as mulheres, dotadas da mesma razão que os homens, têm direito a educação racional e a direitos civis, e que sua aparente inferioridade resulta da educação que recebiam',
+      'Que as mulheres devem ser educadas apenas para o lar, como defendia Rousseau no "Emílio"',
+      'Que os direitos naturais valem somente para proprietários do sexo masculino',
+      'Que a monarquia absoluta é a única garantia dos direitos das mulheres'
+    ],
+    correctIndex: 0,
+    explanation: 'Wollstonecraft estendeu às mulheres a lógica dos direitos naturais e criticou autores como Rousseau, que reservavam às meninas uma educação voltada a agradar e obedecer. Para ela, sem educação racional e independência, as mulheres eram mantidas em dependência artificial. Barbara Taylor situa a obra no debate radical britânico dos anos 1790, em diálogo com a Revolução Francesa.',
+    sourceDoc: 'WOLLSTONECRAFT, Mary. A Vindication of the Rights of Woman. Londres, 1792',
+    historianRef: 'Barbara Taylor, Mary Wollstonecraft and the Feminist Imagination (2003)'
+  },
+  {
+    id: 11,
+    topicId: 112,
+    question: 'O que fez Olympe de Gouges em 1791, em resposta à Declaração dos Direitos do Homem e do Cidadão de 1789?',
+    options: [
+      'Pediu a restauração dos privilégios da nobreza feminina',
+      'Publicou a Declaração dos Direitos da Mulher e da Cidadã, afirmando que a mulher nasce livre e igual em direitos ao homem',
+      'Fundou o Tribunal Revolucionário para julgar os inimigos da Revolução',
+      'Defendeu que as mulheres não deveriam participar da vida pública'
+    ],
+    correctIndex: 1,
+    explanation: 'Gouges reescreveu artigo por artigo a Declaração de 1789 incluindo as mulheres como cidadãs plenas, com direitos de liberdade, propriedade e resistência à opressão. A proposta foi ignorada pela Assembleia, e Gouges acabou guilhotinada em novembro de 1793, no período do Terror. Joan Wallach Scott analisa como sua trajetória expõe os paradoxos do universalismo revolucionário francês.',
+    sourceDoc: 'GOUGES, Olympe de. Déclaration des droits de la femme et de la citoyenne. Paris, 1791',
+    historianRef: 'Joan Wallach Scott, Only Paradoxes to Offer: French Feminists and the Rights of Man (1996)'
+  },
+  {
+    id: 12,
+    topicId: 112,
+    question: 'Qual é o debate historiográfico clássico sobre as causas do Terror (1793–1794)?',
+    options: [
+      'Se o Terror existiu ou foi inventado pela historiografia posterior',
+      'Se o Terror foi causado exclusivamente pela personalidade de Robespierre, sem relação com a guerra ou com as ideias revolucionárias',
+      'Se o Terror deve ser datado do século XVIII ou do século XIX',
+      'Se ele resultou sobretudo das circunstâncias — guerra externa, contrarrevolução e pressão popular, como sustentou Albert Soboul — ou de uma lógica ideológica inscrita já em 1789, como argumentou François Furet'
+    ],
+    correctIndex: 3,
+    explanation: 'A historiografia social clássica, representada por Albert Soboul, explicou o Terror como resposta de emergência à invasão estrangeira, à revolta da Vendeia e às exigências dos sans-culottes. François Furet, em "Penser la Révolution française" (1978), contestou essa leitura e viu no Terror o desdobramento de uma concepção de soberania popular una e indivisível presente desde 1789. O debate segue central para interpretar a Revolução.',
+    sourceDoc: 'Lei dos Suspeitos, aprovada pela Convenção Nacional em 17 de setembro de 1793',
+    historianRef: 'François Furet, Penser la Révolution française (1978); Albert Soboul, Précis d’histoire de la Révolution française (1962)'
+  },
+  {
+    id: 13,
+    topicId: 103,
+    question: 'Por que o debate sobre o padrão de vida dos trabalhadores na Revolução Industrial britânica permanece aberto entre historiadores?',
+    options: [
+      'Porque não restou nenhum dado sobre salários, preços ou saúde no período',
+      'Porque indicadores diferentes apontam em direções distintas conforme período, região e grupo: séries de salários reais e indicadores de saúde, altura e mortalidade urbana nem sempre coincidem',
+      'Porque todos os historiadores concordam que houve melhora imediata e generalizada desde 1780',
+      'Porque a industrialização não afetou as condições de vida da população'
+    ],
+    correctIndex: 1,
+    explanation: 'No debate clássico entre "otimistas" e "pessimistas", Eric Hobsbawm questionou as séries salariais que sugeriam melhora precoce e chamou atenção para desemprego, insegurança e condições urbanas. Estudos posteriores mostram resultados variados: ganhos salariais reais em certas fases e ocupações convivem com estagnação ou piora em indicadores antropométricos e de mortalidade em cidades industriais. Por isso a resposta depende de indicador, período e grupo analisados.',
+    sourceDoc: 'Relatório da Comissão Sadler sobre o trabalho infantil nas fábricas (Select Committee on Factory Children’s Labour), Câmara dos Comuns, 1832',
+    historianRef: 'Eric J. Hobsbawm, “The British Standard of Living, 1790–1850”, Economic History Review (1957)'
+  },
+  {
+    id: 14,
+    topicId: 103,
+    question: 'Qual foi a principal inovação da Lei das Fábricas britânica de 1833 (Factory Act)?',
+    options: [
+      'Aboliu de uma vez todo o trabalho infantil na Grã-Bretanha',
+      'Estabeleceu a jornada de oito horas para todos os trabalhadores adultos',
+      'Limitou as horas de trabalho de crianças e adolescentes nas fábricas têxteis e criou um corpo de inspetores remunerados para fiscalizar o cumprimento da lei',
+      'Proibiu a formação de sindicatos operários'
+    ],
+    correctIndex: 2,
+    explanation: 'A lei de 1833 proibiu o emprego de menores de nove anos na maioria das fábricas têxteis, limitou a jornada dos de 9 a 13 anos e a dos adolescentes, e — inovação decisiva — instituiu inspetores de fábrica pagos pelo Estado, dando à legislação um mecanismo de fiscalização que leis anteriores não tinham. Jane Humphries mostra como o trabalho infantil era estrutural na economia das famílias operárias, o que tornava a regulação um processo lento e disputado.',
+    sourceDoc: 'Factory Act de 1833 (3 & 4 Will. IV, c. 103), Parlamento do Reino Unido',
+    historianRef: 'Jane Humphries, Childhood and Child Labour in the British Industrial Revolution (2010)'
+  },
+  {
+    id: 15,
+    topicId: 104,
+    question: 'O que Pierre-Joseph Proudhon quis dizer com a frase "a propriedade é um roubo", de 1840?',
+    options: [
+      'Que a propriedade que gera renda sem trabalho — como aluguel e juros cobrados sobre o trabalho alheio — é ilegítima, distinguindo-a da posse pessoal e do uso',
+      'Que toda posse pessoal, inclusive roupas e utensílios, deveria ser confiscada pelo Estado',
+      'Que o roubo deveria ser legalizado como forma de redistribuição',
+      'Que apenas a propriedade da Igreja era legítima'
+    ],
+    correctIndex: 0,
+    explanation: 'Em "O que é a propriedade?" (1840), Proudhon atacou a propriedade como direito absoluto de dispor e de extrair renda — aluguel, juro e lucro sobre o trabalho de outros —, mas defendeu a posse ligada ao uso e ao trabalho do próprio possuidor. A frase tornou-se o lema mais conhecido do pensamento anarquista inicial. K. Steven Vincent reconstrói como essa crítica se formou no meio artesanal e republicano francês.',
+    sourceDoc: 'PROUDHON, Pierre-Joseph. Qu’est-ce que la propriété? Paris, 1840',
+    historianRef: 'K. Steven Vincent, Pierre-Joseph Proudhon and the Rise of French Republican Socialism (1984)'
+  },
+  {
+    id: 16,
+    topicId: 104,
+    question: 'Qual divergência levou à expulsão de Mikhail Bakunin e seus aliados da Associação Internacional dos Trabalhadores no Congresso de Haia, em 1872?',
+    options: [
+      'Bakunin defendia a monarquia constitucional, e Marx, a república',
+      'Bakunin queria transferir a sede da Internacional para Moscou',
+      'Marx defendia a abolição imediata de todo Estado, e Bakunin, um Estado forte e centralizado',
+      'Bakunin e os federalistas rejeitavam a estratégia de conquistar o poder político por meio de um partido e de um Estado de transição, defendendo a abolição do Estado e uma federação livre de comunas e associações'
+    ],
+    correctIndex: 3,
+    explanation: 'O conflito opôs a linha de Marx e Engels — organização política da classe trabalhadora e uso transitório do poder estatal — à de Bakunin, para quem qualquer Estado, mesmo "operário", reproduziria dominação. No Congresso de Haia (1872), Bakunin e James Guillaume foram expulsos, e a Internacional se partiu entre marxistas e antiautoritários. Paul Avrich traça esse percurso no retrato que dedica a Bakunin.',
+    sourceDoc: 'Resoluções do Congresso de Haia da Associação Internacional dos Trabalhadores, setembro de 1872',
+    historianRef: 'Paul Avrich, Anarchist Portraits (1988)'
+  },
+  {
+    id: 17,
+    topicId: 105,
+    question: 'O que Marx chama de "fetichismo da mercadoria" no Livro I de "O Capital" (1867)?',
+    options: [
+      'A adoração religiosa de objetos por povos que Marx considerava primitivos',
+      'O fato de relações sociais entre pessoas aparecerem, na troca de mercadorias, como se fossem relações entre coisas, ocultando o trabalho humano que produziu o valor',
+      'O efeito da publicidade moderna sobre os desejos dos consumidores',
+      'A ideia de que o preço de uma mercadoria depende apenas da utilidade subjetiva de cada comprador'
+    ],
+    correctIndex: 1,
+    explanation: 'No capítulo 1 de "O Capital", Marx argumenta que, na sociedade produtora de mercadorias, o caráter social do trabalho assume a forma fantasmagórica de uma propriedade das próprias coisas — seu valor. As relações entre produtores aparecem assim como relações entre produtos. Moishe Postone fez dessa análise da forma-mercadoria o eixo de sua reinterpretação da teoria marxiana da dominação social.',
+    sourceDoc: 'MARX, Karl. Das Kapital, Livro I, capítulo 1, seção 4. Hamburgo, 1867',
+    historianRef: 'Moishe Postone, Time, Labor, and Social Domination (1993)'
+  },
+  {
+    id: 18,
+    topicId: 105,
+    question: 'Por que os "Grundrisse", manuscritos de Marx de 1857–1858, só influenciaram o debate marxista muito tempo depois de escritos?',
+    options: [
+      'Porque foram publicados junto com o Manifesto Comunista, em 1848, e esquecidos',
+      'Porque Engels os destruiu após a morte de Marx',
+      'Porque permaneceram inéditos em vida de Marx e só foram publicados em Moscou em 1939–1941, difundindo-se amplamente apenas nas décadas seguintes',
+      'Porque Marx os escreveu como testamento final, depois de concluir todos os volumes de "O Capital"'
+    ],
+    correctIndex: 2,
+    explanation: 'Os "Grundrisse der Kritik der politischen Ökonomie" são cadernos de estudo e esboço redigidos em 1857–1858, antes de "O Capital". Publicados pela primeira vez em Moscou em 1939–1941, só ganharam circulação ampla no pós-guerra, quando trechos como o "Fragmento sobre as Máquinas" e a noção de "general intellect" passaram a alimentar novas leituras de Marx. A introdução de Martin Nicolaus à edição inglesa de 1973 foi decisiva para essa difusão.',
+    sourceDoc: 'MARX, Karl. Grundrisse der Kritik der politischen Ökonomie, manuscritos de 1857–1858, publicados em Moscou em 1939–1941',
+    historianRef: 'Martin Nicolaus, introdução à edição inglesa dos Grundrisse (Penguin, 1973)'
+  },
+  {
+    id: 19,
+    topicId: 106,
+    question: 'Qual é a tese central de Lênin em "Que Fazer?" (1902) sobre a organização revolucionária?',
+    options: [
+      'Que a consciência socialista não surge espontaneamente das lutas econômicas operárias e deve ser levada ao movimento por um partido de revolucionários profissionais, uma vanguarda organizada',
+      'Que o partido deveria ser dissolvido para dar lugar apenas a sindicatos',
+      'Que os operários deveriam limitar-se a reivindicações salariais, sem objetivos políticos',
+      'Que a revolução seria feita exclusivamente por camponeses, sem partido'
+    ],
+    correctIndex: 0,
+    explanation: 'Contra os chamados "economicistas", Lênin sustentou que a luta espontânea dos trabalhadores gera apenas consciência sindical, cabendo a um partido disciplinado de revolucionários profissionais introduzir a teoria socialista e dirigir a luta política. Lars T. Lih mostrou, relendo o texto em seu contexto, como a polêmica se ligava aos debates da social-democracia russa e europeia da época.',
+    sourceDoc: 'LÊNIN, Vladimir. Que Fazer? Problemas candentes do nosso movimento. Stuttgart, 1902',
+    historianRef: 'Lars T. Lih, Lenin Rediscovered: What Is to Be Done? in Context (2006)'
+  },
+  {
+    id: 20,
+    topicId: 106,
+    question: 'Por que os historiadores apresentam uma faixa de estimativas, e não um número único, para as mortes na fome ucraniana de 1932–1933 (Holodomor)?',
+    options: [
+      'Porque nenhum documento do período sobreviveu',
+      'Porque a URSS publicou estatísticas completas e todos os especialistas as aceitam sem discussão',
+      'Porque o número de vítimas é conhecido com exatidão, mas proibido de divulgar',
+      'Porque os registros de óbitos são incompletos e subnotificados, e os resultados variam conforme o método — excesso de mortalidade, mortes diretas por fome, perdas de nascimentos, migração — e o período e território considerados'
+    ],
+    correctIndex: 3,
+    explanation: 'As estimativas demográficas mais citadas para a Ucrânia situam-se, em geral, entre cerca de três e cinco milhões de mortes em excesso, mas o valor muda conforme se contem apenas óbitos diretos por fome ou também o déficit de nascimentos, e conforme as correções aplicadas ao sub-registro e aos censos de 1926 e 1937. R. W. Davies e Stephen G. Wheatcroft reconstruíram a crise agrícola soviética a partir dos arquivos abertos após 1991, explicitando essas margens de incerteza.',
+    sourceDoc: 'Censos soviéticos de 1926 e 1937 e registros de óbitos da República Socialista Soviética da Ucrânia, 1932–1933',
+    historianRef: 'R. W. Davies e Stephen G. Wheatcroft, The Years of Hunger: Soviet Agriculture, 1931–1933 (2004)'
+  },
+  {
+    id: 21,
+    topicId: 107,
+    question: 'Como se caracterizou a relação entre a Igreja Católica e o regime de Mussolini após o Tratado de Latrão (1929)?',
+    options: [
+      'A Igreja rompeu totalmente com o regime e excomungou Mussolini em 1929',
+      'Houve acomodação — o tratado resolveu a Questão Romana e reconheceu o Estado da Cidade do Vaticano —, mas também atritos, como o protesto de Pio XI na encíclica "Non Abbiamo Bisogno" (1931) contra o fechamento de círculos da Ação Católica',
+      'O fascismo tornou-se a religião oficial da Igreja Católica',
+      'O Vaticano passou a governar diretamente a Itália em nome de Mussolini'
+    ],
+    correctIndex: 1,
+    explanation: 'Os Pactos de Latrão (1929) encerraram o conflito aberto desde a tomada de Roma em 1870 e deram ao regime legitimidade junto a muitos católicos. A convivência, porém, foi tensa: em 1931, após o fechamento de associações da Ação Católica, Pio XI denunciou na encíclica "Non Abbiamo Bisogno" a pretensão fascista de monopolizar a educação da juventude. David Kertzer documenta essa relação de cooperação e conflito a partir dos arquivos do Vaticano.',
+    sourceDoc: 'PIO XI. Encíclica Non Abbiamo Bisogno, 29 de junho de 1931; Tratado de Latrão, 11 de fevereiro de 1929',
+    historianRef: 'David I. Kertzer, The Pope and Mussolini: The Secret History of Pius XI and the Rise of Fascism in Europe (2014)'
+  },
+  {
+    id: 22,
+    topicId: 107,
+    question: 'Como Mussolini chegou ao cargo de primeiro-ministro da Itália em outubro de 1922?',
+    options: [
+      'Venceu uma eleição geral com maioria absoluta dos votos',
+      'Tomou Roma após derrotar o exército italiano em batalha campal',
+      'Foi nomeado pelo rei Vítor Emanuel III, sob a pressão da Marcha sobre Roma das milícias fascistas e da conivência de elites liberais e conservadoras que preferiam incorporá-lo a enfrentá-lo',
+      'Foi escolhido por um referendo popular convocado pelo Parlamento'
+    ],
+    correctIndex: 2,
+    explanation: 'A Marcha sobre Roma foi menos uma conquista militar do que uma demonstração de força: o rei recusou-se a decretar estado de sítio e convidou Mussolini a formar governo, com apoio de liberais, nacionalistas e setores do exército e da indústria que viam no fascismo um antídoto ao socialismo. Robert Paxton sublinha esse papel das elites conservadoras na chegada dos fascistas ao poder, na Itália e em outros países.',
+    sourceDoc: 'Discurso de Mussolini à Câmara dos Deputados, conhecido como discurso do Bivaque, 16 de novembro de 1922',
+    historianRef: 'Robert O. Paxton, The Anatomy of Fascism (2004)'
+  },
+  {
+    id: 23,
+    topicId: 108,
+    question: 'Por que os totais de vítimas do regime nazista variam conforme o estudo, mesmo entre especialistas?',
+    options: [
+      'Porque os resultados dependem das definições adotadas — por exemplo, Holocausto em sentido estrito, o assassinato dos judeus, ou o conjunto mais amplo de grupos perseguidos — e da combinação de fontes distintas, como registros nazistas incompletos, relatórios dos Einsatzgruppen e reconstruções demográficas',
+      'Porque os arquivos nazistas foram integralmente destruídos e não resta nenhuma fonte',
+      'Porque os historiadores escolhem os números por preferência política, sem método',
+      'Porque o regime nazista não registrava suas ações por escrito'
+    ],
+    correctIndex: 0,
+    explanation: 'O assassinato de cerca de seis milhões de judeus é estabelecido pela convergência de documentos alemães, relatórios das unidades móveis de extermínio, registros de campos e demografia do antes e depois. Totais mais amplos somam outros grupos — como roma, prisioneiros de guerra soviéticos, poloneses, pessoas com deficiência assassinadas no programa "T4" — e por isso variam conforme o recorte. Raul Hilberg foi pioneiro ao reconstruir a máquina burocrática do extermínio a partir dos próprios documentos nazistas.',
+    sourceDoc: 'Protocolo da Conferência de Wannsee, 20 de janeiro de 1942; relatórios de atividades dos Einsatzgruppen (Ereignismeldungen), 1941–1942',
+    historianRef: 'Raul Hilberg, The Destruction of the European Jews (1961; edição revista e ampliada, 1985)'
+  },
+  {
+    id: 24,
+    topicId: 108,
+    question: 'No que consiste o debate entre "intencionalistas" e "funcionalistas" (ou estruturalistas) sobre o regime nazista?',
+    options: [
+      'Se Hitler existiu ou é uma figura inventada pela propaganda aliada',
+      'Se a Alemanha deveria ter vencido a Segunda Guerra Mundial',
+      'Se o nazismo era um movimento de esquerda ou de direita no Parlamento de Weimar',
+      'Se as políticas do regime, inclusive o extermínio, decorreram sobretudo das intenções e ordens de Hitler, ou também da radicalização cumulativa de uma estrutura de poder policrática, com agências e chefes locais competindo entre si'
+    ],
+    correctIndex: 3,
+    explanation: 'Intencionalistas enfatizam o papel central de Hitler e de sua ideologia; funcionalistas como Martin Broszat e Hans Mommsen destacaram a desorganização competitiva do Estado nazista, que gerava radicalização mesmo sem ordens detalhadas do Führer. Ian Kershaw propôs uma síntese com a fórmula "trabalhar em direção ao Führer": subordinados antecipavam e executavam o que supunham ser a vontade de Hitler.',
+    sourceDoc: 'BROSZAT, Martin. Der Staat Hitlers (1969); edição inglesa: The Hitler State (1981)',
+    historianRef: 'Ian Kershaw, Hitler: Hubris, 1889–1936 (1998)'
+  },
+  {
+    id: 25,
+    topicId: 109,
+    question: 'O que significava a metáfora do "Folkhemmet" (a casa do povo), lançada por Per Albin Hansson em 1928, para a social-democracia sueca?',
+    options: [
+      'A nacionalização imediata de toda a indústria sueca',
+      'Um programa de assistência apenas para os mais pobres, sem direitos universais',
+      'A ideia da sociedade como uma casa comum, sem privilegiados nem excluídos, que fundamentou políticas universais de bem-estar e compromissos entre capital e trabalho',
+      'A criação de um partido único sueco inspirado nos regimes autoritários europeus'
+    ],
+    correctIndex: 2,
+    explanation: 'No discurso ao Riksdag em janeiro de 1928, o líder social-democrata Per Albin Hansson comparou a boa sociedade a uma casa em que não há favoritos nem enteados. A metáfora legitimou um caminho reformista: sufrágio e parlamentarismo, negociação coletiva e, nas décadas seguintes, serviços públicos universais financiados por impostos. Sheri Berman analisa como essa estratégia distinguiu a social-democracia sueca tanto do comunismo quanto do liberalismo clássico.',
+    sourceDoc: 'Discurso de Per Albin Hansson ao Riksdag, conhecido como Folkhemstalet, 18 de janeiro de 1928',
+    historianRef: 'Sheri Berman, The Primacy of Politics: Social Democracy and the Making of Europe’s Twentieth Century (2006)'
+  },
+  {
+    id: 26,
+    topicId: 109,
+    question: 'O que o Programa de Bad Godesberg, aprovado pelo Partido Social-Democrata da Alemanha (SPD) em 1959, representou?',
+    options: [
+      'A adoção oficial do leninismo pelo SPD',
+      'O abandono do marxismo como doutrina oficial do partido e a aceitação da economia de mercado combinada com regulação e políticas sociais — "concorrência tanto quanto possível, planejamento tanto quanto necessário"',
+      'A fusão do SPD com o Partido Comunista alemão',
+      'A defesa da monarquia e do retorno do Kaiser'
+    ],
+    correctIndex: 1,
+    explanation: 'Após derrotas eleitorais nos anos 1950, o SPD reformulou seu programa: deixou de se apresentar como partido de classe marxista, aceitou a propriedade privada e o mercado como mecanismos a serem corrigidos por políticas públicas e afirmou valores como liberdade, justiça e solidariedade. Donald Sassoon situa Bad Godesberg na transformação mais ampla da social-democracia europeia do pós-guerra.',
+    sourceDoc: 'Programa Fundamental do SPD, aprovado no congresso de Bad Godesberg, novembro de 1959',
+    historianRef: 'Donald Sassoon, One Hundred Years of Socialism: The West European Left in the Twentieth Century (1996)'
+  },
+  {
+    id: 27,
+    topicId: 111,
+    question: 'O que exigiam as "21 Condições" de admissão aprovadas pelo II Congresso da Internacional Comunista (Komintern), em 1920?',
+    options: [
+      'Que os partidos membros mantivessem total autonomia em relação a Moscou',
+      'Que os partidos socialistas se aliassem aos partidos liberais contra os comunistas',
+      'Que cada partido decidisse livremente sua linha, sem disciplina internacional',
+      'Que os partidos rompessem com os reformistas, aceitassem a disciplina e as decisões da Internacional e organizassem-se de forma centralizada, subordinando-se ao seu Comitê Executivo'
+    ],
+    correctIndex: 3,
+    explanation: 'Redigidas sob forte influência de Lênin, as 21 Condições impunham a expulsão de reformistas e centristas, a defesa da ditadura do proletariado, a combinação de trabalho legal e ilegal e a obediência às resoluções do Comitê Executivo da Internacional. O objetivo era separar os comunistas da social-democracia e garantir uma organização mundial disciplinada. Kevin McDermott e Jeremy Agnew reconstruíram essa história do Komintern de Lênin a Stalin.',
+    sourceDoc: 'Condições de admissão dos partidos na Internacional Comunista (21 Condições), II Congresso da IC, Moscou, 1920',
+    historianRef: 'Kevin McDermott e Jeremy Agnew, The Comintern: A History of International Communism from Lenin to Stalin (1996)'
+  },
+  {
+    id: 28,
+    topicId: 111,
+    question: 'Por que Stalin dissolveu a Internacional Comunista em 1943?',
+    options: [
+      'Para tranquilizar os aliados ocidentais, Estados Unidos e Reino Unido, no esforço comum contra a Alemanha nazista, afastando o temor de que Moscou dirigisse os partidos comunistas de outros países',
+      'Porque todos os partidos comunistas do mundo haviam sido extintos',
+      'Porque a URSS havia abandonado oficialmente o marxismo',
+      'Por exigência de Hitler, como condição de um acordo de paz'
+    ],
+    correctIndex: 0,
+    explanation: 'Em maio de 1943, em plena Segunda Guerra Mundial, o Presidium do Comitê Executivo anunciou a dissolução da Internacional, apresentando-a como reconhecimento da maturidade dos partidos nacionais. Na prática, o gesto buscava fortalecer a aliança anti-Hitler com as potências ocidentais — sem que Moscou renunciasse à influência sobre os partidos comunistas. Silvio Pons insere o episódio na trajetória do comunismo internacional entre 1917 e 1991.',
+    sourceDoc: 'Resolução do Presidium do Comitê Executivo da Internacional Comunista sobre a dissolução da IC, 15 de maio de 1943',
+    historianRef: 'Silvio Pons, The Global Revolution: A History of International Communism, 1917–1991 (2014)'
+  },
+  {
+    id: 29,
+    topicId: 113,
+    question: 'Como a expressão "mão invisível" aparece em "A Riqueza das Nações" (1776), de Adam Smith?',
+    options: [
+      'É o título de um capítulo que defende a abolição de todos os impostos',
+      'Aparece uma única vez, no Livro IV, a propósito do indivíduo que, preferindo empregar seu capital na indústria doméstica, promove o interesse público sem que isso fizesse parte de sua intenção',
+      'É repetida em todos os capítulos como slogan do laissez-faire absoluto',
+      'Foi cunhada por Smith para designar o funcionamento da Bolsa de Valores de Londres'
+    ],
+    correctIndex: 1,
+    explanation: 'A metáfora ocorre uma só vez em "A Riqueza das Nações" (Livro IV, capítulo 2), num argumento contra restrições ao comércio: ao buscar seu próprio ganho e preferir o mercado interno, o indivíduo acaba promovendo um fim que não estava em suas intenções. Smith já usara a imagem em "Teoria dos Sentimentos Morais" (1759). Emma Rothschild mostra como a expressão foi depois transformada em símbolo de um liberalismo econômico mais absoluto do que o texto de Smith sustenta.',
+    sourceDoc: 'SMITH, Adam. An Inquiry into the Nature and Causes of the Wealth of Nations, Livro IV, capítulo 2. Londres, 1776',
+    historianRef: 'Emma Rothschild, Economic Sentiments: Adam Smith, Condorcet, and the Enlightenment (2001)'
+  },
+  {
+    id: 30,
+    topicId: 113,
+    question: 'Qual era a posição de Adam Smith sobre as funções do Estado e os monopólios?',
+    options: [
+      'Defendia que o Estado não tivesse nenhuma função além de cobrar impostos',
+      'Defendia monopólios concedidos pelo rei como a melhor forma de organizar o comércio',
+      'Atribuía ao Estado deveres como defesa, administração da justiça e obras e instituições públicas úteis que o lucro privado não sustentaria, e criticava monopólios e privilégios corporativos que restringiam a concorrência',
+      'Propunha a estatização de todas as manufaturas britânicas'
+    ],
+    correctIndex: 2,
+    explanation: 'No Livro V de "A Riqueza das Nações", Smith enumera os deveres do soberano: defesa nacional, justiça e a manutenção de obras e instituições públicas — como estradas, pontes e educação — benéficas à sociedade, mas não lucrativas para particulares. Ao mesmo tempo, atacou monopólios, companhias privilegiadas e regras corporativas que limitavam a entrada de concorrentes. Nicholas Phillipson reconstrói esse Smith mais complexo do que o estereótipo do Estado mínimo.',
+    sourceDoc: 'SMITH, Adam. An Inquiry into the Nature and Causes of the Wealth of Nations, Livro V, capítulo 1. Londres, 1776',
+    historianRef: 'Nicholas Phillipson, Adam Smith: An Enlightened Life (2010)'
+  },
+  {
+    id: 31,
+    topicId: 114,
+    question: 'Qual foi o contexto político da criação dos seguros sociais por Bismarck na Alemanha, nos anos 1880?',
+    options: [
+      'Um governo conservador, que ao mesmo tempo reprimia os socialistas com as Leis Antissocialistas (1878), criou seguros de doença (1883), acidentes de trabalho (1884) e velhice e invalidez (1889) também para conter o avanço da social-democracia entre os operários',
+      'Um governo socialista eleito pelo voto operário implantou o Estado de bem-estar universal',
+      'Os seguros foram impostos à Alemanha pelos países vencedores da Primeira Guerra Mundial',
+      'Bismarck aboliu qualquer proteção social para favorecer as empresas'
+    ],
+    correctIndex: 0,
+    explanation: 'A Alemanha de Bismarck foi pioneira no seguro social obrigatório, financiado por contribuições de empregados, empregadores e, em parte, do Estado. A medida combinava cálculo político — esvaziar o apelo do Partido Social-Democrata, então perseguido — e resposta aos riscos da industrialização. Gøsta Esping-Andersen classifica esse modelo como a origem do regime de bem-estar conservador-corporativo, organizado por categorias ocupacionais.',
+    sourceDoc: 'Mensagem Imperial de Guilherme I ao Reichstag, 17 de novembro de 1881; leis de seguro de doença (1883), acidentes (1884) e invalidez e velhice (1889)',
+    historianRef: 'Gøsta Esping-Andersen, The Three Worlds of Welfare Capitalism (1990)'
+  },
+  {
+    id: 32,
+    topicId: 114,
+    question: 'Como surgiu o Bolsa Família, criado no governo Lula em 2003 e regulamentado pela Lei nº 10.836/2004?',
+    options: [
+      'Foi criado do zero, sem nenhum programa anterior de transferência de renda no Brasil',
+      'Substituiu a Previdência Social, passando a pagar aposentadorias a todos os idosos',
+      'Era um benefício sem nenhuma condição, pago a toda a população brasileira',
+      'Unificou e expandiu programas anteriores de transferência de renda — como Bolsa Escola, Bolsa Alimentação, Auxílio-Gás e Cartão Alimentação —, com condicionalidades de frequência escolar e acompanhamento de saúde'
+    ],
+    correctIndex: 3,
+    explanation: 'O Bolsa Família consolidou iniciativas criadas nos anos anteriores, em especial o Bolsa Escola (2001), e ampliou escala, valor e cobertura, condicionando o benefício à frequência escolar das crianças e ao acompanhamento de saúde e vacinação. Avaliações como a de Sergei Soares e colaboradores analisaram seus efeitos sobre pobreza e desigualdade em perspectiva comparada com outros programas de transferência condicionada.',
+    sourceDoc: 'Lei nº 10.836, de 9 de janeiro de 2004, que cria o Programa Bolsa Família',
+    historianRef: 'Sergei Soares, Rafael Perez Ribas e Rafael Guerreiro Osório, “Evaluating the Impact of Brazil’s Bolsa Família”, Latin American Research Review (2010)'
+  },
+
+  // Coleção III — Guerras Mundiais: 1 pergunta por capítulo já escrito (2026-12-29)
+{
+    id: 33,
+    topicId: 201,
+    question: 'Em que consistia a ideia central do Plano Schlieffen, elaborado pelo Estado-Maior alemão antes de 1914?',
+    options: [
+      'Defender a fronteira ocidental e concentrar o ataque principal contra a Rússia',
+      'Atravessar a Bélgica neutra para derrotar rapidamente a França antes que a Rússia concluísse sua mobilização',
+      'Invadir a Grã-Bretanha por mar logo nas primeiras semanas de guerra',
+      'Manter a neutralidade alemã enquanto Áustria-Hungria e Rússia se enfrentavam nos Bálcãs'
+    ],
+    correctIndex: 1,
+    explanation: 'O memorando de Alfred von Schlieffen, de 1905–1906, previa uma ofensiva maciça pelo flanco direito através da Bélgica e do norte da França para envolver e derrotar o exército francês em poucas semanas, voltando-se depois contra a Rússia, cuja mobilização se supunha lenta. Historiadores debatem quanto o plano era rígido e determinante em 1914, mas sua lógica de guerra em duas frentes e a violação da neutralidade belga são pontos centrais do debate sobre as origens do conflito.',
+    sourceDoc: 'Memorando de Alfred von Schlieffen sobre a guerra contra a França (1905–1906), preservado no Bundesarchiv-Militärarchiv',
+    historianRef: 'Annika Mombauer (Helmuth von Moltke and the Origins of the First World War)'
+  },
+  {
+    id: 34,
+    topicId: 202,
+    question: 'Como a Sérvia respondeu ao ultimato austro-húngaro de 23 de julho de 1914, cujo prazo era de 48 horas?',
+    options: [
+      'Recusou todas as exigências e mobilizou imediatamente contra a Áustria-Hungria',
+      'Ignorou o ultimato e pediu proteção militar à Alemanha',
+      'Aceitou a maior parte das exigências, recusando a atuação de funcionários austro-húngaros em seu território e propondo o Tribunal de Haia',
+      'Aceitou integralmente o ultimato, inclusive a ocupação de Belgrado'
+    ],
+    correctIndex: 2,
+    explanation: 'A resposta sérvia, entregue dentro do prazo, aceitou a maioria das dez exigências, com reservas de redação em alguns pontos. O item recusado em sua forma literal previa a participação de agentes austro-húngaros nas investigações em solo sérvio, considerada incompatível com a soberania do país; Belgrado propôs submeter a divergência ao Tribunal de Haia. Viena declarou a resposta insatisfatória e declarou guerra em 28 de julho de 1914.',
+    sourceDoc: 'Resposta oficial do governo sérvio ao ultimato austro-húngaro, 25 de julho de 1914 (documentos diplomáticos publicados em 1914)',
+    historianRef: 'Christopher Clark (The Sleepwalkers: How Europe Went to War in 1914)'
+  },
+  {
+    id: 35,
+    topicId: 203,
+    question: 'Onde e quando ocorreu o primeiro uso em larga escala de gás venenoso como arma na Primeira Guerra Mundial?',
+    options: [
+      'Em Ypres, em abril de 1915, quando tropas alemãs liberaram cloro contra posições aliadas',
+      'No Somme, em julho de 1916, com o primeiro ataque de tanques britânicos',
+      'Em Verdun, em fevereiro de 1916, durante o bombardeio inicial alemão',
+      'No Marne, em setembro de 1914, durante a retirada alemã de Paris'
+    ],
+    correctIndex: 0,
+    explanation: 'Em 22 de abril de 1915, na segunda batalha de Ypres, unidades alemãs liberaram cloro a partir de cilindros, aproveitando o vento, contra tropas francesas e coloniais. O gás abriu uma brecha temporária que os alemães não conseguiram explorar plenamente. O episódio inaugurou a guerra química em larga escala, depois adotada por todos os beligerantes com agentes cada vez mais letais, como o fosgênio e o gás mostarda.',
+    sourceDoc: 'Relatórios oficiais aliados e alemães sobre os combates de Ypres de abril de 1915; Convenção de Haia de 1907 sobre meios de guerra',
+    historianRef: 'Tim Cook (No Place to Run: The Canadian Corps and Gas Warfare in the First World War)'
+  },
+  {
+    id: 36,
+    topicId: 204,
+    question: 'O que estabeleceu o Tratado de Brest-Litovsk, assinado em março de 1918?',
+    options: [
+      'A entrada da Rússia bolchevique na guerra ao lado da Alemanha',
+      'A partilha da Polônia entre Alemanha e Áustria-Hungria',
+      'Um armistício temporário de trinta dias na frente oriental',
+      'A saída da Rússia da guerra, com a cessão de vastos territórios ocidentais às Potências Centrais'
+    ],
+    correctIndex: 3,
+    explanation: 'Assinado em 3 de março de 1918 entre a Rússia bolchevique e as Potências Centrais, o tratado retirou a Rússia da guerra ao custo da perda de territórios como Ucrânia, Polônia russa, Estados bálticos e partes do Cáucaso, com dezenas de milhões de habitantes e parcela importante da indústria e das terras agrícolas do antigo império. Lenin defendeu a assinatura como uma paz humilhante, porém necessária para preservar o regime revolucionário; o tratado foi anulado pela derrota alemã meses depois.',
+    sourceDoc: 'Texto oficial do Tratado de Paz de Brest-Litovsk, 3 de março de 1918',
+    historianRef: 'Borislav Chernev (Twilight of Empire: The Brest-Litovsk Conference and the Remaking of East-Central Europe, 1917–1918)'
+  },
+  {
+    id: 37,
+    topicId: 205,
+    question: 'O que prometia a Declaração Balfour, emitida pelo governo britânico em novembro de 1917?',
+    options: [
+      'A independência imediata de um Estado árabe unificado no Oriente Médio',
+      'Apoio à criação de um lar nacional para o povo judeu na Palestina, sem prejudicar os direitos civis e religiosos das comunidades não judias existentes',
+      'A entrega da Palestina ao Império Otomano em troca de um armistício',
+      'A proibição da imigração judaica para a Palestina até o fim da guerra'
+    ],
+    correctIndex: 1,
+    explanation: 'Na carta do secretário de Relações Exteriores Arthur Balfour a Lord Rothschild, de 2 de novembro de 1917, o governo britânico declarou ver com bons olhos o estabelecimento de um lar nacional para o povo judeu na Palestina, ressalvando que nada deveria prejudicar os direitos civis e religiosos das comunidades não judias já existentes nem os direitos dos judeus em outros países. A ambiguidade dos termos e sua relação com promessas simultâneas aos árabes tornaram o documento central nas disputas posteriores sobre a região.',
+    sourceDoc: 'Carta de Arthur Balfour a Lord Rothschild, 2 de novembro de 1917 (Declaração Balfour)',
+    historianRef: 'Tom Segev (One Palestine, Complete: Jews and Arabs under the British Mandate)'
+  },
+  {
+    id: 38,
+    topicId: 206,
+    question: 'O que a Lei de Representação do Povo de 1918 mudou quanto ao voto feminino no Reino Unido?',
+    options: [
+      'Concedeu voto a todas as mulheres maiores de 21 anos, em igualdade com os homens',
+      'Aboliu o voto feminino conquistado antes da guerra',
+      'Concedeu voto a mulheres com 30 anos ou mais que cumprissem requisitos de propriedade, enquanto homens votavam a partir dos 21',
+      'Restringiu o voto feminino apenas às enfermeiras que serviram na frente'
+    ],
+    correctIndex: 2,
+    explanation: 'A lei de 1918 ampliou enormemente o eleitorado britânico: homens passaram a votar a partir dos 21 anos e, pela primeira vez, mulheres puderam votar nas eleições parlamentares, mas apenas as que tivessem 30 anos ou mais e cumprissem requisitos ligados à propriedade ou ao casamento com um eleitor qualificado. A igualdade plena de idade só veio em 1928. Historiadoras debatem o peso do trabalho feminino de guerra e o da mobilização sufragista anterior a 1914 nessa conquista parcial.',
+    sourceDoc: 'Texto da Representation of the People Act 1918 (Parlamento do Reino Unido)',
+    historianRef: 'Martin Pugh (Women and the Women’s Movement in Britain since 1914)'
+  },
+  {
+    id: 39,
+    topicId: 207,
+    question: 'Qual destas propostas fazia parte dos Quatorze Pontos apresentados pelo presidente Woodrow Wilson em janeiro de 1918?',
+    options: [
+      'A criação de uma associação geral de nações para garantir a independência política e a integridade territorial dos Estados',
+      'A imposição de reparações punitivas à Alemanha por cem anos',
+      'A divisão da Alemanha em vários Estados independentes',
+      'A manutenção permanente das colônias alemãs sob ocupação norte-americana'
+    ],
+    correctIndex: 0,
+    explanation: 'No discurso ao Congresso de 8 de janeiro de 1918, Wilson apresentou um programa de paz que incluía diplomacia aberta, liberdade dos mares, redução de armamentos, ajustes territoriais com base na autodeterminação e, no décimo quarto ponto, a criação de uma associação geral de nações — origem da Liga das Nações. O programa serviu de base declarada para o armistício de novembro de 1918, embora sua aplicação em Versalhes tenha sido parcial e disputada.',
+    sourceDoc: 'Discurso de Woodrow Wilson ao Congresso dos Estados Unidos, 8 de janeiro de 1918 (Quatorze Pontos)',
+    historianRef: 'John Milton Cooper Jr. (Woodrow Wilson: A Biography)'
+  },
+  {
+    id: 40,
+    topicId: 208,
+    question: 'Como foi definido o valor das reparações alemãs após a Primeira Guerra Mundial?',
+    options: [
+      'O Tratado de Versalhes fixou em 1919 a soma exata a ser paga em ouro',
+      'A Alemanha escolheu livremente o valor e o pagou integralmente até 1923',
+      'Os Estados Unidos pagaram as reparações em nome da Alemanha',
+      'Versalhes criou uma comissão para calcular o valor, fixado em 1921 em 132 bilhões de marcos-ouro pelo Plano de Pagamentos de Londres'
+    ],
+    correctIndex: 3,
+    explanation: 'O tratado de 1919 estabeleceu a obrigação de reparar, fundamentada no artigo 231, mas deixou o montante a uma comissão de reparações. Em maio de 1921, o Plano de Pagamentos de Londres fixou a soma nominal de 132 bilhões de marcos-ouro, embora grande parte correspondesse a títulos de cobrança improvável. Renegociações nos planos Dawes e Young e a Conferência de Lausanne, em 1932, reduziram e encerraram de fato as reparações, restando dívidas de juros de empréstimos dos anos 1920 quitadas apenas em 2010.',
+    sourceDoc: 'Tratado de Versalhes (1919), parte VIII; Plano de Pagamentos de Londres, 5 de maio de 1921',
+    historianRef: 'Margaret MacMillan (Paris 1919: Six Months That Changed the World) & Sally Marks (estudos sobre as reparações alemãs)'
+  },
+  {
+    id: 41,
+    topicId: 209,
+    question: 'Como Adolf Hitler se tornou chanceler da Alemanha em janeiro de 1933?',
+    options: [
+      'Vencendo as eleições com maioria absoluta dos votos e das cadeiras no Reichstag',
+      'Sendo nomeado pelo presidente Hindenburg após negociações com elites conservadoras, sem que os nazistas tivessem maioria parlamentar',
+      'Tomando o poder por um golpe militar apoiado pelo exército',
+      'Sendo eleito diretamente pelo voto popular para o cargo de chanceler'
+    ],
+    correctIndex: 1,
+    explanation: 'Nas eleições de julho de 1932, o Partido Nazista tornou-se a maior bancada do Reichstag, com 37,3% dos votos, mas nunca obteve maioria absoluta em eleições livres; em novembro de 1932, sua votação até recuou. Hitler chegou à chancelaria em 30 de janeiro de 1933 por nomeação do presidente Paul von Hindenburg, resultado de intrigas e negociações com políticos e elites conservadoras que imaginavam controlá-lo num gabinete de maioria não nazista — cálculo que fracassou em poucos meses.',
+    sourceDoc: 'Resultados oficiais das eleições para o Reichstag de 31 de julho e 6 de novembro de 1932; decreto de nomeação de 30 de janeiro de 1933',
+    historianRef: 'Richard J. Evans (The Coming of the Third Reich)'
+  },
+  {
+    id: 42,
+    topicId: 210,
+    question: 'O que foi decidido no Acordo de Munique, de setembro de 1938?',
+    options: [
+      'A Alemanha renunciou a qualquer reivindicação territorial na Europa Central',
+      'A Tchecoslováquia entrou para a aliança militar com a França e a Grã-Bretanha',
+      'A região dos Sudetos foi cedida pela Tchecoslováquia à Alemanha, em negociação da qual os tchecoslovacos foram excluídos',
+      'A Áustria foi separada da Alemanha e restaurada como Estado independente'
+    ],
+    correctIndex: 2,
+    explanation: 'Assinado em 29 de setembro de 1938 por Alemanha, Itália, França e Grã-Bretanha, o acordo transferiu à Alemanha a região dos Sudetos, de população majoritariamente germanófona e onde ficavam as principais fortificações tchecoslovacas, sem que representantes da Tchecoslováquia participassem da decisão. A política de apaziguamento buscava evitar uma guerra geral, mas enfraqueceu decisivamente o Estado tchecoslovaco, desmembrado meses depois com a ocupação de Praga em março de 1939.',
+    sourceDoc: 'Texto do Acordo de Munique, 29 de setembro de 1938',
+    historianRef: 'Zara Steiner (The Triumph of the Dark: European International History, 1933–1939)'
   }
 ];

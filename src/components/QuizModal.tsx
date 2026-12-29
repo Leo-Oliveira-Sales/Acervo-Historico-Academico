@@ -17,14 +17,25 @@ interface QuizModalProps {
   onSelectTopic: (topic: DossierTopic) => void;
 }
 
+const shuffleQuestions = (questions: QuizQuestion[]): QuizQuestion[] => {
+  const shuffled = [...questions];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled;
+};
+
 export const QuizModal: React.FC<QuizModalProps> = ({ topics, onSelectTopic }) => {
+  // Sorteio entre todas as coleções: URSS, Ideologias e Guerras Mundiais
+  const [questions, setQuestions] = useState<QuizQuestion[]>(() => shuffleQuestions(QUIZ_QUESTIONS));
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [isAnswered, setIsAnswered] = useState(false);
   const [score, setScore] = useState(0);
   const [isCompleted, setIsCompleted] = useState(false);
 
-  const currentQ: QuizQuestion = QUIZ_QUESTIONS[currentIndex];
+  const currentQ: QuizQuestion = questions[currentIndex];
 
   const handleSelectOption = (idx: number) => {
     if (isAnswered) return;
@@ -39,7 +50,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({ topics, onSelectTopic }) =
   };
 
   const handleNext = () => {
-    if (currentIndex + 1 < QUIZ_QUESTIONS.length) {
+    if (currentIndex + 1 < questions.length) {
       setCurrentIndex((i) => i + 1);
       setSelectedOption(null);
       setIsAnswered(false);
@@ -51,6 +62,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({ topics, onSelectTopic }) =
   };
 
   const handleRestart = () => {
+    setQuestions(shuffleQuestions(QUIZ_QUESTIONS));
     setCurrentIndex(0);
     setSelectedOption(null);
     setIsAnswered(false);
@@ -73,20 +85,20 @@ export const QuizModal: React.FC<QuizModalProps> = ({ topics, onSelectTopic }) =
           Desafio Acadêmico: Fatos, Tratados e Documentos
         </h2>
         <p className="text-xs sm:text-sm text-stone-300 font-serif mt-2 leading-relaxed">
-          Responda a perguntas baseadas diretamente nos tratados diplomáticos do Yale Avalon Project, despachos do Politburo, pesquisas de Robert Paxton, Timothy Snyder, Anne Applebaum, Frank Dikötter e registros do Memorial.
+          Responda a perguntas sorteadas das três coleções do Acervo — União Soviética, Ideologias Políticas e Guerras Mundiais — baseadas em documentos primários, tratados, despachos oficiais e pesquisas de especialistas como Robert Paxton, Timothy Snyder, Anne Applebaum e Frank Dikötter.
         </p>
 
         {/* Progress bar */}
         {!isCompleted && (
           <div className="mt-4 sm:mt-5 space-y-2">
             <div className="flex items-center justify-between text-xs font-mono text-stone-400">
-              <span>Questão {currentIndex + 1} de {QUIZ_QUESTIONS.length}</span>
+              <span>Questão {currentIndex + 1} de {questions.length}</span>
               <span>Acertos: {score}</span>
             </div>
             <div className="w-full bg-stone-900 h-2 rounded-full overflow-hidden border border-stone-800">
               <div
                 className="bg-amber-500 h-full transition-all duration-300"
-                style={{ width: `${((currentIndex + 1) / QUIZ_QUESTIONS.length) * 100}%` }}
+                style={{ width: `${((currentIndex + 1) / questions.length) * 100}%` }}
               />
             </div>
           </div>
@@ -179,7 +191,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({ topics, onSelectTopic }) =
                   onClick={handleNext}
                   className="px-4 py-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold rounded-md flex items-center gap-1.5 ml-auto transition-colors"
                 >
-                  <span>{currentIndex + 1 < QUIZ_QUESTIONS.length ? 'Próxima Questão' : 'Ver Resultado Final'}</span>
+                  <span>{currentIndex + 1 < questions.length ? 'Próxima Questão' : 'Ver Resultado Final'}</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
@@ -199,7 +211,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({ topics, onSelectTopic }) =
             </h3>
             <p className="text-sm font-serif text-stone-300 mt-2">
               Você acertou <strong className="text-amber-400 font-mono text-base">{score}</strong> de{' '}
-              <strong className="text-stone-100 font-mono text-base">{QUIZ_QUESTIONS.length}</strong> questões baseadas em fontes primárias e monografias.
+              <strong className="text-stone-100 font-mono text-base">{questions.length}</strong> questões das três coleções — União Soviética, Ideologias Políticas e Guerras Mundiais — baseadas em fontes primárias e monografias.
             </p>
           </div>
 
