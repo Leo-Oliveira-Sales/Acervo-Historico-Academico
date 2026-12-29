@@ -237,5 +237,10 @@ export const VERIFIED_LINKS_BY_TOPIC: Record<number, VerifiedLink[]> = {
     { title: "OCDE — Social Expenditure Database (SOCX)", url: "https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html", note: "Gasto social comparado oficial." },
     { title: "Decreto 1602/2009 AUH Argentina — InfoLEG oficial", url: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/155000-159999/159466/norma.htm", note: "Fonte primária oficial argentina da Asignación Universal por Hijo." },
     { title: "OIT — World Social Protection Report 2024-26", url: "https://www.ilo.org/publications/flagship-reports/world-social-protection-report-2024-26-universal-social-protection-climate", note: "Relatório oficial de cobertura de proteção social." },
+    { title: "Engels, Condition of the Working Class in England 1845 — texto integral", url: "https://www.marxists.org/archive/marx/works/download/pdf/condition-working-class-england.pdf", note: "Fonte primária; tradução inglesa da obra de 1845." },
+    { title: "CLT 1943, Decreto-Lei nº 5.452 — portal oficial de legislação", url: "https://portaldalegislacao.presidencia.gov.br/ccivil_03/decreto-lei/del5452compilado.htm", note: "Fonte primária brasileira; texto compilado oficial." },
+    { title: "MP nº 132/2003, criação do Bolsa Família — Presidência", url: "https://portaldalegislacao.presidencia.gov.br/ccivil_03/mpv/antigas_2003/132.htmimpressao.htm", note: "Fonte primária; unifica Bolsa Escola, Bolsa Alimentação, Auxílio-Gás, PNAA e Cadastro Único." },
+    { title: "Alves (2024), Partisanship and Social Policymaking in Brazil — Cambridge Core", url: "https://www.cambridge.org/core/journals/latin-american-research-review/article/partisanship-crossparty-coalitions-and-social-policymaking-in-brazil/18B257212F43757334FE0B02FFB2B088", note: "Artigo científico; coalizões multipartidárias e antecedentes federalizados sob FHC." },
+    { title: "Hunter (2014), Making Citizens — Journal of Politics in Latin America", url: "https://journals.sub.uni-hamburg.de/giga/jpla/article/view/792/", note: "Artigo científico; de Vargas a Lula, não é livro da Cambridge." },
   ],
 };
