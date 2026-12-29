@@ -1,4 +1,5 @@
 import React from 'react';
+import { ADVANCED_INVESTIGATIONS_DATABASE } from '../data/advancedInvestigationDatabase';
 import { BookOpen, Check, Copy, FileText, HelpCircle, Layers, Search, ShieldCheck, Sparkles } from 'lucide-react';
 
 interface Props {
@@ -462,6 +463,34 @@ export const Topic112AdvancedInvestigationView: React.FC<Props> = ({
             desenvolver uma interpretação crítica da transformação histórica francesa, sem reduzir dois séculos e meio de história a uma única ideologia ou explicação causal.
           </p>
         </div>
+      </section>
+
+      {/* 14. AMPLIAÇÃO — DESENVOLVIMENTO ANALÍTICO (29/12/2026) */}
+      <section className="bg-[#121214] p-6 sm:p-7 rounded-xl border border-amber-800/50 space-y-4 shadow-md">
+        <div className="flex items-center gap-3 border-b border-stone-800 pb-3">
+          <BookOpen className="w-5 h-5 text-amber-400 shrink-0" />
+          <h2 className="font-serif font-bold text-amber-300 text-base sm:text-lg uppercase tracking-wide">
+            14. AMPLIAÇÃO — DESENVOLVIMENTO ANALÍTICO
+          </h2>
+        </div>
+        {(ADVANCED_INVESTIGATIONS_DATABASE[112]?.rawText.split('## AMPLIAÇÃO — DESENVOLVIMENTO ANALÍTICO (29/12/2026)')[1] || '')
+          .split('\n\n')
+          .map((paragraph, pIdx) => {
+            const trimmed = paragraph.trim();
+            if (!trimmed || trimmed.startsWith('# Investigação')) return null;
+            if (trimmed.startsWith('## ')) {
+              return (
+                <h3 key={pIdx} className="font-serif font-bold text-amber-300 text-base sm:text-lg pt-4">
+                  {trimmed.replace(/^##\s*/, '')}
+                </h3>
+              );
+            }
+            return (
+              <p key={pIdx} className={`font-serif text-stone-200 leading-relaxed whitespace-pre-line ${getFontSizeClass('body')}`}>
+                {trimmed.replace(/\*\*/g, '')}
+              </p>
+            );
+          })}
       </section>
     </article>
   );

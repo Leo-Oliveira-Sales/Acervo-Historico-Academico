@@ -178,7 +178,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
   const detailedEpisodes = DETAILED_EPISODES_BY_TOPIC[topic.id] || [];
   const canonicalDossier = getCanonicalEditorialDossier(topic.id);
   const researchDossierText = RESEARCH_DOSSIERS[topic.id] || IDEOLOGIAS_RESEARCH_DOSSIERS[topic.id];
-  const advancedInvestigation = topic.id === 112 ? undefined : ADVANCED_INVESTIGATIONS_DATABASE[topic.id];
+  const advancedInvestigation = ADVANCED_INVESTIGATIONS_DATABASE[topic.id]; // França (112) de volta à interface por decisão de Leo em 29/12/2026
   const hasAdvancedInvestigation = Boolean(advancedInvestigation) || topic.id === 108 || topic.id === 109;
   const marketLaws = (topic.id === 103 || topic.id === 105) ? MARKET_LAWS_CHAPTERS[topic.id] : undefined;
 
