@@ -267,16 +267,22 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
     period: 'todos',
     periodLabel: '1715 – 1975',
     tagline: 'A sociedade de ordens, os parlamentos rebeldes, a Enciclopédia e a crise de legitimidade da monarquia dos Bourbon.',
-    summary: 'Estudo dos antecedentes intelectuais, sociais, econômicos e institucionais que prepararam o terreno para 1789. Da morte de Luís XIV às vésperas dos Estados Gerais: a crise fiscal da monarquia, a crítica iluminista de Montesquieu, Voltaire e Rousseau, a difusão da opinião pública nos salões e a revolta da nobreza nos parlamentos. O capítulo completo, contudo, não se encerra em 1789: seu escopo real estende-se de 1715 a 1975, acompanhando a Revolução Francesa, o Império Napoleônico, as revoluções do século XIX, a Comuna de Paris de 1871, a consolidação republicana, as duas guerras mundiais, o regime colaboracionista de Vichy, a Resistência e a fundação, na Libertação de 1944–1945, do Estado social francês — Seguridade Social, nacionalizações, planejamento indicativo e Trente Glorieuses — até a encruzilhada de 1973–1975. A tese examinada é a de que o modelo político francês se consolidou na tensão permanente entre direitos universais, autoridade estatal e solidariedade democrática, sem linha causal direta do Iluminismo ao bem-estar social.',
+    summary: 'Estudo dos antecedentes intelectuais, sociais, econômicos e institucionais que prepararam o terreno para 1789. Da morte de Luís XIV às vésperas dos Estados Gerais: a crise fiscal da monarquia, a crítica iluminista de Montesquieu, Voltaire e Rousseau, a difusão da opinião pública nos salões e a revolta da nobreza nos parlamentos. O capítulo completo, contudo, não se encerra em 1789: seu escopo real estende-se de 1715 a 1975, acompanhando a Revolução Francesa, o Império Napoleônico, as revoluções do século XIX, a Comuna de Paris de 1871, a consolidação republicana, as duas guerras mundiais, o regime colaboracionista de Vichy, a Resistência e a fundação, na Libertação de 1944–1945, do Estado social francês — Seguridade Social, nacionalizações, planejamento indicativo e Trente Glorieuses — até a encruzilhada de 1973–1975. A tese examinada é a de que o modelo político francês se consolidou na tensão permanente entre direitos universais, autoridade estatal e solidariedade democrática, sem linha causal direta do Iluminismo ao bem-estar social. A expansão acrescenta Tocqueville e o liberalismo francês de Constant e Guizot, as mulheres na história política francesa da exclusão revolucionária à cidadania, o império, a escravidão e a descolonização, os números em debate com faixa e método e a explicação do arco 1715–1975, sem excluir o texto anterior. Nota de título: o título de exibição anuncia 1715–1789, mais estreito que o conteúdo real de 1715 a 1975; alinhar o título é decisão de Leo, registrada sem apagar o título atual.',
     mainSubjects: [
       'A sociedade de ordens (Clero, Nobreza e Terceiro Estado) e os privilégios estamentais',
       'A monarquia absoluta de Luís XV e Luís XVI e a resistência judiciária dos Parlamentos',
       'O Iluminismo francês: Montesquieu, Voltaire, Rousseau e a Enciclopédia de Diderot',
       'A Fisiocracia (Turgot, Quesnay) e as crises de subsistência no mundo rural',
       'A guerra de panfletos, Sieyès e a redação dos Cahiers de doléances em 1789'
+    ,
+      "Tocqueville, Constant, Guizot e o liberalismo francês",
+      "Mulheres: Gouges, Tristan, Michel, Auclert, voto de 1944 e lei Veil de 1975",
+      "Império, escravidão, Code Noir, abolições de 1794, 1802 e 1848",
+      "Descolonização: Indochina, Argélia, África subsariana e memória colonial",
+      "Números em debate: Terror, Vendeia, guerras mundiais, deportações e Trente Glorieuses"
     ],
-    historicalContext: 'Entre a morte de Luís XIV (1715) e a convocação dos Estados Gerais (1789), a França vivenciou o apogeu cultural do Iluminismo em paralelo à rápida paralisação das suas estruturas financeiras e políticas. A incapacidade da monarquia em reformar a fiscalidade diante da oposição aristocrática transformou a crise do Estado em uma contestação global da ordem tradicional.',
-    academicConsensus: 'A historiografia contemporânea superou a visão unilinear de que o Iluminismo causou diretamente a Revolução, demonstrando que o Século das Luzes gerou uma nova cultura política e uma esfera pública crítica que dessacralizou a monarquia e forneceu a linguagem de direitos com a qual a crise fiscal de 1787-1789 foi convertida em revolução política. Para o arco completo de 1715 a 1975, o consenso e o debate deslocam-se em cada conjuntura: o revisionismo associado a François Furet questionou a leitura social e teleológica de 1789, sem que a historiografia abandonasse o peso das dinâmicas camponesas e populares estudadas por Georges Lefebvre e Albert Soboul (FURET, 1989; LEFEBVRE, 1989; SOBOUL, 1974); a memória e o balanço da Comuna de 1871 foram revistos documentalmente por Jacques Rougerie e Robert Tombs (ROUGERIE, 1971; TOMBS, 1999; TOMBS, 2012); Robert O. Paxton demoliu a tese do Vichy “escudo”, demonstrando a autonomia do projeto colaboracionista (PAXTON, 1972); e a Seguridade Social de 1945 é compreendida como construção negociada entre comunistas, socialistas, democratas-cristãos e gaullistas, e não como dádiva de um só campo, como mostram Claire Andrieu, Adam Steinhouse e a análise comparada de Gøsta Esping-Andersen (ANDRIEU, 1984; STEINHOUSE, 2001; ESPING-ANDERSEN, 1990).',
+    historicalContext: 'Entre a morte de Luís XIV (1715) e a convocação dos Estados Gerais (1789), a França vivenciou o apogeu cultural do Iluminismo em paralelo à rápida paralisação das suas estruturas financeiras e políticas. A incapacidade da monarquia em reformar a fiscalidade diante da oposição aristocrática transformou a crise do Estado em uma contestação global da ordem tradicional. O arco completo vai de 1715 a 1975: Antigo Regime e Luzes, Revolução, Império, repúblicas e monarquias do século XIX, Comuna, Terceira República e seu império colonial, guerras mundiais, Vichy e Resistência, Estado social, descolonização, Quinta República, Maio de 1968 e a encruzilhada de 1973–1975.',
+    academicConsensus: 'A historiografia contemporânea superou a visão unilinear de que o Iluminismo causou diretamente a Revolução, demonstrando que o Século das Luzes gerou uma nova cultura política e uma esfera pública crítica que dessacralizou a monarquia e forneceu a linguagem de direitos com a qual a crise fiscal de 1787-1789 foi convertida em revolução política. Para o arco completo de 1715 a 1975, o consenso e o debate deslocam-se em cada conjuntura: o revisionismo associado a François Furet questionou a leitura social e teleológica de 1789, sem que a historiografia abandonasse o peso das dinâmicas camponesas e populares estudadas por Georges Lefebvre e Albert Soboul (FURET, 1989; LEFEBVRE, 1989; SOBOUL, 1974); a memória e o balanço da Comuna de 1871 foram revistos documentalmente por Jacques Rougerie e Robert Tombs (ROUGERIE, 1971; TOMBS, 1999; TOMBS, 2012); Robert O. Paxton demoliu a tese do Vichy “escudo”, demonstrando a autonomia do projeto colaboracionista (PAXTON, 1972); e a Seguridade Social de 1945 é compreendida como construção negociada entre comunistas, socialistas, democratas-cristãos e gaullistas, e não como dádiva de um só campo, como mostram Claire Andrieu, Adam Steinhouse e a análise comparada de Gøsta Esping-Andersen (ANDRIEU, 1984; STEINHOUSE, 2001; ESPING-ANDERSEN, 1990). O consenso contemporâneo trata o liberalismo francês, a cidadania das mulheres e o império como partes constitutivas, e não apêndices, dessa história: Constant e Tocqueville pensaram a liberdade moderna contra a soberania ilimitada; a exclusão das mulheres foi organizada e disputada de Gouges ao voto de 1944 e à lei Veil de 1975; e o universalismo republicano conviveu com escravidão, indigenato e violência colonial, cuja memória a descolonização não encerrou.',
     keyActors: [
       'Montesquieu (1689–1755)',
       'Voltaire (1694–1778)',
@@ -285,6 +291,17 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
       'Anne Robert Jacques Turgot (1727–1781)',
       'Emmanuel-Joseph Sieyès (1748–1836)',
       'Luís XVI (1754–1793)'
+    ,
+      "Benjamin Constant (1767–1830)",
+      "François Guizot (1787–1874)",
+      "Alexis de Tocqueville (1805–1859)",
+      "Olympe de Gouges (1748–1793)",
+      "Flora Tristan (1803–1844)",
+      "Louise Michel (1830–1905)",
+      "Hubertine Auclert (1848–1914)",
+      "Victor Schoelcher (1804–1893)",
+      "Simone de Beauvoir (1908–1986)",
+      "Simone Veil (1927–2017)"
     ],
     historiansInvolved: [
       'François Furet',
@@ -297,6 +314,17 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
       'Robert O. Paxton',
       'Robert Tombs',
       'Gøsta Esping-Andersen'
+    ,
+      "Lucien Jaume",
+      "Aurelian Craiutu",
+      "Christine Bard",
+      "Joan Wallach Scott",
+      "Alice Conklin",
+      "Frederick Cooper",
+      "Emmanuelle Saada",
+      "Raphaëlle Branche",
+      "Sylvie Thénault",
+      "Benjamin Stora"
     ],
     primarySources: [
       {
@@ -402,6 +430,114 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
         abntCitation: 'PAROISSE D\'ÉCOUEN. Cahier de doléances, plaintes et remontrances du Tiers-État de la paroisse d\'Écouen. Paris: Archives Départementales, 1789.',
         chicagoCitation: 'Paroisse d\'Écouen. Cahier de doléances du Tiers-État de la paroisse d\'Écouen. Paris: Archives Départementales, 1789.',
         relatedHistorians: ['Georges Lefebvre', 'Albert Soboul']
+      }
+    ,
+      {
+              "title": "De la liberté des anciens comparée à celle des modernes (1819)",
+              "institution": "Assembleia Nacional e textos públicos nos links verificados",
+              "documentType": "Conferência política",
+              "year": "1819",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 112.",
+              "transcriptionPt": "Síntese atribuída: a liberdade moderna é gozo pacífico da independência privada sob garantias, não participação permanente como na Antiguidade.",
+              "abntCitation": "CONSTANT, Benjamin. De la liberté des anciens comparée à celle des modernes. Paris, 1819.",
+              "chicagoCitation": "CONSTANT, Benjamin. De la liberté des anciens comparée à celle des modernes. Paris, 1819.",
+              "relatedHistorians": [
+                      "Lucien Jaume",
+                      "Aurelian Craiutu"
+              ]
+      },
+      {
+              "title": "De la démocratie en Amérique (1835–1840)",
+              "institution": "Edições públicas nos links verificados",
+              "documentType": "Tratado de ciência política",
+              "year": "1835",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 112.",
+              "transcriptionPt": "Síntese atribuída: igualdade de condições, associações e risco de despotismo democrático quando a centralização sufoca liberdades locais.",
+              "abntCitation": "TOCQUEVILLE, Alexis de. De la démocratie en Amérique. Paris: Charles Gosselin, 1835.",
+              "chicagoCitation": "TOCQUEVILLE, Alexis de. De la démocratie en Amérique. Paris: Charles Gosselin, 1835.",
+              "relatedHistorians": [
+                      "François Furet",
+                      "Lucien Jaume"
+              ]
+      },
+      {
+              "title": "L'Ancien Régime et la Révolution (1856)",
+              "institution": "Edições públicas nos links verificados",
+              "documentType": "História política",
+              "year": "1856",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 112.",
+              "transcriptionPt": "Síntese atribuída: a Revolução completou a centralização administrativa do Antigo Regime em vez de simplesmente rompê-la.",
+              "abntCitation": "TOCQUEVILLE, Alexis de. L'Ancien Régime et la Révolution. Paris: Michel Lévy frères, 1856.",
+              "chicagoCitation": "TOCQUEVILLE, Alexis de. L'Ancien Régime et la Révolution. Paris: Michel Lévy frères, 1856.",
+              "relatedHistorians": [
+                      "François Furet"
+              ]
+      },
+      {
+              "title": "Déclaration des droits de la femme et de la citoyenne (1791)",
+              "institution": "Assembleia Nacional — texto oficial nos links verificados",
+              "documentType": "Declaração de direitos",
+              "year": "1791",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 112.",
+              "transcriptionPt": "Síntese atribuída: Gouges inclui as mulheres como cidadãs, do nascimento livre e igual à admissão aos cargos públicos.",
+              "abntCitation": "GOUGES, Olympe de. Déclaration des droits de la femme et de la citoyenne. Paris, 1791.",
+              "chicagoCitation": "GOUGES, Olympe de. Déclaration des droits de la femme et de la citoyenne. Paris, 1791.",
+              "relatedHistorians": [
+                      "Joan Wallach Scott",
+                      "Christine Bard"
+              ]
+      },
+      {
+              "title": "Decreto de abolição da escravidão (27 de abril de 1848)",
+              "institution": "Légifrance — texto oficial nos links verificados",
+              "documentType": "Decreto",
+              "year": "1848",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 112.",
+              "transcriptionPt": "Síntese atribuída: abolição definitiva da escravidão nas colônias, após a primeira abolição de 1794 e seu restabelecimento em 1802.",
+              "abntCitation": "FRANÇA. Décret du 27 avril 1848 relatif à l'abolition de l'esclavage dans les colonies et possessions françaises. Paris, 1848.",
+              "chicagoCitation": "FRANÇA. Décret du 27 avril 1848 relatif à l'abolition de l'esclavage dans les colonies et possessions françaises. Paris, 1848.",
+              "relatedHistorians": [
+                      "Alice Conklin"
+              ]
+      },
+      {
+              "title": "Lei de separação das Igrejas e do Estado (1905)",
+              "institution": "Légifrance e Assembleia Nacional — links verificados",
+              "documentType": "Lei",
+              "year": "1905",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 112.",
+              "transcriptionPt": "Síntese atribuída: a República não reconhece, não assalaria nem subvenciona nenhum culto, garantindo liberdade de consciência.",
+              "abntCitation": "FRANÇA. Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État. Paris, 1905.",
+              "chicagoCitation": "FRANÇA. Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État. Paris, 1905.",
+              "relatedHistorians": [
+                      "Jean Baubérot"
+              ]
+      },
+      {
+              "title": "Programa do Conselho Nacional da Resistência (1944)",
+              "institution": "Texto público nos links verificados",
+              "documentType": "Programa político",
+              "year": "1944",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 112.",
+              "transcriptionPt": "Síntese atribuída: nacionalizações, Seguridade Social e democracia econômica como pacto da Libertação.",
+              "abntCitation": "CONSELHO NACIONAL DA RESISTÊNCIA. Programme du Conseil national de la Résistance. Paris, 15 mar. 1944.",
+              "chicagoCitation": "CONSELHO NACIONAL DA RESISTÊNCIA. Programme du Conseil national de la Résistance. Paris, 15 mar. 1944.",
+              "relatedHistorians": [
+                      "Claire Andrieu"
+              ]
+      },
+      {
+              "title": "Constituição da Quinta República (1958)",
+              "institution": "Élysée e Légifrance — links verificados",
+              "documentType": "Constituição",
+              "year": "1958",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 112.",
+              "transcriptionPt": "Síntese atribuída: presidência forte e racionalização parlamentar fundadas em plena guerra da Argélia.",
+              "abntCitation": "FRANÇA. Constitution du 4 octobre 1958. Paris, 1958.",
+              "chicagoCitation": "FRANÇA. Constitution du 4 octobre 1958. Paris, 1958.",
+              "relatedHistorians": [
+                      "Julian Jackson"
+              ]
       }
     ],
     historicalImpact: 'Gestou o horizonte intelectual e simbólico da Modernidade Política Ocidental, transformando súditos em cidadãos e abrindo o ciclo das Revoluções Burguesas.',
