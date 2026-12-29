@@ -2876,7 +2876,10 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
       'Fascismo, nazismo e assistência seletiva e excludente',
       'Keynes, Beveridge, Marshall, Esping-Andersen e a Suécia do Folkhemmet',
       'Brasil: Constituição de 1988, LOAS, Bolsa Família e avaliação científica',
-      'Dependência, clientelismo e desenho institucional das transferências'
+      'Dependência, clientelismo e desenho institucional das transferências',
+      'África e Ásia: China, Índia, África do Sul, Etiópia e Quênia',
+      'Deficiência, cuidado, gênero, habitação e previdência',
+      'Dados OCDE/SOCX com método e o pós-2023'
     ],
     historicalContext: 'Assistir aos pobres é prática milenar de religiões, cidades, monarquias e impérios. A modernidade transformou caridade em lei, seguro e direito social, disputado por conservadores, liberais, social-democratas, socialistas, fascistas e democratas. Compreender essa disputa exige separar conceitos que o debate público confunde e julgar programas pelo desenho institucional, pelos resultados avaliados e pela administração, e não pelo rótulo.',
     academicConsensus: 'O consenso entre especialistas é que as raízes intelectuais e institucionais do Estado de bem-estar são plurais: a assistência aos pobres é muito anterior à esquerda moderna, a seguridade social moderna ganhou estrutura institucional importante sob um governo conservador, com Bismarck, o liberalismo britânico teve participação fundamental na construção intelectual e institucional da proteção social, e o keynesianismo desenvolveu uma teoria de intervenção macroeconômica distinta, embora historicamente aliada, do Welfare State (STOLLEIS, 2013; BACKHOUSE; BATEMAN; NISHIZAWA, 2017; PIERSON; LEIMGRUBER, 2021). O debate permanece sobre efeitos de transferências sobre trabalho e dependência, sobre clientelismo versus direitos e sobre se o bem-estar transformou o capitalismo ou o preservou aperfeiçoando-o (ESPING-ANDERSEN, 1990; PRZEWORSKI, 1985; OFFE, 1984).',
