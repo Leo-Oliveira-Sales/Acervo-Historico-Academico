@@ -253,6 +253,287 @@ export const TOPIC_CITATIONS_DATABASE: Record<number, TopicCitationsData> = {
         quoteText: "Human rights are not just an abstract philosophical declaration; they required a cultural transformation of empathy, sparked in large part by the 18th-century novel, which taught individuals to perceive strangers as emotional equals possessing autonomous bodies that must not be tortured or violated.",
         source: "HUNT, Lynn. Inventing Human Rights: A History. New York: W. W. Norton & Company, 2007. p. 26–35. ISBN 978-0-393-06095-9."
       }
+    ,
+      {
+              "number": 6,
+              "author": "Kant",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "Kant define Iluminismo como saída da menoridade autoimposta e faz da liberdade de uso público da razão a condição do processo, distinguindo-a do uso privado ligado a cargo ou função (KANT, 1784). O trecho inicial e a distinção público/privado foram conferidos no texto público em inglês da Wikisource, tradução de Lewis White Beck indicada na própria página; por isso, uma citação direta curta do lema latino *Sapere aude* é segura, mas a argumentação deve ser citada indiretamente em português, sem atribuir paginação à revista original além do ano e do periódico (KANT, 1784). Leitura especializada: Cassirer (1992) para a arquitetura filosófica; Porter (2001) e Outram (2006) para o contexto prussiano e os limites da acomodação com Frederico II.",
+              "source": "Kant (1784) — uso público da razão — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 7,
+              "author": "Montesquieu",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "Em *Do espírito das leis*, sobretudo no livro XI, Montesquieu associa liberdade política à distribuição de poderes de modo que o poder freie o poder, e não a uma soberania ilimitada de um só órgão (MONTESQUIEU, 1748). A localização por livro e capítulo é verificável em qualquer edição; a edição inglesa de 1750, traduzida por Thomas Nugent e aberta no Internet Archive, confirma título, tradutor, lugar e ano, mas sua paginação não deve ser transplantada para edições portuguesas (MONTESQUIEU, 1750). Não reduzir Montesquieu à fórmula escolar de três poderes: clima, costumes, comércio, religião e formas de governo compõem uma sociologia comparada das leis, com preconceitos de época sobre povos não europeus que devem ser assinalados (OUTRAM, 2006; PORTER, 2001).",
+              "source": "Montesquieu (1748) — liberdade como segurança sob leis — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 8,
+              "author": "Rousseau",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "No *Contrato social*, livro I, Rousseau parte da liberdade natural e das cadeias sociais para perguntar que ordem pode ser legítima; a resposta passa pelo pacto e pela vontade geral como orientação ao bem comum, distinta da vontade de todos (ROUSSEAU, 1762b). A edição pública do Project Gutenberg, tradução de G. D. H. Cole, foi aberta e confirma autoria, tradutor e estatuto de domínio público nos Estados Unidos; a citação deve ser indireta em português, por livro e capítulo (ROUSSEAU, 1762b). Em *Emílio*, livro V, a educação de Sofia contradiz a universalidade que o próprio Rousseau ajuda a formular; Wollstonecraft (1792) é a crítica contemporânea mais direta, e Scott (2002) explica por que essa contradição é estrutural, não deslize.",
+              "source": "Rousseau (1762) — vontade geral e educação contraditória — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 9,
+              "author": "Voltaire",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "Nas *Cartas inglesas*, Voltaire usa a Inglaterra como contraste para criticar intolerância e absolutismo franceses (VOLTAIRE, 1734). Em *Cândido* (1759), a sátira do otimismo enfrenta terremoto, guerra, Inquisição e escravidão nas Américas, sem oferecer sistema fechado em troca (VOLTAIRE, 1759). No *Tratado sobre a tolerância* (1763), o caso Calas vira argumento público contra fanatismo e justiça confessional (VOLTAIRE, 1763). A edição pública de *Cândido* no Project Gutenberg foi aberta e confirma autoria e domínio público; citações em português devem ser indiretas, por capítulo, salvo conferência em edição portuguesa identificada. Darnton (1996) situa Voltaire no mercado do livro e da polêmica; Porter (2001) registra tanto a campanha tolerante quanto preconceitos do autor.",
+              "source": "Voltaire (1734; 1759; 1763) — comparação, sátira e tolerância — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 10,
+              "author": "Diderot e d’Alembert",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "O *Discours préliminaire* de d’Alembert apresenta a *Encyclopédie* com dupla ambição: expor ordem e encadeamento dos conhecimentos humanos e, como dicionário arrazoado, dar princípios e detalhes essenciais de cada ciência e arte, liberal ou mecânica (DIDEROT; D’ALEMBERT, 1751-1772). O artigo “Encyclopédie”, de Diderot, no tomo V (1755), formula o projeto de reunir conhecimentos dispersos e transmiti-los à posteridade para que os descendentes, mais instruídos, se tornem também mais virtuosos e felizes — síntese atribuída, a ser citada indiretamente por tomo e verbete, sem página inventada (DIDEROT, 1755). A edição crítica ENCCRE, da Académie des sciences, a partir de exemplar de primeiro tirage da Bibliothèque Mazarine, é a referência pública para conferir volumes, pranchas e verbetes; Darnton (1996) e Chartier (2009) fornecem o método para números em faixa e para recepção.",
+              "source": "Diderot e d’Alembert (1751-1772) — saber reorganizado e ofícios dignificados — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 11,
+              "author": "Beccaria",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "Beccaria sustenta que só as leis podem decretar penas, que a pena deve ser proporcional ao dano social e certa em sua aplicação, e critica tortura e pena de morte nos capítulos dedicados a esses temas (BECCARIA, 1764). A edição inglesa aberta no Internet Archive — *An essay on crimes and punishments*, com comentário atribuído a Voltaire — confirma a estrutura em capítulos e a difusão tradutória, mas sua paginação e sua reordenação não substituem o original italiano; citar por capítulo (BECCARIA, 1764). A influência sobre a Declaração de 1789, artigos 7 a 9, é de gramática jurídica compartilhada, não de cópia simples (FRANÇA, 1789; PORTER, 2001).",
+              "source": "Beccaria (1764) — legalidade, proporcionalidade, fim da tortura — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 12,
+              "author": "Wollstonecraft",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "Wollstonecraft argumenta que mulheres são seres racionais degradados por educação e dependência, e que a virtude e os direitos não têm sexo; dedica capítulos à crítica da opinião reinante sobre o caráter sexual, à degradação produzida por causas sociais e à educação nacional (WOLLSTONECRAFT, 1792). A página pública do Project Gutenberg foi aberta e confirma título completo, autoria, ano de escrita indicado como 1792 e domínio público nos Estados Unidos; citar indiretamente por capítulo, sem paginação da primeira edição (WOLLSTONECRAFT, 1792). Scott (2002) e Hunt (2009) são as leituras especializadas para o paradoxo universal/masculino e para a expansão conflituosa dos direitos. Mary Astell (1694) e Olympe de Gouges (1791) devem acompanhar Wollstonecraft para que ela não pareça isolada (ASTELL, 1694; GOUGES, 1791).",
+              "source": "Wollstonecraft (1792) — educação racional e direitos das mulheres — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 13,
+              "author": "Condorcet",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "No *Esquisse*, obra póstuma publicada em Paris em 1794-1795, Condorcet organiza a história em dez épocas e, na décima, projeta destruição da desigualdade entre nações, progresso da igualdade dentro de cada povo e aperfeiçoamento real do ser humano (CONDORCET, 1794-1795). A página da Wikisource francesa, a partir de fac-símile da Bibliothèque nationale de France/Gallica, foi aberta e confirma título, autoria, lugar, anos de edição e tábua das épocas; citar por época, sem página inventada (CONDORCET, 1794-1795). Sophie de Grouchy, mulher de Condorcet, filósofa e tradutora, deve ser nomeada no trabalho de preservação e edição póstuma, contra o apagamento habitual (SCOTT, 1996; OUTRAM, 2006). O otimismo de Condorcet, escrito sob proscrição, não é ingenuidade de salão: é aposta normativa em meio ao Terror, e deve ser lido ao lado da abolição de 1794 e de sua reversão em 1802 (FRANÇA, 1794; DUBOIS; GARRIGUS, 2006).",
+              "source": "Condorcet (1794-1795) — progresso, igualdade e futuro aberto — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 14,
+              "author": "Paine",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "Em *Senso comum* (1776), Paine defende independência americana em linguagem acessível e ataque à monarquia hereditária; em *Direitos do homem* (1791-1792), responde a Burke defendendo direitos naturais, constituição escrita e reformas sociais, incluindo educação e alívio da pobreza (PAINE, 1776; PAINE, 1791). A página pública do Project Gutenberg com *The writings of Thomas Paine*, volume 2, foi aberta e confirma autoria, editor Moncure Daniel Conway e domínio público nos Estados Unidos; citar indiretamente por parte e capítulo (PAINE, 1791). Burke (1790) deve ser citado como adversário real, não espantalho: sua defesa da tradição e do preconceito como sabedoria acumulada obrigou Wollstonecraft e Paine a formular melhor a universalidade que defendiam (BURKE, 1790; SCOTT, 1996).",
+              "source": "Paine (1776; 1791-1792) — direitos em linguagem popular — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 15,
+              "author": "Declarações e devassa",
+              "category": "Fonte primária comentada — síntese atribuída (sem fala literal inventada)",
+              "quoteText": "A Declaração norte-americana de 1776 foi conferida em transcrição oficial arquivada nos National Archives/White House archives, com data, preâmbulo e lista de queixas (ESTADOS UNIDOS, 1776). A Declaração francesa de 1789 foi conferida no texto oficial do Conseil constitutionnel, artigo por artigo (FRANÇA, 1789). O decreto abolicionista de 4 de fevereiro de 1794 deve ser citado pelo seu teor normativo — abolição nas colônias e cidadania sem distinção de cor — com a ressalva de aplicação desigual e reversão em 1802 (FRANÇA, 1794; DUBOIS; GARRIGUS, 2006). A proclamação haitiana de 1804 foi conferida em tradução de Laurent Dubois e John Garrigus hospedada pela Duke University, com data e lugar de Gonaïves (HAITI, 1804). O auto de devassa de 15 de junho de 1789, transcrito na Wikisource a partir de edição ligada ao Arquivo Nacional, confirma a linguagem acusatória do processo mineiro e exige leitura crítica da fonte judicial (BRASIL, 1789; CHARTIER, 2009).",
+              "source": "Declarações e devassa (1776; 1789; 1794; 1804) — textos que fundam e excluem — comentário e localização verificável nos complementos da expansão; referências completas em consolidatedReferences."
+      },
+      {
+              "number": 16,
+              "author": "KANT",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "KANT, Immanuel. “What is Enlightenment?” (1784), tradução de Lewis White Beck indicada na página. Wikisource. Comprova texto integral em inglês, lema *Sapere aude* e distinção entre uso público e privado da razão. Disponível em: https://en.wikisource.org/wiki/What_is_Enlightenment%3F",
+              "source": "KANT, Immanuel. “What is Enlightenment?” (1784), tradução de Lewis White Beck indicada na página. Wikisource. Comprova texto integral em inglês, lema *Sapere aude* e distinção entre uso público e privado da razão. Disponível em: https://en.wikisource.org/wiki/What_is_Enlightenment%3F"
+      },
+      {
+              "number": 17,
+              "author": "FRANÇA",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "FRANÇA. Déclaration des Droits de l’Homme et du Citoyen de 1789. Conseil constitutionnel, texto oficial artigo por artigo. Comprova artigos 1º a 17, incluindo igualdade de direitos, soberania nacional, liberdade de imprensa e separação de poderes. Disponível em: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+              "source": "FRANÇA. Déclaration des Droits de l’Homme et du Citoyen de 1789. Conseil constitutionnel, texto oficial artigo por artigo. Comprova artigos 1º a 17, incluindo igualdade de direitos, soberania nacional, liberdade de imprensa e separação de poderes. Disponível em: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+      },
+      {
+              "number": 18,
+              "author": "ESTADOS UNIDOS",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "ESTADOS UNIDOS. Declaration of Independence (4 de julho de 1776), transcrição. Arquivo oficial norte-americano. Comprova preâmbulo, queixas contra o rei e declaração de independência. Disponível em: https://georgewbush-whitehouse.archives.gov/independenceday/declaration.html",
+              "source": "ESTADOS UNIDOS. Declaration of Independence (4 de julho de 1776), transcrição. Arquivo oficial norte-americano. Comprova preâmbulo, queixas contra o rei e declaração de independência. Disponível em: https://georgewbush-whitehouse.archives.gov/independenceday/declaration.html"
+      },
+      {
+              "number": 19,
+              "author": "HAITI",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "HAITI. The Haitian Declaration of Independence (1º de janeiro de 1804), tradução de Laurent Dubois e John Garrigus. Duke University. Comprova texto da proclamação de Dessalines e do ato de independência, com data e Gonaïves. Disponível em: https://today.duke.edu/showcase/haitideclaration/declarationstext.html",
+              "source": "HAITI. The Haitian Declaration of Independence (1º de janeiro de 1804), tradução de Laurent Dubois e John Garrigus. Duke University. Comprova texto da proclamação de Dessalines e do ato de independência, com data e Gonaïves. Disponível em: https://today.duke.edu/showcase/haitideclaration/declarationstext.html"
+      },
+      {
+              "number": 20,
+              "author": "WOLLSTONECRAFT",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "WOLLSTONECRAFT, Mary. *A vindication of the rights of woman* (1792). Project Gutenberg, eBook 3420, domínio público nos Estados Unidos. Comprova título completo, autoria e acesso ao texto integral. Disponível em: https://m.Gutenberg.org/ebooks/3420",
+              "source": "WOLLSTONECRAFT, Mary. *A vindication of the rights of woman* (1792). Project Gutenberg, eBook 3420, domínio público nos Estados Unidos. Comprova título completo, autoria e acesso ao texto integral. Disponível em: https://m.Gutenberg.org/ebooks/3420"
+      },
+      {
+              "number": 21,
+              "author": "ROUSSEAU",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "ROUSSEAU, Jean-Jacques. *The social contract & discourses*, tradução de G. D. H. Cole. Project Gutenberg, eBook 46333, domínio público nos Estados Unidos. Comprova autoria, tradutor e acesso ao *Contrato social* e discursos. Disponível em: https://www.gutenberg.org/ebooks/46333",
+              "source": "ROUSSEAU, Jean-Jacques. *The social contract & discourses*, tradução de G. D. H. Cole. Project Gutenberg, eBook 46333, domínio público nos Estados Unidos. Comprova autoria, tradutor e acesso ao *Contrato social* e discursos. Disponível em: https://www.gutenberg.org/ebooks/46333"
+      },
+      {
+              "number": 22,
+              "author": "VOLTAIRE",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "VOLTAIRE. *Candide* (1759). Project Gutenberg, eBook 19942, domínio público nos Estados Unidos. Comprova autoria e acesso ao texto integral em inglês. Disponível em: https://www.gutenberg.org/ebooks/19942",
+              "source": "VOLTAIRE. *Candide* (1759). Project Gutenberg, eBook 19942, domínio público nos Estados Unidos. Comprova autoria e acesso ao texto integral em inglês. Disponível em: https://www.gutenberg.org/ebooks/19942"
+      },
+      {
+              "number": 23,
+              "author": "PAINE",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "PAINE, Thomas. *The writings of Thomas Paine — volume 2 (1779-1792): The Rights of Man*. Project Gutenberg, eBook 3742, domínio público nos Estados Unidos. Comprova autoria, editor e acesso a *Direitos do homem*. Disponível em: https://www.gutenberg.org/ebooks/3742",
+              "source": "PAINE, Thomas. *The writings of Thomas Paine — volume 2 (1779-1792): The Rights of Man*. Project Gutenberg, eBook 3742, domínio público nos Estados Unidos. Comprova autoria, editor e acesso a *Direitos do homem*. Disponível em: https://www.gutenberg.org/ebooks/3742"
+      },
+      {
+              "number": 24,
+              "author": "CONDORCET",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "CONDORCET. *Esquisse d’un tableau historique des progrès de l’esprit humain* (1794-1795), fac-símile BnF/Gallica transcrito. Wikisource francesa. Comprova título, autoria, Paris, anos de edição, editora Agasse e tábua das dez épocas. Disponível em: https://fr.Wikisource.org/wiki/Livre:Condorcet_Esquisse_d%E2%80%99un_tableau_historique_des_progr%C3%A8s_de_l%E2%80%99esprit_humain.djvu",
+              "source": "CONDORCET. *Esquisse d’un tableau historique des progrès de l’esprit humain* (1794-1795), fac-símile BnF/Gallica transcrito. Wikisource francesa. Comprova título, autoria, Paris, anos de edição, editora Agasse e tábua das dez épocas. Disponível em: https://fr.Wikisource.org/wiki/Livre:Condorcet_Esquisse_d%E2%80%99un_tableau_historique_des_progr%C3%A8s_de_l%E2%80%99esprit_humain.djvu"
+      },
+      {
+              "number": 25,
+              "author": "BAYLE",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "BAYLE, Pierre. *Dictionnaire historique et critique*. Rotterdam: Reinier Leers, 1697. BECCARIA, Cesare. *An essay on crimes and punishments*, edição inglesa com comentário atribuído a Voltaire. Internet Archive, texto integral digitalizado. Comprova estrutura em capítulos, incluindo tortura e pena de morte, e difusão tradutória; paginação dessa edição não deve ser usada para o original. Disponível em: https://archive.org/stream/essayoncrimespun1819becc/essayoncrimespun1819becc_djvu.txt",
+              "source": "BAYLE, Pierre. *Dictionnaire historique et critique*. Rotterdam: Reinier Leers, 1697. BECCARIA, Cesare. *An essay on crimes and punishments*, edição inglesa com comentário atribuído a Voltaire. Internet Archive, texto integral digitalizado. Comprova estrutura em capítulos, incluindo tortura e pena de morte, e difusão tradutória; paginação dessa edição não deve ser usada para o original. Disponível em: https://archive.org/stream/essayoncrimespun1819becc/essayoncrimespun1819becc_djvu.txt"
+      },
+      {
+              "number": 26,
+              "author": "MONTESQUIEU",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "MONTESQUIEU. *The spirit of laws*, tradução de Thomas Nugent (Londres, 1750), volume I. Internet Archive, texto integral digitalizado. Comprova tradutor, lugar, ano e estrutura em livros; citar o original por livro/capítulo. Disponível em: https://archive.org/stream/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1750_1/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1750_1_djvu.txt",
+              "source": "MONTESQUIEU. *The spirit of laws*, tradução de Thomas Nugent (Londres, 1750), volume I. Internet Archive, texto integral digitalizado. Comprova tradutor, lugar, ano e estrutura em livros; citar o original por livro/capítulo. Disponível em: https://archive.org/stream/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1750_1/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1750_1_djvu.txt"
+      },
+      {
+              "number": 27,
+              "author": "BRASIL",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "BRASIL. Auto de devassa da Inconfidência Mineira (Vila Rica, 15 de junho de 1789), transcrição. Wikisource, com referência à edição do Arquivo Nacional/UNESCO indicada na página. Comprova abertura formal da devassa mineira e linguagem acusatória; usar com leitura crítica de fonte judicial. Disponível em: https://pt.wikisource.org/wiki/Auto_de_devassa_a_que_mandou_proceder_o_Doutor_Desembargador_Pedro_Jos%C3%A9_Ara%C3%BAjo_de_Saldanha,_em_15_de_junho_de_1789 *Nota sobre a Encyclopédie:* a referência pública recomendada é a edição crítica ENCCRE (Édition Numérique Collaborative et Critique de l’Encyclopédie), da Académie des sciences com a Bibliothèque Mazarine, a partir de exemplar completo de primeiro tirage (17 volumes de texto e 11 de pranchas, 1751-1772). Como o endereço direto da interface não foi aberto nesta verificação, ele não é listado como link conferido; a existência, a base material e os números de volumes foram conferidos em comunicado da Académie des sciences e em apresentação do CNRS localizados na busca, e devem ser citados como referência institucional até abertura direta do endereço final (DARNTON, 1996; CHARTIER, 2009). ---",
+              "source": "BRASIL. Auto de devassa da Inconfidência Mineira (Vila Rica, 15 de junho de 1789), transcrição. Wikisource, com referência à edição do Arquivo Nacional/UNESCO indicada na página. Comprova abertura formal da devassa mineira e linguagem acusatória; usar com leitura crítica de fonte judicial. Disponível em: https://pt.wikisource.org/wiki/Auto_de_devassa_a_que_mandou_proceder_o_Doutor_Desembargador_Pedro_Jos%C3%A9_Ara%C3%BAjo_de_Saldanha,_em_15_de_junho_de_1789 *Nota sobre a Encyclopédie:* a referência pública recomendada é a edição crítica ENCCRE (Édition Numérique Collaborative et Critique de l’Encyclopédie), da Académie des sciences com a Bibliothèque Mazarine, a partir de exemplar completo de primeiro tirage (17 volumes de texto e 11 de pranchas, 1751-1772). Como o endereço direto da interface não foi aberto nesta verificação, ele não é listado como link conferido; a existência, a base material e os números de volumes foram conferidos em comunicado da Académie des sciences e em apresentação do CNRS localizados na busca, e devem ser citados como referência institucional até abertura direta do endereço final (DARNTON, 1996; CHARTIER, 2009). ---"
+      },
+      {
+              "number": 28,
+              "author": "BAYLE",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "BAYLE, Pierre. Obras em Wikisource francês, incluindo Pensées diverses, Dictionnaire e Commentaire philosophique. Disponível em: http://fr.wikisource.org/wiki/Pierre_Bayle. Acesso em: 28 dez. 2026.",
+              "source": "BAYLE, Pierre. Obras em Wikisource francês, incluindo Pensées diverses, Dictionnaire e Commentaire philosophique. Disponível em: http://fr.wikisource.org/wiki/Pierre_Bayle. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 29,
+              "author": "BECCARIA",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "BECCARIA, Cesare. Of the punishment of death, capítulo sobre pena de morte em tradução inglesa antiga. University of Texas at Austin. Disponível em: https://www.laits.utexas.edu/poltheory/beccaria/delitti/delitti.c28.html. Acesso em: 28 dez. 2026.",
+              "source": "BECCARIA, Cesare. Of the punishment of death, capítulo sobre pena de morte em tradução inglesa antiga. University of Texas at Austin. Disponível em: https://www.laits.utexas.edu/poltheory/beccaria/delitti/delitti.c28.html. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 30,
+              "author": "CHÂTELET",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "CHÂTELET, Émilie du. Biografia e bibliografia em MacTutor History of Mathematics, University of St Andrews. Disponível em: https://mathshistory.st-andrews.ac.uk/Biographies/Chatelet/. Acesso em: 28 dez. 2026.",
+              "source": "CHÂTELET, Émilie du. Biografia e bibliografia em MacTutor History of Mathematics, University of St Andrews. Disponível em: https://mathshistory.st-andrews.ac.uk/Biographies/Chatelet/. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 31,
+              "author": "CONDORCET",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "CONDORCET, Jean-Antoine-Nicolas de Caritat de. Esquisse d'un tableau historique des progrès de l'esprit humain, edição Daunou de 1795, transcrição a partir de exemplar da BnF/Gallica, cote NUMM-101973, página de discussão e informações da edição. Disponível em: https://fr.wikisource.org/wiki/Discussion:Esquisse_d%E2%80%99un_tableau_historique_des_progr%C3%A8s_de_l%E2%80%99esprit_humain. Acesso em: 28 dez. 2026.",
+              "source": "CONDORCET, Jean-Antoine-Nicolas de Caritat de. Esquisse d'un tableau historique des progrès de l'esprit humain, edição Daunou de 1795, transcrição a partir de exemplar da BnF/Gallica, cote NUMM-101973, página de discussão e informações da edição. Disponível em: https://fr.wikisource.org/wiki/Discussion:Esquisse_d%E2%80%99un_tableau_historique_des_progr%C3%A8s_de_l%E2%80%99esprit_humain. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 32,
+              "author": "GOUGES",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "GOUGES, Olympe de. Déclaration des droits de la femme et de la citoyenne (1791), texto e apresentação oficial da Assembleia Nacional francesa. Disponível em: https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/declaration-des-droits-de-la-femme-et-de-la-citoyenne-olympe-de-gouges. Acesso em: 28 dez. 2026.",
+              "source": "GOUGES, Olympe de. Déclaration des droits de la femme et de la citoyenne (1791), texto e apresentação oficial da Assembleia Nacional francesa. Disponível em: https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/declaration-des-droits-de-la-femme-et-de-la-citoyenne-olympe-de-gouges. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 33,
+              "author": "SPINOZA",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "SPINOZA, Baruch. Obras no Project Gutenberg, incluindo Ethics e Theologico-Political Treatise em tradução de R. H. M. Elwes. Disponível em: https://www.gutenberg.org/ebooks/author/473?sort_order=release_date. Acesso em: 28 dez. 2026.",
+              "source": "SPINOZA, Baruch. Obras no Project Gutenberg, incluindo Ethics e Theologico-Political Treatise em tradução de R. H. M. Elwes. Disponível em: https://www.gutenberg.org/ebooks/author/473?sort_order=release_date. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 34,
+              "author": "WOLLSTONECRAFT",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "WOLLSTONECRAFT, Mary. A vindication of the rights of woman, Project Gutenberg eBook n. 3420. Disponível em: https://www.gutenberg.org/ebooks/3420?ref=goodoil.news. Acesso em: 28 dez. 2026.",
+              "source": "WOLLSTONECRAFT, Mary. A vindication of the rights of woman, Project Gutenberg eBook n. 3420. Disponível em: https://www.gutenberg.org/ebooks/3420?ref=goodoil.news. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 35,
+              "author": "WOLLSTONECRAFT",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "WOLLSTONECRAFT, Mary. Excertos de A vindication of the rights of woman (1792). Hanover College History. Disponível em: https://history.hanover.edu/courses/excerpts/111wollstone.html. Acesso em: 28 dez. 2026.",
+              "source": "WOLLSTONECRAFT, Mary. Excertos de A vindication of the rights of woman (1792). Hanover College History. Disponível em: https://history.hanover.edu/courses/excerpts/111wollstone.html. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 36,
+              "author": "GOUGES",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "GOUGES, Olympe de; WOLLSTONECRAFT, Mary. Textos em Sourcebook for European History since the Reformation. Disponível em: https://pressbooks.palomar.edu/hist106sourcebook/chapter/the-voice-of-women-calling-for-greater-rights/. Acesso em: 28 dez. 2026.",
+              "source": "GOUGES, Olympe de; WOLLSTONECRAFT, Mary. Textos em Sourcebook for European History since the Reformation. Disponível em: https://pressbooks.palomar.edu/hist106sourcebook/chapter/the-voice-of-women-calling-for-greater-rights/. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 37,
+              "author": "KANT",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "KANT, Immanuel. *Was ist Aufklärung?* (1784). Disponível em: https://philarchive.org/archive/FERATQ. Acesso em: 28 dez. 2026.",
+              "source": "KANT, Immanuel. *Was ist Aufklärung?* (1784). Disponível em: https://philarchive.org/archive/FERATQ. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 38,
+              "author": "BECCARIA",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "BECCARIA, Cesare. *Dos delitos e das penas* (1764), tradução pública de Farrer. Disponível em: http://archive.org/stream/crimesandpunish00farrgoog/crimesandpunish00farrgoog_djvu.txt. Acesso em: 28 dez. 2026.",
+              "source": "BECCARIA, Cesare. *Dos delitos e das penas* (1764), tradução pública de Farrer. Disponível em: http://archive.org/stream/crimesandpunish00farrgoog/crimesandpunish00farrgoog_djvu.txt. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 39,
+              "author": "FEIJOO",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "FEIJOO, Benito Jerónimo. *Teatro crítico universal* (1726-1740). Disponível em: https://www.cervantesvirtual.com/obra-visor/teatro-critico-universal--0/html/fedb1802-82b1-11df-acc7-002185ce6064_2.html. Acesso em: 28 dez. 2026.",
+              "source": "FEIJOO, Benito Jerónimo. *Teatro crítico universal* (1726-1740). Disponível em: https://www.cervantesvirtual.com/obra-visor/teatro-critico-universal--0/html/fedb1802-82b1-11df-acc7-002185ce6064_2.html. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 40,
+              "author": "PAINE",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "PAINE, Thomas. *Common sense* (1776). Disponível em: https://www.gutenberg.org/files/147/147-h/147-h.htm. Acesso em: 28 dez. 2026.",
+              "source": "PAINE, Thomas. *Common sense* (1776). Disponível em: https://www.gutenberg.org/files/147/147-h/147-h.htm. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 41,
+              "author": "JEFFERSON",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "JEFFERSON, Thomas. *Declaration of Independence* (1776), texto do National Park Service. Disponível em: https://www.nps.gov/morr/declaration-of-independence.htm. Acesso em: 28 dez. 2026.",
+              "source": "JEFFERSON, Thomas. *Declaration of Independence* (1776), texto do National Park Service. Disponível em: https://www.nps.gov/morr/declaration-of-independence.htm. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 42,
+              "author": "ESTADOS UNIDOS",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "ESTADOS UNIDOS. *Constitution* (1787), cláusulas sobre escravatura. Disponível em: https://housedivided.dickinson.edu/sites/teagle/texts/us-constitution-on-slavery-1787/. Acesso em: 28 dez. 2026.",
+              "source": "ESTADOS UNIDOS. *Constitution* (1787), cláusulas sobre escravatura. Disponível em: https://housedivided.dickinson.edu/sites/teagle/texts/us-constitution-on-slavery-1787/. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 43,
+              "author": "AUTOS DE DEVASSA DA INCONFIDÊNCIA MINEIRA",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "AUTOS DE DEVASSA DA INCONFIDÊNCIA MINEIRA, v. 11 (2001). Disponível em: https://ejef.tjmg.jus.br/wp-content/uploads/2022/06/atos_volume-11.pdf. Acesso em: 28 dez. 2026.",
+              "source": "AUTOS DE DEVASSA DA INCONFIDÊNCIA MINEIRA, v. 11 (2001). Disponível em: https://ejef.tjmg.jus.br/wp-content/uploads/2022/06/atos_volume-11.pdf. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 44,
+              "author": "SAINT-DOMINGUE",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "SAINT-DOMINGUE. *Constitution of 1801*. Disponível em: https://www.marxists.org/history/haiti/1801/constitution.htm. Acesso em: 28 dez. 2026.",
+              "source": "SAINT-DOMINGUE. *Constitution of 1801*. Disponível em: https://www.marxists.org/history/haiti/1801/constitution.htm. Acesso em: 28 dez. 2026."
+      },
+      {
+              "number": 45,
+              "author": "HAITI",
+              "category": "Documento primário com link verificado (28 dez. 2026)",
+              "quoteText": "HAITI. *Constitution of Hayti* (1805). Disponível em: https://www.college.columbia.edu/sites/default/files/1805 Haitian Constitution.pdf. Acesso em: 28 dez. 2026.",
+              "source": "HAITI. *Constitution of Hayti* (1805). Disponível em: https://www.college.columbia.edu/sites/default/files/1805 Haitian Constitution.pdf. Acesso em: 28 dez. 2026."
+      }
     ],
     syntheses: [
       {
@@ -273,6 +554,25 @@ export const TOPIC_CITATIONS_DATABASE: Record<number, TopicCitationsData> = {
         synthesisText: "Identifica o risco de totalitarismo em abordagens monistas do Iluminismo que assumem que todos os valores desejáveis (liberdade, igualdade, justiça, ordem) podem ser harmonizados racionalmente sem conflito. Berlin defende o pluralismo ético e a primazia da liberdade negativa contra coerções utópicas.",
         supportingReference: "BERLIN, Isaiah. Freedom and Its Betrayal. Princeton University Press, 2002."
       }
+    ,
+      {
+              "number": 4,
+              "authorOrSchool": "Ponte 1 — síntese historiográfica da expansão",
+              "synthesisText": "Se o capítulo começou com razão, ciência e tolerância, é preciso não deixar que esses temas flutuem acima das pessoas concretas que podiam ou não exercê-los. Spinoza (1670), Newton (1687) e Locke (1689) deslocaram autoridades — Escritura, escolástica, direito divino —, mas o sujeito que emergia dessa deslocação era, com frequência, masculino, proprietário, europeu e cristão ou deísta. Mary Astell (1694) já perguntava por que, se a razão era comum, a educação das mulheres era tratada como ornamento; Émilie du Châtelet fazia ciência newtoniana sem que isso lhe garantisse lugar institucional equivalente; Wollstonecraft (1792) e Olympe de Gouges (1791) transformaram a pergunta em exigência de direitos (ASTELL, 1694; GOUGES, 1791; WOLLSTONECRAFT, 1792; SCOTT, 1996). A ponte é esta: o Iluminismo deve ser lido simultaneamente como expansão real do criticável e como fronteira disputada do humano reconhecido.",
+              "supportingReference": "Referências citadas em ABNT no próprio texto da ponte; lista completa em consolidatedReferences."
+      },
+      {
+              "number": 5,
+              "authorOrSchool": "Ponte 2 — síntese historiográfica da expansão",
+              "synthesisText": "Entre a *Encyclopédie* (1751-1772), *Emílio* e o *Contrato social* (1762), Beccaria (1764) e as declarações de 1776 e 1789, não há uma flecha única chamada “influência”. Há censura e contrabando, preços e bibliotecas, salões e academias, guerras e crises fiscais, fome e medo, traduções que reordenam capítulos e leitores que usam um texto para fins opostos aos do autor (DARNTON, 1996; CHARTIER, 2009). Por isso, o capítulo deve evitar tanto o idealismo — livros causam revoluções — quanto o materialismo preguiçoso — ideias não importam. Importam como linguagens disponíveis, como legitimação e como acusação: quando escravizados em Saint-Domingue, mulheres em Paris e Londres, conjurados em Minas e artesãos na Bahia de 1798 falam em liberdade, cidadania e direitos, eles não repetem Paris; eles forçam essas palavras a significar mais do que seus primeiros usuários pretendiam (HUNT, 2009; FICK, 1990; DUBOIS; GARRIGUS, 2006).",
+              "supportingReference": "Referências citadas em ABNT no próprio texto da ponte; lista completa em consolidatedReferences."
+      },
+      {
+              "number": 6,
+              "authorOrSchool": "Ponte 3 — síntese historiográfica da expansão",
+              "synthesisText": "A mesma razão que criticava suplícios e fanatismo também organizou mercados, impérios e administrações coloniais. Smith (1776) analisou a riqueza das nações em um mundo de comércio atlântico escravista; declarações de direitos coexistiram com escravidão legal; monarquias ditas esclarecidas reformaram códigos e, ao mesmo tempo, partilharam a Polônia, censuraram livros e mantiveram colônias (SMITH, 1776; OUTRAM, 2006; PORTER, 2001). Essa não é uma objeção externa ao Iluminismo, vinda de um século posterior: foi percebida por contemporâneos, de Swift (1726) a Wollstonecraft (1792), de abolicionistas a insurgentes haitianos. Um capítulo acadêmico deve sustentar as duas verdades sem as anular: houve ganhos reais de liberdade de pensamento, legalidade penal, tolerância e educação; houve, no mesmo processo, racionalizações de dominação que esses ganhos ajudaram, depois, a contestar.",
+              "supportingReference": "Referências citadas em ABNT no próprio texto da ponte; lista completa em consolidatedReferences."
+      }
     ],
     consolidatedReferences: [
       "BERLIN, Isaiah. Four Essays on Liberty. Oxford: Oxford University Press, 1969. 216 p.",
@@ -286,6 +586,184 @@ export const TOPIC_CITATIONS_DATABASE: Record<number, TopicCitationsData> = {
       "POCOCK, J. G. A. The Machiavellian Moment: Florentine Political Thought and the Atlantic Republican Tradition. Princeton: Princeton University Press, 1975. 602 p.",
       "ROUSSEAU, Jean-Jacques. Du contrat social; ou, Principes du droit politique. Amsterdã: Marc-Michel Rey, 1762. 324 p.",
       "SKINNER, Quentin. The Foundations of Modern Political Thought. Cambridge: Cambridge University Press, 1978. 2 v."
+    ,
+      "DESCARTES, René. *Discurso do Método*. 1637.",
+      "HOBBES, Thomas. *Leviatã*. 1651.",
+      "HUME, David. *A Treatise of Human Nature*. 1739–1740.",
+      "KANT, Immanuel. *Resposta à Pergunta: Que é Esclarecimento?* 1784.",
+      "LOCKE, John. *Two Treatises of Government*. 1689–1690.",
+      "LOCKE, John. *A Letter Concerning Toleration*. 1689.",
+      "MONTESQUIEU, Charles de Secondat. *De l'esprit des lois*. 1748.",
+      "NEWTON, Isaac. *Philosophiæ Naturalis Principia Mathematica*. 1687.",
+      "POCOCK, J. G. A. *The Machiavellian Moment*. 1975. [Nota de classificação: obra historiográfica de 1975, aqui registrada também na seção II; mantida nesta lista por expansão, sem exclusão, para não perder a referência original.]",
+      "ROUSSEAU, Jean-Jacques. *Discours sur l'origine et les fondements de l'inégalité parmi les hommes*. 1755.",
+      "ROUSSEAU, Jean-Jacques. *Du contrat social*. 1762.",
+      "SMITH, Adam. *The Theory of Moral Sentiments*. 1759.",
+      "SMITH, Adam. *An Inquiry into the Nature and Causes of the Wealth of Nations*. 1776.",
+      "SPINOZA, Baruch. *Tractatus Theologico-Politicus*. 1670.",
+      "VOLTAIRE. *Lettres philosophiques*. 1734.",
+      "VOLTAIRE. *Traité sur la tolérance*. 1763.",
+      "DIDEROT, Denis; D'ALEMBERT, Jean le Rond (org.). *Encyclopédie*. Paris, 1751–1772.",
+      "BERLIN, Isaiah. *Four Essays on Liberty*. Oxford: Oxford University Press, 1969.",
+      "HABERMAS, Jürgen. *The Structural Transformation of the Public Sphere*. Cambridge: MIT Press, 1989.",
+      "HIMMELFARB, Gertrude. *The Roads to Modernity: The British, French, and American Enlightenments*. New York: Vintage, 2005.",
+      "ISRAEL, Jonathan I. *Enlightenment Contested: Philosophy, Modernity, and the Emancipation of Man 1670–1752*. Oxford: Oxford University Press, 2006.",
+      "SKINNER, Quentin. *The Foundations of Modern Political Thought*. 2 vols. Cambridge: Cambridge University Press, 1978.",
+      "SKINNER, Quentin. *Liberty Before Liberalism*. Cambridge: Cambridge University Press, 1998.",
+      "TUCK, Richard. *Natural Rights Theories: Their Origin and Development*. Cambridge: Cambridge University Press, 1979.",
+      "DUNN, John. *The Political Thought of John Locke*. Cambridge: Cambridge University Press, 1969.",
+      "LASLETT, Peter. *Introduction to Two Treatises of Government*. Cambridge: Cambridge University Press, 1988.",
+      "TAYLOR, Charles. *Sources of the Self: The Making of the Modern Identity*. Cambridge: Harvard University Press, 1989.",
+      "OUTRAM, Dorinda. *The Enlightenment*. Cambridge: Cambridge University Press, 1995.",
+      "PORTER, Roy. *The Enlightenment*. London: Macmillan, 1990.",
+      "GAY, Peter. *The Enlightenment: An Interpretation*. 2 vols. New York: W. W. Norton, 1966–1969.",
+      "HAAKONSSEN, Knud (org.). *The Cambridge History of Eighteenth-Century Philosophy*. Cambridge: Cambridge University Press, 2006.",
+      "ESTADOS UNIDOS. *Declaration of Independence*. Filadélfia, 4 jul. 1776.",
+      "ESTADOS UNIDOS. *Constitution of the United States*. Filadélfia, 1787.",
+      "FRANÇA. *Déclaration des droits de l'homme et du citoyen*. Paris, 26 ago. 1789.",
+      "GOUGES, Olympe de. *Déclaration des droits de la femme et de la citoyenne*. Paris: [s. n.], 1791.",
+      "WOLLSTONECRAFT, Mary. *A vindication of the rights of woman*. London: J. Johnson, 1792.",
+      "SCOTT, Joan Wallach. *Only paradoxes to offer: French feminists and the rights of man*. Cambridge, MA: Harvard University Press, 1996. [Nos complementos a autora é citada também como SCOTT, 2002; divergência de ano registrada por adição desta nota, sem excluir a referência de 1996.]",
+      "HUNT, Lynn. *A invenção dos direitos humanos: uma história*. Tradução de Rosaura Eichenberg. São Paulo: Companhia das Letras, 2009.",
+      "ASTELL, Mary. *A serious proposal to the ladies*. London: R. Wilkin, 1694.",
+      "BAKER, Keith Michael. *Condorcet: from natural philosophy to social mathematics*. Chicago: University of Chicago Press, 1975.",
+      "BAYLE, Pierre. *Pensées diverses écrites à un docteur de Sorbonne à l'occasion de la comète qui parut au mois de décembre 1680*. Rotterdam: Reinier Leers, 1682.",
+      "BAYLE, Pierre. *Commentaire philosophique sur ces paroles de Jésus-Christ: contrain-les d'entrer*. Amsterdam: Abraham Wolfgang, 1686.",
+      "BAYLE, Pierre. *Dictionnaire historique et critique*. Rotterdam: Reinier Leers, 1697.",
+      "BECCARIA, Cesare. *Dei delitti e delle pene*. Livorno: [s.n.], 1764.",
+      "CHÂTELET, Émilie du. *Prefácio à tradução de The fable of the bees, de Bernard Mandeville*. Manuscrito, c. 1735.",
+      "CHÂTELET, Émilie du. *Institutions de physique*. Paris: Prault, 1740.",
+      "CHÂTELET, Émilie du. *Principes mathématiques de la philosophie naturelle*, tradução comentada de Isaac Newton. Paris: Desaint; Saillant, 1759.",
+      "CHÂTELET, Émilie du. *Discours sur le bonheur*. In: *Opuscules philosophiques et littéraires*. Paris: [s.n.], 1779.",
+      "CHARTIER, Roger. *A ordem dos livros*. Brasília: Editora Universidade de Brasília, 1994.",
+      "CONDORCET, Jean-Antoine-Nicolas de Caritat de. *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. Paris: Imprimerie Royale, 1785.",
+      "CONDORCET, Jean-Antoine-Nicolas de Caritat de. Sur l'admission des femmes au droit de cité. *Journal de la Société de 1789*, Paris, n. 5, 1790.",
+      "CONDORCET, Jean-Antoine-Nicolas de Caritat de. *Rapport et projet de décret sur l'organisation générale de l'instruction publique*. Paris: Imprimerie Nationale, 1792.",
+      "CONDORCET, Jean-Antoine-Nicolas de Caritat de. *Esquisse d'un tableau historique des progrès de l'esprit humain*. Paris: Agasse, 1795.",
+      "DARNTON, Robert. *O iluminismo como negócio*. São Paulo: Companhia das Letras, 1996.",
+      "EDELSTEIN, Dan. *The Enlightenment: a genealogy*. Chicago: University of Chicago Press, 2010.",
+      "FOUCAULT, Michel. *Surveiller et punir*. Paris: Gallimard, 1975.",
+      "GALIANI, Ferdinando. *Dialogues sur le commerce des blés*. London: [s.n.], 1770.",
+      "GEOFFRIN, Marie-Thérèse Rodet. *Correspondência e relatos de salão*. Paris, c. 1750-1777. Textos reunidos em edições posteriores de correspondência do século XVIII.",
+      "GOODMAN, Dena. *The Republic of Letters: a cultural history of the French Enlightenment*. Ithaca: Cornell University Press, 1994.",
+      "HABERMAS, Jürgen. *Strukturwandel der Öffentlichkeit*. Neuwied: Luchterhand, 1962.",
+      "ISRAEL, Jonathan. *Radical Enlightenment: philosophy and the making of modernity 1650-1750*. Oxford: Oxford University Press, 2001.",
+      "ISRAEL, Jonathan. Spinoza and Spinozism in the Western Enlightenment: the latest turns in the controversy. *Araucaria*, Sevilla, v. 20, n. 40, p. 41-57, 2018. Disponível em: https://institucional.us.es/revistas/Araucaria/40/2.%20Israel.pdf. Acesso em: 28 dez. 2026.",
+      "LANDES, Joan B. *Women and the public sphere in the age of the French Revolution*. Ithaca: Cornell University Press, 1988.",
+      "LENNON, Thomas M.; HICKSON, Michael. Pierre Bayle. In: ZALTA, Edward N. (ed.). *Stanford Encyclopedia of Philosophy*. Summer 2006 Edition. Disponível em: https://plato.stanford.edu/archIves/sum2006/entries/bayle/. Acesso em: 28 dez. 2026.",
+      "LESPINASSE, Julie de. *Lettres*. Paris: Collin, 1809.",
+      "LILTI, Antoine. Comment écrit-on l'histoire intellectuelle des Lumières? *Annales*, Paris, v. 64, n. 1, p. 171-206, 2009.",
+      "MARX, Karl. *Das Kapital*. Hamburg: Otto Meissner, 1867. v. 1.",
+      "MEEK, Ronald L. *The economics of physiocracy*. London: Allen & Unwin, 1962.",
+      "MOREAU, Pierre-François. *Spinoza: l'expérience et l'éternité*. Paris: Presses Universitaires de France, 1994.",
+      "MOYN, Samuel. Mind the Enlightenment. *The Nation*, New York, 12 maio 2010.",
+      "NADLER, Steven. *Spinoza: a life*. Cambridge: Cambridge University Press, 1999.",
+      "NEWTON, Isaac. *Philosophiae naturalis principia mathematica*. 3. ed. London: Guil. et Joh. Innys, 1726.",
+      "POULAIN DE LA BARRE, François. *De l'égalité des deux sexes*. Paris: Jean Du Puis, 1673.",
+      "QUESNAY, François. *Tableau économique*. Versailles: Imprimerie Royale, 1758.",
+      "QUESNAY, François. Le despotisme de la Chine. *Éphémérides du citoyen*, Paris, 1767.",
+      "SMITH, Adam. *An inquiry into the nature and causes of the wealth of nations*. London: W. Strahan; T. Cadell, 1776.",
+      "SPINOZA, Baruch. Carta a Henry Oldenburg, 1665. In: *Correspondência*. Edições posteriores das obras completas.",
+      "SPINOZA, Baruch. *Tractatus theologico-politicus*. Hamburg [Amsterdam]: Henricus Kunraht [Jan Rieuwertsz], 1670.",
+      "SPINOZA, Baruch. *Ethica ordine geometrico demonstrata*. In: *Opera posthuma*. Amsterdam: Jan Rieuwertsz, 1677.",
+      "TERRALL, Mary. Émilie du Châtelet and the gendering of science. *History of Science*, London, v. 33, p. 283-310, 1995.",
+      "TODD, Janet. *Mary Wollstonecraft: a revolutionary life*. London: Weidenfeld & Nicolson, 2000.",
+      "TURGOT, Anne-Robert-Jacques. *Réflexions sur la formation et la distribution des richesses*. Manuscrito de 1766; publicado em Éphémérides du citoyen, 1769-1770.",
+      "TURGOT, Anne-Robert-Jacques. *Lettres sur la liberté du commerce des grains*. 1770. In: obras e correspondência editadas posteriormente.",
+      "WOLLSTONECRAFT, Mary. *A vindication of the rights of woman: with strictures on political and moral subjects*. London: J. Johnson, 1792.",
+      "AUTOS DE DEVASSA DA INCONFIDÊNCIA MINEIRA: complementação documental. Ouro Preto: MinC-IPHAN-Museu da Inconfidência, 2001. v. 11. Disponível em: https://ejef.tjmg.jus.br/wp-content/uploads/2022/06/atos_volume-11.pdf. Acesso em: 28 dez. 2026.",
+      "BAILYN, Bernard. *The ideological origins of the American Revolution*. Cambridge: Harvard University Press, 1967.",
+      "BECCARIA, Cesare. *Dei delitti e delle pene*. Livorno: [s.n.], 1764. Edição pública consultada: *Crimes and punishments*, tradução de James Anson Farrer. Londres: Chatto & Windus, 1880. Disponível em: http://archive.org/stream/crimesandpunish00farrgoog/crimesandpunish00farrgoog_djvu.txt. Acesso em: 28 dez. 2026.",
+      "BLANNING, Tim. *Frederick the Great: king of Prussia*. London: Allen Lane, 2016.",
+      "BOLUFER PERUGA, Mónica. Women in patriotic societies: a Spanish debate in a European context. In: JAFFEE, Catherine M.; MARTÍN-VALDEPEÑAS YAGÜE, Elisa (ed.). *Society women and enlightened charity in Spain: the Junta de Damas de Honor y Mérito, 1787-1823*. Baton Rouge: Louisiana State University Press, 2022. p. 19-36. Disponível em: https://roderic.uv.es/rest/api/core/bitstreams/469b2cf1-0930-495a-b5ff-156731e25af3/content. Acesso em: 28 dez. 2026.",
+      "BRANDÃO, Ceila Ferreira. Mulher e literatura no Século das Luzes ou reflexões sobre historiografia literária. *Revista LitCult*, [s.d.]. Disponível em: https://litcult.net.br/mulher-e-literatura-no-seculo-das-luzes-ou-reflexoes-sobre-historiografia-literaria/. Acesso em: 28 dez. 2026.",
+      "BUCK-MORSS, Susan. Hegel and Haiti. *Critical Inquiry*, Chicago, v. 26, n. 4, p. 821-865, 2000.",
+      "CAPRA, Carlo. *I progressi della ragione: vita di Pietro Verri*. Bologna: Il Mulino, 2002.",
+      "CLARK, Christopher. *Iron kingdom: the rise and downfall of Prussia, 1600-1947*. Cambridge: Harvard University Press, 2006.",
+      "DUBOIS, Laurent. *Avengers of the New World: the story of the Haitian Revolution*. Cambridge: Harvard University Press, 2004.",
+      "ESTADOS UNIDOS. *Constitution of the United States*. Philadelphia, 1787. Cláusulas sobre escravatura transcritas em: DICKINSON COLLEGE. US Constitution on slavery (1787). Disponível em: https://housedivided.dickinson.edu/sites/teagle/texts/us-constitution-on-slavery-1787/. Acesso em: 28 dez. 2026.",
+      "EZE, Emmanuel Chukwudi (ed.). *Race and the Enlightenment: a reader*. Oxford: Blackwell, 1997.",
+      "FEIJOO, Benito Jerónimo. *Teatro crítico universal*. Madrid: Imprenta de Lorenzo Francisco Mojados, 1726-1740. Edição digital: Biblioteca Virtual Miguel de Cervantes. Disponível em: https://www.cervantesvirtual.com/obra-visor/teatro-critico-universal--0/html/fedb1802-82b1-11df-acc7-002185ce6064_2.html. Acesso em: 28 dez. 2026.",
+      "FILANGIERI, Gaetano. *La scienza della legislazione*. Napoli: Stamperia Raimondiana, 1780-1785.",
+      "FRANKLIN, Benjamin. *The autobiography of Benjamin Franklin*. London: J. Parsons, 1793.",
+      "FRENCH LIBRARY. Warrior women: heroines of the Haitian Revolution. Boston, 8 mar. 2022. Disponível em: https://frenchlibrary.org/blog/2022/03/08/blog-warrior-women-and-heroines-of-the-haitian-revolution/. Acesso em: 28 dez. 2026.",
+      "GAY, Peter. *The Enlightenment: an interpretation: the rise of modern paganism*. New York: Knopf, 1966.",
+      "GEGGUS, David Patrick. *Haitian Revolutionary studies*. Bloomington: Indiana University Press, 2002.",
+      "GENOVESI, Antonio. *Delle lezioni di commercio o sia d'economia civile*. Napoli: Fratelli Simone, 1765-1767.",
+      "HAITI. *Constitution of Hayti*. 1805. Tradução publicada no *New-York Evening Post*, 15 jul. 1805. Disponível em: https://www.college.columbia.edu/sites/default/files/1805 Haitian Constitution.pdf. Acesso em: 28 dez. 2026.",
+      "HIRSCH, Irene. A tradução e a Inconfidência Mineira. *Tradução em Revista*, Rio de Janeiro, n. 7, 2008. Disponível em: https://www.maxwell.vrac.puc-rio.br/12699/12699.PDF. Acesso em: 28 dez. 2026.",
+      "ISAACSON, Walter. *Benjamin Franklin: an American life*. New York: Simon & Schuster, 2003.",
+      "JEFFERSON, Thomas. *Declaration of Independence*. Philadelphia: Congresso Continental, 1776. Texto: NATIONAL PARK SERVICE. Declaration of Independence text. Disponível em: https://www.nps.gov/morr/declaration-of-independence.htm. Acesso em: 28 dez. 2026.",
+      "JOVELLANOS, Gaspar Melchor de. *Informe de la Sociedad Económica de esta Corte al Real y Supremo Consejo de Castilla en el expediente de ley agraria*. Madrid: Imprenta de Sancha, 1795.",
+      "KANT, Immanuel. Beantwortung der Frage: Was ist Aufklärung? *Berlinische Monatsschrift*, Berlin, v. 4, n. 12, p. 481-494, dez. 1784. Tradução pública consultada: PHILARCHIVE. Disponível em: https://philarchive.org/archive/FERATQ. Acesso em: 28 dez. 2026.",
+      "LEHNER, Ulrich L. *The Catholic Enlightenment: the forgotten history of a global movement*. Oxford: Oxford University Press, 2016.",
+      "LESSING, Gotthold Ephraim. *Nathan der Weise*. Berlin: Christian Friedrich Voss, 1779.",
+      "MAXWELL, Kenneth. *Pombal, paradox of the Enlightenment*. Cambridge: Cambridge University Press, 1995.",
+      "MELLO E SOUZA, Laura de. *O diabo e a Terra de Santa Cruz* e estudos sobre a Inconfidência Mineira. São Paulo: Companhia das Letras, 2006.",
+      "MENDELSSOHN, Moses. *Jerusalem, oder über religiöse Macht und Judentum*. Berlin: Friedrich Maurer, 1783.",
+      "MENDOZA, Breny. Coloniality of gender and power: from postcoloniality to decoloniality. In: DISCH, Lisa; HAWKESWORTH, Mary (ed.). *The Oxford handbook of feminist theory*. Oxford: Oxford University Press, 2018.",
+      "MORGAN, Edmund S. *American slavery, American freedom: the ordeal of colonial Virginia*. New York: W. W. Norton, 1975.",
+      "NISBET, Hugh Barr. *Gotthold Ephraim Lessing: his life, works, and thought*. Oxford: Oxford University Press, 2013.",
+      "PAINE, Thomas. *Common sense*. Philadelphia: W. & T. Bradford, 1776. Disponível em: https://www.gutenberg.org/files/147/147-h/147-h.htm. Acesso em: 28 dez. 2026.",
+      "PAINE, Thomas. *Rights of man*. London: J. S. Jordan, 1791-1792.",
+      "POCOCK, J. G. A. *Barbarism and religion*. Cambridge: Cambridge University Press, 2008. v. 5-6.",
+      "RAYNAL, Guillaume-Thomas. *Histoire philosophique et politique des établissements et du commerce des Européens dans les deux Indes*. Amsterdam: [s.n.], 1770.",
+      "ROBERTSON, John. *The case for the Enlightenment: Scotland and Naples, 1680-1760*. Cambridge: Cambridge University Press, 2005.",
+      "ROSA, Teresa da Fonseca. O Iluminismo e a expulsão dos jesuítas do Império Português: as reformas pombalinas e o plano dos estudos menores. *Revista de História Regional*, Ponta Grossa, v. 19, n. 2, p. 361-383, 2014. DOI: 10.5212/Rev.Hist.Reg.v.19i2.0007. Disponível em: https://revistas.uepg.br/index.php/rhr/pt_BR/article/download/7091/4337/24108. Acesso em: 28 dez. 2026.",
+      "SAINT-DOMINGUE. *Constitution of 1801*. Cap-Français, 1801. Tradução pública consultada. Disponível em: https://www.marxists.org/history/haiti/1801/constitution.htm. Acesso em: 28 dez. 2026.",
+      "SMITHSONIAN INSTITUTION. Smithsonian's National Portrait Gallery recognizes women of achievement in the early Republic. Washington, 27 mar. 2012. Disponível em: https://www.si.edu/newsdesk/releases/smithsonian-s-national-portrait-gallery-recognizes-women-achievement-early-republic. Acesso em: 28 dez. 2026.",
+      "SORKIN, David. *Moses Mendelssohn and the religious Enlightenment*. Berkeley: University of California Press, 1996.",
+      "SORKIN, David. *The religious Enlightenment: Protestants, Jews, and Catholics from London to Vienna*. Princeton: Princeton University Press, 2008.",
+      "TRIBE, Keith. *Governing economy: the reformation of German economic discourse, 1750-1840*. Cambridge: Cambridge University Press, 1988.",
+      "TROUILLOT, Michel-Rolph. *Silencing the past: power and the production of history*. Boston: Beacon Press, 1995.",
+      "VENTURI, Franco. *Settecento riformatore*. Torino: Einaudi, 1969-1990. 5 v.",
+      "VERRI, Pietro (ed.). *Il Caffè*. Milano: [s.n.], 1764-1766.",
+      "VERRI, Pietro. *Meditazioni sulla economia politica*. Livorno: [s.n.], 1771.",
+      "VIERHAUS, Rudolf. *Deutschland im Zeitalter des Absolutismus, 1648-1763*. Göttingen: Vandenhoeck & Ruprecht, 1987.",
+      "VILLALTA, Luiz Carlos. Reformismo ilustrado, censura e práticas de leitura: usos do livro na América portuguesa. 2006. Tese e estudos sobre bibliotecas coloniais e Inconfidência Mineira.",
+      "WAKEFIELD, Andre. *The disordered police state: German cameralism as science and practice*. Chicago: University of Chicago Press, 2009.",
+      "WOOD, Gordon S. *The radicalism of the American Revolution*. New York: Knopf, 1991.",
+      "ASTELL, Mary. *A serious proposal to the ladies, for the advancement of their true and greatest interest*. London: Richard Wilkin, 1694.",
+      "BRASIL. Auto de devassa da Inconfidência Mineira. Vila Rica, 15 jun. 1789. Transcrição disponível na Wikisource, com referência à edição do Arquivo Nacional. Disponível em: https://pt.wikisource.org/wiki/Auto_de_devassa_a_que_mandou_proceder_o_Doutor_Desembargador_Pedro_Jos%C3%A9_Ara%C3%BAjo_de_Saldanha,_em_15_de_junho_de_1789. Acesso em: 28 dez. 2026.",
+      "BURKE, Edmund. *Reflections on the Revolution in France*. London: J. Dodsley, 1790.",
+      "CASSIRER, Ernst. *A filosofia do Iluminismo*. Tradução de Álvaro Cabral. Campinas: Editora da Unicamp, 1992.",
+      "CHARTIER, Roger. *As origens culturais da Revolução Francesa*. Tradução de George Schlesinger. São Paulo: Editora Unesp, 2009.",
+      "CONDORCET, Jean-Antoine-Nicolas de Caritat, marquês de. *Esquisse d’un tableau historique des progrès de l’esprit humain*. Paris: Agasse, 1794-1795. Obra póstuma.",
+      "DARNTON, Robert. *O Iluminismo como negócio: história da publicação da Encyclopédie*. Tradução de Laura Teixeira Motta e Maria Lucia Machado. São Paulo: Companhia das Letras, 1996.",
+      "DESCARTES, René. *Discours de la méthode*. Leiden: Jan Maire, 1637.",
+      "DIDEROT, Denis. Encyclopédie. In: DIDEROT, Denis; D’ALEMBERT, Jean le Rond (org.). *Encyclopédie, ou dictionnaire raisonné des sciences, des arts et des métiers*. Paris: Briasson; David; Le Breton; Durand, 1755. t. V.",
+      "DIDEROT, Denis; D’ALEMBERT, Jean le Rond (org.). *Encyclopédie, ou dictionnaire raisonné des sciences, des arts et des métiers*. Paris: Briasson; David; Le Breton; Durand, 1751-1772. 17 v. de texto e 11 v. de pranchas.",
+      "DUBOIS, Laurent; GARRIGUS, John D. *Slave revolution in the Caribbean, 1789-1804: a brief history with documents*. Boston: Bedford/St. Martin’s, 2006.",
+      "ESTADOS UNIDOS. Declaration of Independence. Filadélfia, 4 jul. 1776. Transcrição oficial arquivada. Disponível em: https://georgewbush-whitehouse.archives.gov/independenceday/declaration.html. Acesso em: 28 dez. 2026.",
+      "FICK, Carolyn E. *The making of Haiti: the Saint Domingue Revolution from below*. Knoxville: University of Tennessee Press, 1990.",
+      "FRANÇA. Déclaration des Droits de l’Homme et du Citoyen. Paris, 26 ago. 1789. Texto oficial do Conseil constitutionnel. Disponível em: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789. Acesso em: 28 dez. 2026.",
+      "FRANÇA. Décret de la Convention nationale qui abolit l’esclavage des nègres dans les colonies. Paris, 4 fev. 1794.",
+      "HAITI. Proclamação de independência. Gonaïves, 1 jan. 1804. Tradução de Laurent Dubois e John Garrigus. Disponível em: https://today.duke.edu/showcase/haitideclaration/declarationstext.html. Acesso em: 28 dez. 2026.",
+      "HOBBES, Thomas. *Leviathan*. London: Andrew Crooke, 1651.",
+      "KANT, Immanuel. *Kritik der reinen Vernunft*. Riga: Johann Friedrich Hartknoch, 1781.",
+      "LOCKE, John. *A letter concerning toleration*. London: Awnsham Churchill, 1689.",
+      "MILTON, John. *Areopagitica*. London: [s. n.], 1644.",
+      "MONTESQUIEU, Charles-Louis de Secondat, barão de. *De l’esprit des lois*. Genève: Barrillot et Fils, 1748.",
+      "MONTESQUIEU, Charles-Louis de Secondat, barão de. *Lettres persanes*. Amsterdam: Pierre Brunel, 1721.",
+      "MONTESQUIEU, Charles-Louis de Secondat, barão de. *The spirit of laws*. Tradução de Thomas Nugent. London: J. Nourse; P. Vaillant, 1750. v. 1.",
+      "NEWTON, Isaac. *Philosophiæ naturalis principia mathematica*. London: Joseph Streater, 1687.",
+      "OUTRAM, Dorinda. *The Enlightenment*. 2. ed. Cambridge: Cambridge University Press, 2006.",
+      "PAINE, Thomas. *Common sense*. Philadelphia: R. Bell, 1776.",
+      "PAINE, Thomas. *Rights of man*. London: J. S. Jordan, 1791. Parte I; parte II em 1792.",
+      "PORTER, Roy. *The Enlightenment*. 2. ed. Basingstoke: Palgrave, 2001.",
+      "ROUSSEAU, Jean-Jacques. *Discours sur les sciences et les arts*. Genève: Barillot et Fils, 1750.",
+      "ROUSSEAU, Jean-Jacques. *Du contrat social, ou Principes du droit politique*. Amsterdam: Marc Michel Rey, 1762b.",
+      "ROUSSEAU, Jean-Jacques. *Émile, ou De l’éducation*. Amsterdam: Jean Néaulme, 1762a.",
+      "SWIFT, Jonathan. *Travels into several remote nations of the world* [*Gulliver’s travels*]. London: Benjamin Motte, 1726.",
+      "VOLTAIRE. *Candide, ou l’optimisme*. Genève: Cramer, 1759.",
+      "VOLTAIRE. *Dictionnaire philosophique portatif*. Genève: Cramer, 1764.",
+      "VOLTAIRE. *Éléments de la philosophie de Newton*. Amsterdam: Étienne Ledet, 1738.",
+      "VOLTAIRE. *Lettres philosophiques*. Amsterdam: E. Lucas, 1734.",
+      "VOLTAIRE. *Traité sur la tolérance*. Genève: Cramer, 1763.",
+      "WOLLSTONECRAFT, Mary. *A vindication of the rights of men*. London: J. Johnson, 1790.",
+      "BERLIN, Isaiah. Freedom and Its Betrayal. Princeton: Princeton University Press, 2002. [Referência da síntese nº 3, acrescentada à lista consolidada para corrigir faltante, sem excluir Four Essays on Liberty (1969).]",
+      "HIMMELFARB, Gertrude. The Roads to Modernity. New York: Vintage, 2005. [Edição citada no capítulo; a lista consolidada já registrava a edição Knopf de 2004 — divergência corrigida por adição, sem excluir nenhuma.]",
+      "SKINNER, Quentin. Liberty Before Liberalism. Cambridge: Cambridge University Press, 1998. [Acrescentada à lista consolidada; Foundations (1978) mantida.]"
     ]
   },
 

@@ -12,22 +12,41 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
     period: 'todos',
     periodLabel: 'Século XVII – XVIII (1689–1789)',
     tagline: 'A emancipação intelectual pela Razão, a dessacralização do poder e a invenção da soberania popular.',
-    summary: 'Análise aprofundada da emergência do Iluminismo europeu em suas duas grandes matrizes: a moderada e a radical. Exame das teorias contratualistas de Thomas Hobbes, John Locke e Jean-Jacques Rousseau, a separação de poderes de Montesquieu e a defesa da tolerância e da crítica livre da religião e do absolutismo monárquico.',
+    summary: 'Análise aprofundada da emergência do Iluminismo europeu em suas duas grandes matrizes: a moderada e a radical. Exame das teorias contratualistas de Thomas Hobbes, John Locke e Jean-Jacques Rousseau, a separação de poderes de Montesquieu e a defesa da tolerância e da crítica livre da religião e do absolutismo monárquico. A expansão acrescenta Spinoza e a matriz radical, Bayle, Beccaria e Condorcet, as mulheres do Iluminismo como autoras, tradutoras, salonnières e cidadãs reivindicantes (Châtelet, Geoffrin, Lespinasse, Gouges, Wollstonecraft), a fisiocracia de Quesnay e Turgot, os Iluminismos nacionais alemão, italiano e ibérico e o Iluminismo atlântico da América do Norte, do Brasil e do Haiti, sem excluir o texto anterior.',
     mainSubjects: [
       'Razão crítica e dessacralização da autoridade dinástica',
       'Teoria do Contrato Social: Hobbes, Locke e Rousseau',
       'Separação tripartite de poderes e freios e contrapesos em Montesquieu',
       'Iluminismo Radical spinozista versus Iluminismo Moderado',
       'A Enciclopédia de Diderot e D’Alembert e a difusão da esfera pública'
+    ,
+      "Spinoza, Bayle e a liberdade de filosofar e de consciência",
+      "Beccaria, reforma penal e Condorcet, educação pública e progresso",
+      "Mulheres do Iluminismo: Châtelet, Geoffrin, Lespinasse, Gouges e Wollstonecraft",
+      "Fisiocracia: Quesnay, Turgot, ordem natural e mercado de grãos",
+      "Iluminismos nacionais: Alemanha, Itália e Ibéria",
+      "Iluminismo atlântico: América do Norte, Brasil e Haiti"
     ],
     historicalContext: 'Com o declínio da hegemonia feudal e a Revolução Científica do século XVII (Galileu, Descartes, Newton), a Europa experimentou uma crise profunda de legitimidade política. O direito divino dos reis passou a ser confrontado pela ideia de que a sociedade civil se origina de um pacto deliberado entre indivíduos livres e portadores de direitos naturais inalienáveis.',
-    academicConsensus: 'A historiografia contemporânea (liderada por Jonathan Israel e Quentin Skinner) superou a visão homogeneizante do Iluminismo como um bloco único abstrato, demonstrando que o Iluminismo foi um movimento policêntrico e conflituoso, no qual a vertente radical laica forneceu a base dos direitos humanos modernos enquanto a vertente moderada buscou acomodar reformas institucionais com as monarquias existentes.',
+    academicConsensus: 'A historiografia contemporânea (liderada por Jonathan Israel e Quentin Skinner) superou a visão homogeneizante do Iluminismo como um bloco único abstrato, demonstrando que o Iluminismo foi um movimento policêntrico e conflituoso, no qual a vertente radical laica forneceu a base dos direitos humanos modernos enquanto a vertente moderada buscou acomodar reformas institucionais com as monarquias existentes. O consenso contemporâneo é o de um Iluminismo plural, policêntrico e conflituoso, não um bloco único nem só francês; o debate permanece sobre o peso da matriz spinozista (Israel), das práticas do livro e da leitura (Darnton, Chartier), das gramáticas nacionais (Pocock, Robertson, Himmelfarb) e do paradoxo entre universalidade enunciada e exclusão de mulheres, pessoas escravizadas e colonizados (Hunt, Scott, Dubois, Fick).',
     keyActors: [
       'John Locke (1632–1704)',
       'Jean-Jacques Rousseau (1712–1778)',
       'Barão de Montesquieu (1689–1755)',
       'Denis Diderot (1713–1784)',
       'Voltaire (1694–1778)'
+    ,
+      "Baruch Spinoza (1632–1677)",
+      "Pierre Bayle (1647–1706)",
+      "Émilie du Châtelet (1706–1749)",
+      "Marie-Thérèse Geoffrin (1699–1777)",
+      "Julie de Lespinasse (1732–1776)",
+      "Cesare Beccaria (1738–1794)",
+      "Condorcet (1743–1794)",
+      "Olympe de Gouges (1748–1793)",
+      "Mary Wollstonecraft (1759–1797)",
+      "François Quesnay (1694–1774)",
+      "Immanuel Kant (1724–1804)"
     ],
     historiansInvolved: [
       'Jonathan Israel',
@@ -36,6 +55,17 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
       'Isaiah Berlin',
       'Gertrude Himmelfarb',
       'Lynn Hunt'
+    ,
+      "Robert Darnton",
+      "Roger Chartier",
+      "Dena Goodman",
+      "Joan Wallach Scott",
+      "Dorinda Outram",
+      "Roy Porter",
+      "Peter Gay",
+      "John Robertson",
+      "Laurent Dubois",
+      "Carolyn Fick"
     ],
     primarySources: [
       {
@@ -82,8 +112,143 @@ export const IDEOLOGIAS_TOPICS: DossierTopic[] = [
         chicagoCitation: 'Rousseau, Jean-Jacques. Du contrat social. Amsterdam: Marc-Michel Rey, 1762.',
         relatedHistorians: ['Isaiah Berlin', 'Sheldon Wolin']
       }
+    ,
+      {
+              "title": "Déclaration des droits de la femme et de la citoyenne (1791)",
+              "institution": "Assembleia Nacional francesa — texto oficial nos links verificados",
+              "documentType": "Declaração de direitos",
+              "year": "1791",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: Gouges reescreve a Declaração de 1789 incluindo as mulheres como cidadãs, do nascimento livre e igual em direitos à admissão aos cargos públicos.",
+              "abntCitation": "GOUGES, Olympe de. Déclaration des droits de la femme et de la citoyenne. Paris: [s. n.], 1791.",
+              "chicagoCitation": "GOUGES, Olympe de. Déclaration des droits de la femme et de la citoyenne. Paris: [s. n.], 1791.",
+              "relatedHistorians": [
+                      "Joan Wallach Scott",
+                      "Lynn Hunt"
+              ]
+      },
+      {
+              "title": "A vindication of the rights of woman (1792)",
+              "institution": "Project Gutenberg, eBook 3420 — link verificado",
+              "documentType": "Tratado de educação e direitos",
+              "year": "1792",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: mulheres são seres racionais degradados por educação e dependência; virtude e direitos não têm sexo.",
+              "abntCitation": "WOLLSTONECRAFT, Mary. A vindication of the rights of woman. London: J. Johnson, 1792.",
+              "chicagoCitation": "WOLLSTONECRAFT, Mary. A vindication of the rights of woman. London: J. Johnson, 1792.",
+              "relatedHistorians": [
+                      "Joan Wallach Scott",
+                      "Lynn Hunt"
+              ]
+      },
+      {
+              "title": "Dei delitti e delle pene (1764)",
+              "institution": "Edições públicas nos links verificados",
+              "documentType": "Tratado de reforma penal",
+              "year": "1764",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: legalidade, proporcionalidade das penas e abolição da tortura e da pena de morte como programa de reforma.",
+              "abntCitation": "BECCARIA, Cesare. Dei delitti e delle pene. Livorno: [s. n.], 1764.",
+              "chicagoCitation": "BECCARIA, Cesare. Dei delitti e delle pene. Livorno: [s. n.], 1764.",
+              "relatedHistorians": [
+                      "Jonathan Israel"
+              ]
+      },
+      {
+              "title": "Esquisse d’un tableau historique des progrès de l’esprit humain (1794-1795)",
+              "institution": "BnF/Gallica via Wikisource — link verificado",
+              "documentType": "Filosofia da história e progresso",
+              "year": "1794-1795",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: dez épocas do progresso do espírito humano e perfectibilidade indefinida, com igualdade e educação pública.",
+              "abntCitation": "CONDORCET. Esquisse d’un tableau historique des progrès de l’esprit humain. Paris: Agasse, 1794-1795.",
+              "chicagoCitation": "CONDORCET. Esquisse d’un tableau historique des progrès de l’esprit humain. Paris: Agasse, 1794-1795.",
+              "relatedHistorians": [
+                      "Keith Michael Baker"
+              ]
+      },
+      {
+              "title": "Declaration of Independence (1776)",
+              "institution": "Arquivo oficial norte-americano e National Park Service — links verificados",
+              "documentType": "Declaração fundacional",
+              "year": "1776",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: direitos inalienáveis e governo por consentimento enunciados numa república que mantinha escravidão e exclusões.",
+              "abntCitation": "ESTADOS UNIDOS. Declaration of Independence. Filadélfia, 4 jul. 1776.",
+              "chicagoCitation": "ESTADOS UNIDOS. Declaration of Independence. Filadélfia, 4 jul. 1776.",
+              "relatedHistorians": [
+                      "Lynn Hunt"
+              ]
+      },
+      {
+              "title": "Constitution of the United States (1787)",
+              "institution": "Cláusulas sobre escravatura transcritas — link verificado",
+              "documentType": "Constituição",
+              "year": "1787",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: separação de poderes e federação coexistindo com a proteção constitucional da escravidão.",
+              "abntCitation": "ESTADOS UNIDOS. Constitution of the United States. Filadélfia, 1787.",
+              "chicagoCitation": "ESTADOS UNIDOS. Constitution of the United States. Filadélfia, 1787.",
+              "relatedHistorians": [
+                      "Lynn Hunt"
+              ]
+      },
+      {
+              "title": "Déclaration des droits de l’homme et du citoyen (1789)",
+              "institution": "Conseil constitutionnel — texto oficial nos links verificados",
+              "documentType": "Declaração de direitos",
+              "year": "1789",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: igualdade de direitos, soberania nacional, liberdade de imprensa e separação de poderes em dezessete artigos.",
+              "abntCitation": "FRANÇA. Déclaration des droits de l’homme et du citoyen. Paris, 26 ago. 1789.",
+              "chicagoCitation": "FRANÇA. Déclaration des droits de l’homme et du citoyen. Paris, 26 ago. 1789.",
+              "relatedHistorians": [
+                      "Lynn Hunt",
+                      "Joan Wallach Scott"
+              ]
+      },
+      {
+              "title": "Proclamação de independência do Haiti (1804)",
+              "institution": "Duke University, tradução de Dubois e Garrigus — link verificado",
+              "documentType": "Proclamação de independência",
+              "year": "1804",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: independência proclamada por ex-escravizados e livres de cor, cobrando a universalidade dos direitos à força.",
+              "abntCitation": "HAITI. Proclamação de independência. Gonaïves, 1 jan. 1804.",
+              "chicagoCitation": "HAITI. Proclamação de independência. Gonaïves, 1 jan. 1804.",
+              "relatedHistorians": [
+                      "Laurent Dubois",
+                      "Carolyn Fick"
+              ]
+      },
+      {
+              "title": "Principes mathématiques de la philosophie naturelle, tradução comentada de Newton (1759)",
+              "institution": "Bibliografia de Châtelet nos links verificados",
+              "documentType": "Tradução científica comentada",
+              "year": "1759",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: tradução e comentário de Newton como trabalho científico e filosófico de primeira ordem feito por uma mulher.",
+              "abntCitation": "CHÂTELET, Émilie du. Principes mathématiques de la philosophie naturelle. Paris: Desaint; Saillant, 1759.",
+              "chicagoCitation": "CHÂTELET, Émilie du. Principes mathématiques de la philosophie naturelle. Paris: Desaint; Saillant, 1759.",
+              "relatedHistorians": [
+                      "Mary Terrall"
+              ]
+      },
+      {
+              "title": "Dictionnaire historique et critique (1697)",
+              "institution": "Wikisource francês — link verificado",
+              "documentType": "Dicionário crítico",
+              "year": "1697",
+              "archiveReference": "Sem código de arquivo afirmado nesta expansão; localização pública nos links verificados do tópico 101.",
+              "transcriptionPt": "Síntese atribuída: erudição, ceticismo e tolerância em artigos e notas que armaram leitores do século XVIII.",
+              "abntCitation": "BAYLE, Pierre. Dictionnaire historique et critique. Rotterdam: Reinier Leers, 1697.",
+              "chicagoCitation": "BAYLE, Pierre. Dictionnaire historique et critique. Rotterdam: Reinier Leers, 1697.",
+              "relatedHistorians": [
+                      "Jonathan Israel"
+              ]
+      }
     ],
-    historicalImpact: 'O Iluminismo desmantelou os fundamentos teológicos do absolutismo e ofereceu o repertório ideológico universal que inspirou a Independência dos Estados Unidos (1776), a Revolução Francesa (1789) e as independências ibero-americanas no século XIX.',
+    historicalImpact: 'O Iluminismo desmantelou os fundamentos teológicos do absolutismo e ofereceu o repertório ideológico universal que inspirou a Independência dos Estados Unidos (1776), a Revolução Francesa (1789) e as independências ibero-americanas no século XIX. O mesmo repertório foi cobrado pelos excluídos: Gouges (1791) e Wollstonecraft (1792) exigiram direitos para as mulheres, conjurados mineiros e baianos falaram a linguagem da liberdade em colônia escravista e a independência do Haiti (1804) forçou a universalidade a incluir quem a Europa escravizava.',
     quote: {
       text: 'O Iluminismo é a saída do homem de sua menoridade culpada. Sapere aude! Ouse saber! Tenha a coragem de fazer uso do seu próprio entendimento!',
       author: 'Immanuel Kant',
